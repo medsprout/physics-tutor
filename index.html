@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>فيزياء الخامس العلمي</title>
-<meta name="claude:search" content="برنامج تعليمي تفاعلي باللغة العربية لمادة الفيزياء للصف الخامس العلمي: الفصل الثاني (الحركة) والفصل الثالث (قوانين نيوتن). يتنقل الطالب بين خمسة عشر جزءاً، في كل جزء شرح مبسط ومعادلات ورسومات وتعاريف وتعاليل وأسئلة فهم ومسائل تُصحَّح فوراً وأسئلة اختيار من متعدد. تصميمه بسيط بخلفية بيضاء وخط النظام في أجهزة آبل، وكل الأجزاء مفتوحة للتنقل الحر، ويشرح سبب الخطأ عند كل إجابة خاطئة، ويضم معلماً يعيد الشرح ويصحح الإجابات المكتوبة.">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
 <style>
 :root{color-scheme:light dark;
@@ -131,14 +130,10 @@ ol.s:not(:has(li:not([hidden]))){display:none}
 .exp.ok .h{color:var(--teal)}
 .exp.bad{border-color:color-mix(in srgb,var(--red) 35%,transparent)}
 .exp.bad .h{color:var(--red)}
-.exp .btn2{margin-top:6px}
 .score{display:flex;flex-wrap:wrap;align-items:center;gap:10px;justify-content:space-between}
 .score>span{color:var(--mute);font-size:15px}
 .score b{font-size:17px;color:var(--ink)}
-.ai-only{display:none!important}
-body.ai .ai-only{display:revert!important}
-body.ai .noai{display:none}
-.noai,.hint{color:var(--mute);font-size:14px}
+.hint{color:var(--mute);font-size:14px}
 .bar{position:fixed;inset-inline:0;bottom:0;background:color-mix(in srgb,var(--bg) 82%,transparent);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-top:1px solid var(--line);padding:10px max(calc((100vw - 760px)/2 + 20px),16px) calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:10px;align-items:center;z-index:5}
 .bar .gate{flex:1;font-size:13px;color:var(--mute);text-align:center;line-height:1.4}
 .bar .btn{min-width:110px}
@@ -1341,8 +1336,6 @@ const N = T.length;
 const KEY = 'phys5-tutor-v1';
 const app = $('#app');
 let S = {cur: 0, max: 0, mcq: {}, calc: {}, open: {}};
-let ai = null;
-let rxCount = 0;
 const LET = ['أ', 'ب', 'ج', 'د'];
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -1404,25 +1397,23 @@ function lesson(L) {
   const t = T[L], c = t.content, q = s => c.querySelector(s);
   const secs = [['s-ex', 'الشرح'], ['s-def', 'التعاريف'], ['s-why', 'التعاليل'], ['s-oq', 'أسئلة الفهم']];
   if (q('.calc')) secs.push(['s-calc', 'المسائل']);
-  secs.push(['s-mcq', 'اختيار من متعدد'], ['s-ask', 'اسأل المعلّم']);
+  secs.push(['s-mcq', 'اختيار من متعدد']);
   let h = `<div class="lh"><span class="ch">${esc(t.dataset.ch)}</span><h2>الجزء ${L + 1}: ${esc(t.dataset.t)}</h2><p class="src">المصدر: ${esc(t.dataset.src)}</p></div>`;
-  h += `<div class="secnav">${secs.map(([id, n]) => `<button data-sec="${id}" class="${id === 's-ask' ? 'ai-only' : ''}">${n}</button>`).join('')}</div>`;
-  h += `<section id="s-ex" class="card"><h3 class="st">الشرح</h3>${q('.ex').innerHTML}
-    <div class="ai-only"><div class="row"><button class="btn2" data-act="reexp">لم أفهم: أعد الشرح بطريقة أبسط وبأمثلة مختلفة</button></div><div class="out" id="rx"></div></div>
-    <p class="noai">إعادة الشرح المبسّط وتصحيح الإجابات المكتوبة يعملان عند فتح الصفحة داخل Claude.</p></section>`;
+  h += `<div class="secnav">${secs.map(([id, n]) => `<button data-sec="${id}">${n}</button>`).join('')}</div>`;
+  h += `<section id="s-ex" class="card"><h3 class="st">الشرح</h3>${q('.ex').innerHTML}</section>`;
   h += `<section id="s-def" class="card"><h3 class="st">التعاريف المهمة (للحفظ)</h3>${q('.defs').outerHTML}</section>`;
   const why = [...q('.why').children];
   h += `<section id="s-why" class="card"><div class="score"><h3 class="st">التعاليل</h3><button class="btn2" data-act="openall">أظهر كل الإجابات</button></div>
     <p class="hint">فكّر في السبب أولاً، ثم افتح الإجابة لتقارن.</p>
     ${why.map(w => `<details class="w"><summary>${w.querySelector('.q').innerHTML}</summary><div>${w.querySelector('.a').innerHTML}</div></details>`).join('')}</section>`;
   const oq = [...q('.oq').children];
-  h += `<section id="s-oq" class="card"><h3 class="st">أسئلة الفهم</h3><p>اكتب إجابتك بكلماتك، ثم اطلب التصحيح أو قارن بالإجابة النموذجية.</p>
+  h += `<section id="s-oq" class="card"><h3 class="st">أسئلة الفهم</h3><p>اكتب إجابتك بكلماتك، ثم قارنها بالإجابة النموذجية.</p>
     ${oq.map((o, i) => {
       const id = `o${L}_${i}`;
       return `<div class="o"><p class="qq"><b>${i + 1}.</b> ${o.querySelector('.q').innerHTML}</p>
       <textarea id="${id}" rows="3" placeholder="اكتب إجابتك هنا…">${esc(S.open[id] || '')}</textarea>
-      <div class="row"><button class="btn ai-only" data-act="grade" data-i="${i}">صحّح إجابتي</button><button class="btn2" data-act="model" data-i="${i}">الإجابة النموذجية</button></div>
-      <div class="out" id="og${i}"></div><div class="model" id="om${i}" hidden>${o.querySelector('.m').innerHTML}</div></div>`;
+      <div class="row"><button class="btn2" data-act="model" data-i="${i}">الإجابة النموذجية</button></div>
+      <div class="model" id="om${i}" hidden>${o.querySelector('.m').innerHTML}</div></div>`;
     }).join('')}</section>`;
   if (q('.calc')) {
     const cs = [...q('.calc').children];
@@ -1442,9 +1433,6 @@ function lesson(L) {
     ${ms.map((m, i) => `<div class="m" id="mq${i}">${mcqItem(L, i)}</div>`).join('')}
     <div id="mfoot">${mcqFoot(L)}</div>
     </section>`;
-  h += `<section id="s-ask" class="card ai-only"><h3 class="st">اسأل المعلّم عن هذا الجزء</h3><p>اكتب أي سؤال عن هذا الجزء، وسيجيبك المعلّم اعتماداً على المادة فقط.</p>
-    <textarea id="ask${L}" rows="2" placeholder="مثلاً: لماذا نطرح الابتدائية من النهائية؟">${esc(S.open['ask' + L] || '')}</textarea>
-    <div class="row"><button class="btn" data-act="ask">اسأل</button></div><div class="out" id="askout"></div></section>`;
   return h;
 }
 
@@ -1458,7 +1446,7 @@ function mcqItem(L, i) {
       }).join('')}</ul>
       ${a == null ? '' : +a === right
         ? `<div class="exp ok"><p class="h">إجابة صحيحة.</p><p>${m.querySelector('.e').innerHTML}</p></div>`
-        : `<div class="exp bad"><p class="h">إجابتك (${LET[+a]}) غير صحيحة.</p><p><b>لماذا هي خاطئة:</b> ${esc(opts[+a].dataset.w || '')}</p><p><b>الصحيح (${LET[right]}):</b> ${m.querySelector('.e').innerHTML}</p><button class="btn2 ai-only" data-act="why" data-q="${i}">اشرح لي خطئي أكثر</button><div class="out" id="wy${i}"></div></div>`}`;
+        : `<div class="exp bad"><p class="h">إجابتك (${LET[+a]}) غير صحيحة.</p><p><b>لماذا هي خاطئة:</b> ${esc(opts[+a].dataset.w || '')}</p><p><b>الصحيح (${LET[right]}):</b> ${m.querySelector('.e').innerHTML}</p></div>`}`;
 }
 
 function mcqFoot(L) {
@@ -1487,33 +1475,6 @@ function render(top) {
 function num(s) {
   s = String(s).trim().replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[٫,]/g, '.').replace(/[−–]/g, '-').replace(/\s/g, '');
   return s === '' ? NaN : Number(s);
-}
-
-function material(L) {
-  const d = document.createElement('div');
-  const c = T[L].content;
-  d.append(c.querySelector('.ex').cloneNode(true), c.querySelector('.defs').cloneNode(true));
-  d.querySelectorAll('svg').forEach(s => s.remove());
-  return d.textContent.replace(/\s+/g, ' ').trim();
-}
-function base(L) {
-  return 'أنت معلم فيزياء صبور لطالب في الصف الخامس العلمي يدرس الموضوع لأول مرة ولا يملك معرفة سابقة به. ' +
-    'المادة المعتمدة حصراً هي نص الملزمة أدناه. لا تضف أي موضوع أو قانون أو معلومة علمية خارج هذا النص، ولا تحذف شيئاً مطلوباً منه. ' +
-    'اكتب بالعربية الفصحى السهلة، بنص عادي دون أي رموز تنسيق Markdown (لا نجوم ولا علامات # ولا جداول)، واكتب المعادلات بصيغة نصية بسيطة مثل vf = vi + a·t.\n\n' +
-    'عنوان الجزء: ' + T[L].dataset.t + '\nنص المادة المعتمدة (المعادلات مكتوبة بصيغة LaTeX):\n<<<\n' + material(L) + '\n>>>\n\n';
-}
-
-async function askAI(prompt, out, btn) {
-  if (!ai) { out.textContent = 'ميزة المعلّم غير متاحة في هذا العرض.'; return; }
-  btn.disabled = true;
-  out.textContent = 'يكتب المعلّم…';
-  try {
-    const r = await ai(prompt, {onText: ({text}) => { out.textContent = text; }, cache: false});
-    out.textContent = r.text;
-  } catch (e) {
-    if (e && e.code === 'not_granted') { document.body.classList.remove('ai'); ai = null; }
-    out.textContent = e && e.code === 'rate_limited' ? 'وصلت إلى حد الاستخدام مؤقتاً. حاول بعد قليل.' : 'تعذّر الاتصال بالمعلّم الآن. حاول مرة أخرى.';
-  } finally { btn.disabled = false; }
 }
 
 function check(L, i) {
@@ -1567,32 +1528,6 @@ app.addEventListener('click', e => {
     case 'openall': { const ds = app.querySelectorAll('details.w'); const open = [...ds].some(d => !d.open); ds.forEach(d => { d.open = open; }); b.textContent = open ? 'أخفِ كل الإجابات' : 'أظهر كل الإجابات'; break; }
     case 'reset': { delete S.mcq[L]; save(); render(false); document.getElementById('s-mcq')?.scrollIntoView({block: 'start'}); break; }
     case 'restart': { S = {cur: 0, max: 0, mcq: {}, calc: {}, open: {}}; save(); render(true); break; }
-    case 'reexp': {
-      rxCount++;
-      askAI(base(L) + 'المهمة: الطالب قرأ شرح هذا الجزء ولم يفهمه جيداً. أعد شرحه كاملاً بطريقة أبسط مما سبق، خطوة بخطوة دون القفز على أي معلومة، واستعمل أمثلة من الحياة اليومية مختلفة عن الأمثلة الموجودة في النص' + (rxCount > 1 ? ' وعن الأمثلة التي استعملتها في محاولات سابقة (هذه المحاولة رقم ' + rxCount + ')' : '') + '. اشرح معنى كل رمز وقانون ومتى يُستعمل. رتّب الشرح في فقرات قصيرة مرقمة، واختم بسؤال واحد قصير يتأكد به الطالب من فهمه.', document.getElementById('rx'), b);
-      break;
-    }
-    case 'why': {
-      const qi = +b.dataset.q, m = mcqs(L)[qi], opts = [...m.querySelectorAll('ol li')];
-      const a = +(S.mcq[L] || {})[qi], right = +m.dataset.a;
-      askAI(base(L) + 'سؤال اختيار من متعدد: ' + m.querySelector('.q').textContent + '\nالخيارات:\n' + opts.map((o, k) => LET[k] + ') ' + o.textContent).join('\n') + '\nاختار الطالب: ' + LET[a] + ') ' + opts[a].textContent + '\nالإجابة الصحيحة: ' + LET[right] + ') ' + opts[right].textContent + '\n\nالمهمة: اشرح للطالب بلطف وبالتدريج لماذا اختياره خاطئ، وما الفكرة الخاطئة التي ربما قادته إليه، ثم لماذا الإجابة الصحيحة صحيحة، اعتماداً على المادة فقط. اختم بنصيحة قصيرة تساعده على ألا يكرر الخطأ.', document.getElementById('wy' + qi), b);
-      break;
-    }
-    case 'grade': {
-      const o = items(L, '.oq > div')[i];
-      const txt = document.getElementById(`o${L}_${i}`).value.trim();
-      const out = document.getElementById('og' + i);
-      if (!txt) { out.textContent = 'اكتب إجابتك أولاً.'; return; }
-      askAI(base(L) + 'السؤال: ' + o.querySelector('.q').textContent + '\nالإجابة النموذجية (للمعلّم فقط): ' + o.querySelector('.m').textContent + '\nإجابة الطالب: ' + txt + '\n\nالمهمة: قيّم إجابة الطالب. ابدأ ردك بكلمة واحدة على سطر مستقل: «صحيحة» أو «ناقصة» أو «خاطئة». ثم اشرح في ثلاث إلى خمس جمل ما أصاب فيه، وما أخطأ فيه أو نقصه، مع السبب العلمي اعتماداً على المادة فقط. إذا كانت ناقصة أو خاطئة فاكتب الإجابة الصحيحة بصياغة سهلة الحفظ.', out, b);
-      break;
-    }
-    case 'ask': {
-      const txt = document.getElementById('ask' + L).value.trim();
-      const out = document.getElementById('askout');
-      if (!txt) { out.textContent = 'اكتب سؤالك أولاً.'; return; }
-      askAI(base(L) + 'سؤال الطالب: ' + txt + '\n\nالمهمة: أجب عن سؤال الطالب بوضوح وبالتدريج، اعتماداً على المادة فقط. إذا كان السؤال خارج هذه المادة فقل ذلك بلطف ووجّهه إلى ما يتعلق به في المادة.', out, b);
-      break;
-    }
   }
 });
 
@@ -1623,9 +1558,6 @@ if (hot && hot.snapshot) hot.snapshot(() => ({S}));
 function start(d) { load(d); render(true); }
 if (hot && hot.ready) hot.ready(start); else start((hot && hot.data) || {});
 
-if (window.claude && window.claude.use) {
-  window.claude.use('sample').then(s => { ai = s || null; document.body.classList.toggle('ai', !!s); }).catch(() => {});
-}
 }
 </script>
 </body>
