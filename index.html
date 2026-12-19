@@ -1,0 +1,1632 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>فيزياء الخامس العلمي</title>
+<meta name="claude:search" content="برنامج تعليمي تفاعلي باللغة العربية لمادة الفيزياء للصف الخامس العلمي: الفصل الثاني (الحركة) والفصل الثالث (قوانين نيوتن). يتنقل الطالب بين خمسة عشر جزءاً، في كل جزء شرح مبسط ومعادلات ورسومات وتعاريف وتعاليل وأسئلة فهم ومسائل تُصحَّح فوراً وأسئلة اختيار من متعدد. تصميمه بسيط بخلفية بيضاء وخط النظام في أجهزة آبل، وكل الأجزاء مفتوحة للتنقل الحر، ويشرح سبب الخطأ عند كل إجابة خاطئة، ويضم معلماً يعيد الشرح ويصحح الإجابات المكتوبة.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+:root{color-scheme:light dark;
+--font:-apple-system,BlinkMacSystemFont,"SF Arabic","SF Pro Text","SF Pro Display","Helvetica Neue","Segoe UI",system-ui,"Noto Sans Arabic",Tahoma,sans-serif;
+--bg:light-dark(#ffffff,#000000);--paper:light-dark(#ffffff,#000000);--card:light-dark(#f5f5f7,#1c1c1e);
+--grid:var(--card);--soft:var(--card);
+--ink:light-dark(#1d1d1f,#f5f5f7);--mute:light-dark(#6e6e73,#98989d);--line:light-dark(#e5e5ea,#2c2c2e);
+--tint:light-dark(#007aff,#0a84ff);--blue:var(--tint);
+--acc:light-dark(#ff9500,#ff9f0a);--accbg:light-dark(#fff4e5,#2e2108);
+--teal:light-dark(#248a3d,#30d158);--tealbg:light-dark(#eaf7ee,#0f2a17);
+--red:light-dark(#d70015,#ff453a);--redbg:light-dark(#fdecee,#2e1012)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 var(--font);-webkit-font-smoothing:antialiased;overflow-x:clip;padding-bottom:96px}
+h1,h2,h3,h4{font-family:var(--font);line-height:1.25;margin:0;letter-spacing:-.01em}
+p{margin:.5em 0}
+b,strong{font-weight:600}
+.wrap{max-width:760px;margin:0 auto;padding-inline:20px}
+.top{max-width:760px;margin:0 auto;padding:36px 20px 8px}
+.top h1{font-size:clamp(28px,5vw,40px);font-weight:700}
+.top .sub{color:var(--mute);margin:.25em 0 18px;font-size:16px}
+.prog{display:flex;gap:3px}
+.prog i{flex:1;height:4px;border-radius:2px;background:var(--line)}
+.prog i.d{background:var(--teal)}.prog i.c{background:var(--tint)}
+.pinfo{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:10px;font-size:14px;color:var(--mute)}
+.pinfo b{color:var(--ink);font-weight:600}
+.parts{position:sticky;top:0;z-index:4;display:flex;gap:4px;overflow-x:auto;padding:10px max(calc((100vw - 760px)/2 + 14px),14px);background:color-mix(in srgb,var(--bg) 82%,transparent);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line);scrollbar-width:none}
+.parts::-webkit-scrollbar{display:none}
+.chip{flex:none;display:flex;align-items:center;gap:6px;border:0;background:transparent;color:var(--mute);border-radius:999px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer;min-height:36px;white-space:nowrap}
+.chip span{font-variant-numeric:tabular-nums;font-weight:600}
+.chip:hover{color:var(--ink)}
+.chip.d span{color:var(--teal)}
+.chip.c{background:var(--card);color:var(--ink);font-weight:600}.chip.c span{color:var(--tint)}
+main{max-width:760px;margin:0 auto;padding:28px 20px}
+.lh .ch{color:var(--tint);font-size:14px;font-weight:600}
+.lh h2{font-size:clamp(26px,4.6vw,34px);margin:.2em 0 .15em;font-weight:700}
+.lh .src{color:var(--mute);font-size:14px;margin:0}
+.secnav{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 4px}
+.secnav button{font:inherit;font-size:14px;border:0;background:var(--card);color:var(--ink);border-radius:999px;padding:5px 14px;cursor:pointer;min-height:34px}
+.card{padding:28px 0;margin:0;border-top:1px solid var(--line)}
+.secnav+.card{border-top:0}
+.st{font-size:24px;font-weight:700;margin-bottom:8px}
+.card h3:not(.st){font-size:19px;margin:26px 0 4px;font-weight:600}
+.f{background:var(--card);border-radius:14px;padding:12px 16px;margin:14px 0;text-align:center;font-size:18px;overflow-x:auto}
+.f .katex-display{margin:.3em 0}
+.dbox{background:var(--card);border-radius:14px;padding:12px 18px;margin:14px 0}
+.dbox b:first-child{color:var(--teal)}
+.note,.warn,.tip{border:1px solid var(--line);border-radius:14px;padding:12px 18px;margin:14px 0}
+.note::before,.warn::before,.tip::before{display:block;font-weight:600;font-size:13px;letter-spacing:.02em;margin-bottom:2px}
+.note::before{content:"ملاحظة";color:var(--tint)}
+.warn::before{content:"انتبه";color:var(--red)}
+.tip::before{content:"مفتاح الحل";color:var(--acc)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:16px}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:start;vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:14px}
+ul,ol{padding-inline-start:1.4em;margin:.4em 0}
+li{margin:.25em 0}
+figure{margin:18px 0;text-align:center}
+svg{direction:ltr}
+figure svg{width:100%;max-width:420px;height:auto;overflow:visible}
+figcaption{color:var(--mute);font-size:14px}
+.figs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));gap:10px}
+.figs figure{margin:0;background:var(--card);border-radius:14px;padding:10px}
+.figs figcaption{color:var(--ink);font-size:15px}
+svg text{fill:var(--ink);font:13px var(--font)}
+svg .k{stroke:var(--ink);stroke-width:2;fill:none}
+svg .b{stroke:var(--blue);stroke-width:2.5;fill:none}
+svg .o{stroke:var(--acc);stroke-width:2.5;fill:none}
+svg .r{stroke:var(--red);stroke-width:2.5;fill:none}
+svg .t{stroke:var(--teal);stroke-width:2.5;fill:none}
+svg .dash{stroke:var(--mute);stroke-width:1.5;stroke-dasharray:5 4;fill:none}
+svg .box{fill:var(--bg);stroke:var(--ink);stroke-width:2}
+svg .gnd{fill:var(--line);stroke:var(--ink);stroke-width:2}
+svg .faint{opacity:.35}
+svg .dot{fill:var(--acc)}
+.katex{direction:ltr;unicode-bidi:isolate;font-size:1.05em}
+dl.defs{margin:0}
+dl.defs dt{font-weight:600;margin-top:14px;font-size:17px}
+dl.defs dd{margin:2px 0 0;padding-bottom:12px;border-bottom:1px solid var(--line);color:var(--ink)}
+dl.defs dd:last-of-type{border-bottom:0}
+details.w{border-bottom:1px solid var(--line)}
+details.w summary{cursor:pointer;padding:12px 0;font-weight:500;list-style:none;display:flex;gap:10px;justify-content:space-between}
+details.w summary::-webkit-details-marker{display:none}
+details.w summary::after{content:"+";color:var(--tint);font-weight:400;font-size:22px;line-height:1}
+details.w[open] summary::after{content:"−"}
+details.w>div{padding:0 0 14px;color:var(--ink)}
+.qq{font-weight:500;margin:0 0 10px}
+#s-oq .o,#s-calc .c,#s-mcq .m{padding:18px 0;border-top:1px solid var(--line)}
+#s-oq .o:first-of-type,#s-calc .c:first-of-type,#s-mcq .m:first-of-type{border-top:0}
+textarea,input{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid transparent;border-radius:12px;padding:10px 14px;width:100%}
+textarea{resize:vertical;min-height:84px}
+input{width:150px;direction:ltr;text-align:center;min-height:44px}
+textarea:focus,input:focus{outline:0;border-color:var(--tint);background:var(--bg)}
+button:focus-visible{outline:2px solid var(--tint);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.unit{direction:ltr;font-weight:500;color:var(--mute)}
+.btn,.btn2{font:inherit;font-size:15px;font-weight:500;border:0;border-radius:999px;min-height:40px;padding:8px 18px;cursor:pointer}
+.btn{background:var(--tint);color:#fff}
+.btn2{background:var(--card);color:var(--tint)}
+.btn:active,.btn2:active{opacity:.7}
+.btn:disabled,.btn2:disabled{opacity:.4;cursor:not-allowed}
+.fb{margin:10px 0 0;font-weight:500}
+.fb:empty{display:none}
+.fb.ok{color:var(--teal)}.fb.bad{color:var(--red)}.fb.half{color:var(--acc)}
+ol.s{background:var(--card);border-radius:14px;padding:12px 18px;padding-inline-start:2.2em;margin:10px 0 0}
+ol.s:not(:has(li:not([hidden]))){display:none}
+.model{background:var(--card);border-radius:14px;padding:12px 18px;margin-top:10px}
+.model::before{content:"الإجابة النموذجية";display:block;font-weight:600;color:var(--teal);font-size:13px}
+.out{white-space:pre-wrap;background:var(--card);border-radius:14px;padding:14px 18px;margin-top:10px;line-height:1.9}
+.out:empty{display:none}
+.opts{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.opt{width:100%;text-align:start;font:inherit;color:var(--ink);background:var(--card);border:1.5px solid transparent;border-radius:12px;padding:11px 16px;cursor:pointer;min-height:46px;display:flex;gap:10px}
+.opt:hover:not(:disabled){border-color:var(--line)}
+.opt .l{font-weight:600;color:var(--mute)}
+.opt.ok{border-color:var(--teal);background:var(--tealbg)}.opt.ok .l{color:var(--teal)}
+.opt.bad{border-color:var(--red);background:var(--redbg)}.opt.bad .l{color:var(--red)}
+.opt:disabled{cursor:default}
+.opt:disabled:not(.ok):not(.bad){opacity:.55}
+.exp{border-radius:14px;padding:12px 18px;margin-top:10px;border:1px solid var(--line)}
+.exp p{margin:.3em 0}
+.exp .h{font-weight:600}
+.exp.ok .h{color:var(--teal)}
+.exp.bad{border-color:color-mix(in srgb,var(--red) 35%,transparent)}
+.exp.bad .h{color:var(--red)}
+.exp .btn2{margin-top:6px}
+.score{display:flex;flex-wrap:wrap;align-items:center;gap:10px;justify-content:space-between}
+.score>span{color:var(--mute);font-size:15px}
+.score b{font-size:17px;color:var(--ink)}
+.ai-only{display:none!important}
+body.ai .ai-only{display:revert!important}
+body.ai .noai{display:none}
+.noai,.hint{color:var(--mute);font-size:14px}
+.bar{position:fixed;inset-inline:0;bottom:0;background:color-mix(in srgb,var(--bg) 82%,transparent);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-top:1px solid var(--line);padding:10px max(calc((100vw - 760px)/2 + 20px),16px) calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:10px;align-items:center;z-index:5}
+.bar .gate{flex:1;font-size:13px;color:var(--mute);text-align:center;line-height:1.4}
+.bar .btn{min-width:110px}
+.big{font-size:20px}
+.fin td:last-child{font-weight:600}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media(max-width:600px){body{font-size:16px}table{font-size:14px}.top{padding-top:24px}}
+</style>
+</head>
+<body>
+<header class="top">
+<h1>الفيزياء — الخامس العلمي</h1>
+<p class="sub">الفصل الثاني: الحركة · الفصل الثالث: قوانين الحركة</p>
+<div class="prog" id="prog" aria-hidden="true"></div>
+<div class="pinfo" id="pinfo"></div>
+</header>
+<nav class="parts" id="parts" aria-label="أجزاء المادة"></nav>
+<main id="app"><p>جارٍ تحميل الدرس…</p></main>
+<footer class="bar">
+<button class="btn2" id="prev">→ السابق</button>
+<div class="gate" id="gate"></div>
+<button class="btn" id="next">التالي ←</button>
+</footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<marker id="aK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"/></marker>
+<marker id="aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--blue)"/></marker>
+<marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--acc)"/></marker>
+<marker id="aR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--red)"/></marker>
+<marker id="aT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--teal)"/></marker>
+</defs></svg>
+
+<!-- ===================== الجزء 1 ===================== -->
+<template class="L" data-ch="الفصل الثاني: الحركة" data-t="الميكانيك، وإطار الإسناد، والحركة وأنواعها" data-short="الميكانيك والحركة" data-src="ملزمة الفصل الثاني، الصفحتان 1 و2">
+<div class="ex">
+<h3>ما هو الميكانيك؟</h3>
+<p>الفيزياء علم واسع له فروع كثيرة. الفرع الذي يختص بدراسة <b>الحركة</b> اسمه <b>الميكانيك</b>.</p>
+<p>عندما ترى أي جسم يتحرك، يمكنك أن تسأل عنه سؤالين مختلفين:</p>
+<div class="scroll"><table>
+<tr><th>السؤال</th><th>ماذا نريد أن نعرف؟</th><th>الفرع الذي يجيب</th></tr>
+<tr><td><b>كيف</b> يتحرك؟</td><td>أين كان؟ وأين أصبح؟ وكم قطع؟ وما سرعته؟</td><td><b>الكينماتيك</b></td></tr>
+<tr><td><b>لماذا</b> يتحرك؟</td><td>ما الذي حرّكه؟ هل دفعته قوة؟ ومن أين جاءته الطاقة؟</td><td><b>الداينمك</b></td></tr>
+</table></div>
+<p><b>مثال:</b> كرة قدم تتدحرج. إذا قلت: «قطعت الكرة 10 أمتار في ثانيتين» فأنت <b>تصف</b> الحركة فقط، وهذا <b>كينماتيك</b>. وإذا قلت: «تحركت لأن اللاعب ركلها بقوة» فأنت تتحدث عن <b>سبب</b> الحركة، وهذا <b>داينمك</b>.</p>
+<p><b>للربط بما سيأتي:</b> الفصل الثاني (الحركة) وصفٌ للحركة، أي كينماتيك. والفصل الثالث (قوانين نيوتن) يتحدث عن القوة سبباً للحركة، أي داينمك.</p>
+<div class="note">«هنا الحركة ببعد واحد»: أي أننا ندرس الحركة على <b>خط مستقيم واحد</b>. تخيّل خرزة تنزلق على سلك مستقيم: لا تستطيع أن تتحرك إلا في اتجاهين، إلى الأمام أو إلى الخلف. ستفيدنا هذه الفكرة عندما نستعمل الإشارة الموجبة والسالبة للتعبير عن الاتجاه.</div>
+
+<h3>إطار الإسناد</h3>
+<p><b>تجربة ذهنية:</b> أنت جالس في سيارة تسير، وصديقك بجانبك. هل صديقك ساكن أم متحرك؟</p>
+<ul>
+<li><b>بالنسبة إليك:</b> ساكن، لأن مكانه بجانبك لا يتغير.</li>
+<li><b>بالنسبة لشخص واقف على الرصيف:</b> متحرك، لأنه يبتعد عنه مع السيارة.</li>
+</ul>
+<p>إذن الجواب الصحيح: <b>«يعتمد على الشيء الذي نقارن به»</b>. هذا الشيء نسمّيه <b>نقطة الإسناد</b>، وهي نقطة نعدّها ثابتة.</p>
+<div class="dbox"><b>نص الملزمة:</b> الحكم على جسم ما أهو ساكن أم متحرك يعتمد على حدوث تغيّر في موقع الجسم أو عدم حدوثه نسبةً إلى نقطة معيّنة تسمّى <b>نقطة الإسناد</b>، وتُعدّ نقطة ثابتة بالنسبة لإطار إسناد قصوري.</div>
+<div class="note">إطار الإسناد مكان ثابت لا يتغيّر، مثل الطرق والجسور والمنازل. أما كلمة «قصوري» فسنفهم أصلها في الجزء 9 عندما ندرس <b>القصور الذاتي</b>.</div>
+
+<h3>تعريف الحركة</h3>
+<div class="dbox"><b>الحركة:</b> هي تغيّر مستمر في موقع الجسم بالنسبة إلى نقطة تُعدّ ثابتة أو إطار إسناد قصوري.</div>
+<div class="scroll"><table>
+<tr><th>الكلمة</th><th>معناها</th></tr>
+<tr><td>تغيّر في الموقع</td><td>مكان الجسم الآن غير مكانه قبل قليل.</td></tr>
+<tr><td>مستمر</td><td>التغيّر يحدث مع مرور الزمن بشكل متصل، والجسم لا «يقفز» من مكان إلى آخر.</td></tr>
+<tr><td>بالنسبة إلى نقطة ثابتة</td><td>لا معنى لكلمة «يتحرك» إلا إذا حددنا: يتحرك بالنسبة إلى ماذا؟</td></tr>
+</table></div>
+<div class="note">إذا انتقل الجسم من موقع إلى آخر، فهذا يعني أنه تحرّك.</div>
+<p><b>مثال:</b> شجرة على جانب الطريق ساكنة بالنسبة إلى الأرض، لكنها تبدو لراكب السيارة كأنها تتحرك إلى الخلف.</p>
+
+<h3>أنواع الحركة</h3>
+<div class="scroll"><table>
+<tr><th>النوع</th><th>ماذا يحدث؟</th><th>مثال الملزمة</th></tr>
+<tr><td><b>1. الانتقالية</b></td><td>ينتقل الجسم كله من مكان إلى مكان آخر</td><td>حركة سيارة على طريق أفقي</td></tr>
+<tr><td><b>2. الدورانية</b></td><td>يدور الجسم حول محور</td><td>حركة الأرض حول محورها</td></tr>
+<tr><td><b>3. الاهتزازية</b></td><td>حركة ذهاب وإياب حول موضع الاستقرار</td><td>حركة البندول</td></tr>
+</table></div>
+<figure>
+<svg viewBox="0 0 220 175" role="img" aria-label="بندول يتحرك ذهاباً وإياباً حول موضع الاستقرار">
+<line x1="60" y1="12" x2="160" y2="12" class="k" stroke-width="4"/>
+<line x1="110" y1="12" x2="110" y2="112" class="dash"/>
+<line x1="110" y1="12" x2="62" y2="100" class="k"/><circle cx="62" cy="100" r="11" class="box"/>
+<g class="faint"><line x1="110" y1="12" x2="158" y2="100" class="k"/><circle cx="158" cy="100" r="11" class="box"/><circle cx="110" cy="112" r="11" class="box"/></g>
+<path d="M72 128 Q110 148 148 128" class="o" marker-end="url(#aO)" marker-start="url(#aO)"/>
+<text x="110" y="168" text-anchor="middle">موضع الاستقرار (المنتصف)</text>
+</svg>
+<figcaption>البندول يذهب يميناً ويساراً، ويمرّ بموضع الاستقرار مرات متكررة.</figcaption>
+</figure>
+<p><b>موضع الاستقرار:</b> الموضع الذي يستقر فيه الجسم لو تُرك حتى يتوقف تماماً. في البندول هو النقطة السفلى في المنتصف، عندما يكون الخيط عمودياً.</p>
+</div>
+<dl class="defs">
+<dt>الميكانيك</dt><dd>أحد فروع علم الفيزياء الذي يدرس الحركة، ويضم فرعين: الكينماتيك والداينمك.</dd>
+<dt>الكينماتيك</dt><dd>علم يُعنى بوصف حركة الأجسام بغضّ النظر عن مسبباتها.</dd>
+<dt>الداينمك</dt><dd>علم يهتم بمسببات الحركة، مثل القوة والطاقة.</dd>
+<dt>نقطة الإسناد</dt><dd>نقطة معيّنة نحكم بالنسبة إليها على الجسم بأنه ساكن أو متحرك، وتُعدّ ثابتة بالنسبة لإطار إسناد قصوري.</dd>
+<dt>إطار الإسناد</dt><dd>مكان ثابت لا يتغيّر، مثل الطرق والجسور والمنازل.</dd>
+<dt>الحركة</dt><dd>تغيّر مستمر في موقع الجسم بالنسبة إلى نقطة تُعدّ ثابتة أو إطار إسناد قصوري.</dd>
+<dt>الحركة الاهتزازية</dt><dd>حركة ذهاب وإياب حول موضع الاستقرار، مثل حركة البندول.</dd>
+</dl>
+<div class="why">
+<div><p class="q">علّل: يمكن أن يكون الجسم ساكناً ومتحركاً في اللحظة نفسها.</p><div class="a">لأن الحكم على السكون والحركة يعتمد على <b>نقطة الإسناد</b>. قد لا يتغيّر موقع الجسم بالنسبة إلى نقطة فيكون ساكناً بالنسبة إليها، ويتغيّر بالنسبة إلى نقطة أخرى فيكون متحركاً بالنسبة إليها. فالحركة علاقة بين الجسم ونقطة الإسناد، وليست صفة مطلقة.</div></div>
+<div><p class="q">علّل: تُعدّ الطرق والجسور والمنازل أطر إسناد.</p><div class="a">لأنها أماكن ثابتة لا يتغيّر موقعها، فنقيس بالنسبة إليها تغيّر مواقع الأجسام الأخرى.</div></div>
+<div><p class="q">علّل: يُعدّ الكينماتيك علماً وصفياً.</p><div class="a">لأنه يصف حركة الأجسام (أين أصبح الجسم، وكم قطع، وما سرعته) بغضّ النظر عن مسبباتها كالقوة والطاقة.</div></div>
+<div><p class="q">علّل: حركة البندول اهتزازية وليست انتقالية.</p><div class="a">لأنه يتحرك ذهاباً وإياباً حول موضع استقراره ويعود إلى النقطة نفسها، ولا ينتقل إلى مكان جديد كما تفعل السيارة.</div></div>
+</div>
+<div class="oq">
+<div><p class="q">ما الفرق بين الكينماتيك والداينمك؟ أعطِ مثالاً من عندك.</p><div class="m">الكينماتيك يصف الحركة فقط (الموقع، المسافة، السرعة) دون السؤال عن سببها، أما الداينمك فيهتم بمسببات الحركة كالقوة والطاقة. مثال: «قطعت الدراجة 100 m في 20 s» كينماتيك، و«تحركت الدراجة لأن الراكب دفع الدواسات بقوة» داينمك.</div></div>
+<div><p class="q">راكب في قطار متحرك يقرأ كتاباً على الطاولة أمامه. هل الكتاب ساكن أم متحرك؟ وضّح.</p><div class="m">الكتاب ساكن بالنسبة إلى الراكب والقطار لأن موقعه بالنسبة إليهما لا يتغيّر، ومتحرك بالنسبة إلى الأرض أو شخص واقف على الرصيف لأن موقعه بالنسبة إليهما يتغيّر. الجواب يعتمد على نقطة الإسناد.</div></div>
+<div><p class="q">لماذا لا يكفي أن نقول «السيارة تتحرك» دون ذكر شيء آخر؟</p><div class="m">لأن الحركة تُقاس دائماً بالنسبة إلى نقطة إسناد، فيجب أن نحدد بالنسبة إلى ماذا تتحرك (مثلاً بالنسبة إلى الطريق). فالسيارة قد تكون ساكنة بالنسبة إلى سائقها.</div></div>
+<div><p class="q">صنّف نوع الحركة: مروحة سقف تعمل، قطار على سكة مستقيمة، أرجوحة طفل، إنسان يمشي من بيته إلى المدرسة.</p><div class="m">المروحة: دورانية. القطار: انتقالية. الأرجوحة: اهتزازية (ذهاب وإياب حول موضع الاستقرار). الإنسان الماشي: انتقالية.</div></div>
+</div>
+<div class="mcq">
+<div data-a="1"><p class="q">العلم الذي يصف حركة الأجسام بغضّ النظر عن مسبباتها هو:</p><ol><li data-w="الداينمك يهتم بأسباب الحركة كالقوة والطاقة، لا بوصفها فقط.">الداينمك</li><li data-w="">الكينماتيك</li><li data-w="الطاقة ليست علماً يصف الحركة، بل هي من مسببات الحركة التي يدرسها الداينمك.">الطاقة</li><li data-w="القوة سبب من أسباب الحركة، وليست العلم الذي يصفها.">القوة</li></ol><p class="e">الكينماتيك يصف الحركة فقط، أما الداينمك فيبحث في أسبابها.</p></div>
+<div data-a="2"><p class="q">حركة الأرض حول محورها حركة:</p><ol><li data-w="الحركة الانتقالية ينتقل فيها الجسم من مكان إلى آخر، أما الأرض حول محورها فتلفّ حول نفسها.">انتقالية</li><li data-w="الاهتزازية ذهاب وإياب حول موضع الاستقرار كالبندول، والأرض لا تذهب وتعود.">اهتزازية</li><li data-w="">دورانية</li><li data-w="«ببعدين» ليس من أنواع الحركة الثلاثة في الملزمة (انتقالية، دورانية، اهتزازية).">ببعدين</li></ol><p class="e">الأرض تلفّ حول محورها، وهو المثال الذي ذكرته الملزمة للحركة الدورانية.</p></div>
+<div data-a="2"><p class="q">أي مما يأتي يصلح إطار إسناد ثابتاً؟</p><ol><li data-w="السيارة المسرعة يتغير موقعها، فلا تصلح مرجعاً ثابتاً.">سيارة مسرعة</li><li data-w="الطائرة متحركة، وإطار الإسناد يجب أن يكون مكاناً ثابتاً.">طائرة تحلّق</li><li data-w="">جسر</li><li data-w="الكرة المتدحرجة متحركة، فلا تصلح مرجعاً ثابتاً.">كرة تتدحرج</li></ol><p class="e">الجسر مكان ثابت لا يتغيّر موقعه. باقي الخيارات أجسام متحركة لا تصلح مرجعاً ثابتاً.</p></div>
+<div data-a="1"><p class="q">الحركة التي يذهب فيها الجسم ويعود حول موضع الاستقرار هي:</p><ol><li data-w="الانتقالية ينتقل فيها الجسم إلى مكان جديد، ولا يعود حول موضع استقرار.">الانتقالية</li><li data-w="">الاهتزازية</li><li data-w="الدورانية دوران حول محور، لا ذهاب وإياب.">الدورانية</li><li data-w="الحركة ببعد واحد تعني الحركة على خط مستقيم، وليست نوعاً يذهب فيه الجسم ويعود.">الحركة ببعد واحد</li></ol><p class="e">هذا هو تعريف الحركة الاهتزازية حرفياً، ومثالها البندول.</p></div>
+<div data-a="1"><p class="q">يهتم علم الداينمك بـ:</p><ol><li data-w="وصف الموقع من عمل الكينماتيك، لا الداينمك.">وصف موقع الجسم فقط</li><li data-w="">مسببات الحركة كالقوة والطاقة</li><li data-w="الداينمك لا يقتصر على قياس الزمن، بل يبحث في أسباب الحركة.">قياس الزمن فقط</li><li data-w="شكل الجسم لا علاقة له بتعريف الداينمك.">وصف شكل الجسم</li></ol><p class="e">الداينمك يهتم بمسببات الحركة. أما الوصف فمن عمل الكينماتيك.</p></div>
+<div data-a="1"><p class="q">شخص جالس في حافلة متحركة، يكون بالنسبة إلى سائق الحافلة:</p><ol><li data-w="هو متحرك بالنسبة إلى الأرض، لكن السؤال بالنسبة إلى السائق، وموقعه بالنسبة إليه لا يتغير.">متحركاً</li><li data-w="">ساكناً</li><li data-w="لا يدور حول محور بالنسبة إلى السائق؛ موقعه ثابت بالنسبة إليه.">متحركاً حركة دورانية</li><li data-w="لا يذهب ويعود بالنسبة إلى السائق؛ موقعه ثابت بالنسبة إليه.">متحركاً حركة اهتزازية</li></ol><p class="e">الشخص والسائق يتحركان معاً، فموقعه بالنسبة إلى السائق لا يتغيّر، إذن هو ساكن بالنسبة إليه.</p></div>
+</div>
+</template>
+
+<!-- ===================== الجزء 2 ===================== -->
+<template class="L" data-ch="الفصل الثاني: الحركة" data-t="الموقع والإزاحة والمسافة ورمز Δ" data-short="الموقع والإزاحة" data-src="ملزمة الفصل الثاني، الصفحتان 2 و3">
+<div class="ex">
+<h3>لماذا نبدأ بالموقع؟</h3>
+<p>عرفنا أن الحركة هي <b>تغيّر في الموقع</b>. إذن قبل أن نقيس الحركة يجب أن نعرف كيف نحدد بدقة <b>أين</b> يوجد الجسم.</p>
+<h3>الموقع</h3>
+<div class="dbox"><b>الموقع:</b> كمية متجهة لها مقدار واتجاه معيّن نسبةً إلى نقطة الأصل على أحد المحاور الثلاثة للإحداثيات الكارتيزية \((x, y, z)\).</div>
+<ul>
+<li><b>نقطة الأصل:</b> هي نقطة الصفر التي نقيس منها، أي نقطة الإسناد التي تعلمناها في الجزء السابق.</li>
+<li><b>المحاور الثلاثة:</b> \(x\) أفقي (يمين ويسار)، و\(y\) رأسي (أعلى وأسفل)، و\(z\) للعمق. وبما أن حركتنا ببعد واحد فسنستعمل محوراً واحداً: \(x\) غالباً، و\(y\) في السقوط (الجزء 7).</li>
+</ul>
+<p><b>لماذا الموقع كمية متجهة؟</b> لو قلت «الجسم يبعد 3 m عن نقطة الأصل» فالمعلومة ناقصة: يميناً أم يساراً؟ لذلك نكتب \(+3\,\text{m}\) إذا كان على اليمين (الاتجاه الموجب) و\(-3\,\text{m}\) إذا كان على اليسار. <b>الإشارة تمثّل الاتجاه.</b></p>
+<h3>الكمية المتجهة والكمية القياسية</h3>
+<div class="scroll"><table>
+<tr><th></th><th>الكمية القياسية (العددية أو المقدارية)</th><th>الكمية المتجهة</th></tr>
+<tr><td>ما الذي يحددها؟</td><td>المقدار فقط</td><td>المقدار والاتجاه</td></tr>
+<tr><td>أمثلة من المادة</td><td>المسافة، الانطلاق</td><td>الموقع، الإزاحة، السرعة، التعجيل، القوة</td></tr>
+<tr><td>الكتابة</td><td>بدون سهم: \(d\)</td><td>بسهم فوق الرمز: \(\vec{x}\)</td></tr>
+</table></div>
+<h3>الإزاحة والمسافة</h3>
+<div class="scroll"><table>
+<tr><th>الكمية</th><th>الرمز</th><th>نوعها</th><th>وحدتها</th></tr>
+<tr><td>الإزاحة</td><td>\(\vec{x}\) (بسهم)</td><td>متجهة</td><td>m وأجزاؤه (cm، mm)</td></tr>
+<tr><td>المسافة</td><td>\(d\)</td><td>قياسية</td><td>m وأجزاؤه</td></tr>
+</table></div>
+<h3>الرمز Δ (دلتا)</h3>
+<p>\(\Delta\) حرف يوناني يعني <b>التغيّر الحاصل بين قيمتين</b>، ويُحسب دائماً: <b>النهائية − الابتدائية</b>.</p>
+<div class="f">\[\Delta \vec{x} = \vec{x}_f - \vec{x}_i\]</div>
+<ul>
+<li>\(\vec{x}_f\): الموقع النهائي (تسمّيه الملزمة الإزاحة النهائية). الحرف \(f\) من final أي نهائي.</li>
+<li>\(\vec{x}_i\): الموقع الابتدائي (الإزاحة الابتدائية). الحرف \(i\) من initial أي ابتدائي.</li>
+</ul>
+<p><b>الفرق الجوهري:</b> الإزاحة تهتم بنقطتين فقط: أين بدأ الجسم وأين انتهى، مهما كان الطريق. أما المسافة فهي <b>طول الطريق كله</b> الذي قطعه الجسم.</p>
+<figure>
+<svg viewBox="0 0 330 150" role="img" aria-label="خط أعداد: جسم يبدأ عند 2 متر ويذهب إلى 7 ثم يرجع إلى 4" direction="ltr">
+<line x1="10" y1="90" x2="320" y2="90" class="k" marker-end="url(#aK)"/>
+<g class="k" stroke-width="1.5"><line x1="20" y1="85" x2="20" y2="95"/><line x1="55" y1="85" x2="55" y2="95"/><line x1="90" y1="85" x2="90" y2="95"/><line x1="125" y1="85" x2="125" y2="95"/><line x1="160" y1="85" x2="160" y2="95"/><line x1="195" y1="85" x2="195" y2="95"/><line x1="230" y1="85" x2="230" y2="95"/><line x1="265" y1="85" x2="265" y2="95"/><line x1="300" y1="85" x2="300" y2="95"/></g>
+<g text-anchor="middle"><text x="20" y="110">0</text><text x="55" y="110">1</text><text x="90" y="110">2</text><text x="125" y="110">3</text><text x="160" y="110">4</text><text x="195" y="110">5</text><text x="230" y="110">6</text><text x="265" y="110">7</text><text x="300" y="110">8</text><text x="318" y="78">x (m)</text></g>
+<path d="M90 82 C 120 28, 235 28, 265 82" class="b" marker-end="url(#aB)"/><text x="178" y="36" text-anchor="middle">5 m</text>
+<path d="M265 84 C 240 60, 185 60, 160 84" class="b" marker-end="url(#aB)"/><text x="212" y="64" text-anchor="middle">3 m</text>
+<circle cx="90" cy="90" r="6" style="fill:var(--teal)"/><circle cx="160" cy="90" r="6" class="dot"/>
+<line x1="90" y1="126" x2="160" y2="126" class="o" marker-end="url(#aO)"/><text x="125" y="146" text-anchor="middle">Δx = +2 m</text>
+</svg>
+<figcaption>بدأ الجسم عند x = 2 m (النقطة الخضراء)، ذهب إلى 7 m، ثم رجع إلى 4 m (النقطة البرتقالية).</figcaption>
+</figure>
+<ul>
+<li><b>المسافة</b> = طول الطريق كله = \(5 + 3 = 8\,\text{m}\).</li>
+<li><b>الإزاحة</b> = \(\Delta x = x_f - x_i = 4 - 2 = +2\,\text{m}\). موجبة لأن النهاية تقع على يمين البداية (في الاتجاه الموجب).</li>
+</ul>
+<div class="note">المسافة لا تكون سالبة أبداً لأنها طول. أما الإزاحة فقد تكون موجبة أو سالبة (بحسب الاتجاه) أو صفراً إذا رجع الجسم إلى نقطة بدايته.</div>
+</div>
+<dl class="defs">
+<dt>الموقع</dt><dd>كمية متجهة لها مقدار واتجاه معيّن نسبةً إلى نقطة الأصل على أحد المحاور الثلاثة للإحداثيات الكارتيزية (x, y, z).</dd>
+<dt>الإزاحة \(\vec{x}\)</dt><dd>التغيّر في موقع الجسم: \(\Delta \vec{x} = \vec{x}_f - \vec{x}_i\)، وهي كمية متجهة تقاس بالمتر وأجزائه.</dd>
+<dt>المسافة \(d\)</dt><dd>طول المسار الكلي الذي يقطعه الجسم، وهي كمية قياسية تقاس بالمتر وأجزائه.</dd>
+<dt>Δ (دلتا)</dt><dd>تعني التغيّر الحاصل بين قيمتين (النهائية − الابتدائية).</dd>
+<dt>الكمية المتجهة</dt><dd>كمية تتحدد بالمقدار والاتجاه.</dd>
+<dt>الكمية القياسية</dt><dd>كمية تتحدد بالمقدار فقط.</dd>
+</dl>
+<div class="why">
+<div><p class="q">علّل: الموقع كمية متجهة.</p><div class="a">لأنه يتحدد بمقدار (بُعد الجسم عن نقطة الأصل) واتجاه (في أي جهة منها)، ولا يكفي المقدار وحده لتحديد مكان الجسم.</div></div>
+<div><p class="q">علّل: قد تكون إزاحة جسم صفراً مع أنه قطع مسافة.</p><div class="a">لأن الإزاحة تعتمد على الموقعين الابتدائي والنهائي فقط. فإذا عاد الجسم إلى نقطة بدايته يكون \(x_f = x_i\) فتكون \(\Delta x = 0\)، بينما المسافة تجمع طول الطريق كله ذهاباً وإياباً.</div></div>
+<div><p class="q">علّل: نضع سهماً فوق رمز الإزاحة ولا نضعه فوق رمز المسافة.</p><div class="a">لأن الإزاحة كمية متجهة (مقدار واتجاه) والسهم يدل على ذلك، أما المسافة فكمية قياسية تتحدد بالمقدار فقط.</div></div>
+<div><p class="q">علّل: يمكن أن تكون الإزاحة سالبة ولا تكون المسافة سالبة.</p><div class="a">لأن الإشارة في الإزاحة تدل على الاتجاه (السالب يعني عكس الاتجاه الموجب)، أما المسافة فطول ليس له اتجاه فلا تكون إلا موجبة.</div></div>
+</div>
+<div class="oq">
+<div><p class="q">ما الفرق بين المسافة والإزاحة؟</p><div class="m">المسافة طول المسار الكلي الذي قطعه الجسم، وهي كمية قياسية (مقدار فقط) ولا تكون سالبة. الإزاحة هي التغيّر في الموقع (الموقع النهائي − الموقع الابتدائي) بغض النظر عن الطريق، وهي كمية متجهة (مقدار واتجاه) قد تكون موجبة أو سالبة أو صفراً.</div></div>
+<div><p class="q">لماذا نحتاج إلى نقطة الأصل لتحديد الموقع؟</p><div class="m">لأن الموقع يُقاس نسبةً إليها؛ فالعدد «3 m» لا معنى له إلا إذا عرفنا من أين بدأنا القياس وفي أي اتجاه.</div></div>
+<div><p class="q">ماذا تعني الإشارة السالبة في \(\Delta x = -4\,\text{m}\)؟</p><div class="m">تعني أن الجسم انتقل مسافة 4 m بعكس الاتجاه الموجب (مثلاً إلى اليسار)، أي أن موقعه النهائي أصغر من موقعه الابتدائي.</div></div>
+</div>
+<div class="calc">
+<div data-ans="7" data-unit="m"><p class="q">جسم انتقل من الموقع \(x_i = 3\,\text{m}\) إلى الموقع \(x_f = 10\,\text{m}\). احسب إزاحته.</p><ol class="s"><li>المطلوب الإزاحة، فنستعمل \(\Delta x = x_f - x_i\).</li><li>\(\Delta x = 10 - 3 = +7\,\text{m}\).</li><li>الإشارة موجبة: الجسم تحرك في الاتجاه الموجب.</li></ol></div>
+<div data-ans="-6" data-unit="m"><p class="q">عدّاء بدأ من الموقع \(x = 8\,\text{m}\) وانتهى عند \(x = 2\,\text{m}\). احسب إزاحته.</p><ol class="s"><li>\(\Delta x = x_f - x_i\) (النهائي ناقص الابتدائي دائماً).</li><li>\(\Delta x = 2 - 8 = -6\,\text{m}\).</li><li>الإشارة السالبة تعني أنه تحرك بعكس الاتجاه الموجب.</li></ol></div>
+<div data-ans="11" data-unit="m"><p class="q">طفل مشى من \(x = 0\) إلى \(x = 6\,\text{m}\) ثم رجع إلى \(x = 1\,\text{m}\). احسب المسافة الكلية التي قطعها.</p><ol class="s"><li>المسافة = طول الطريق كله، فنجمع أطوال المراحل.</li><li>المرحلة الأولى: من 0 إلى 6، طولها 6 m.</li><li>المرحلة الثانية: من 6 إلى 1، طولها 5 m.</li><li>المسافة = \(6 + 5 = 11\,\text{m}\).</li></ol></div>
+<div data-ans="1" data-unit="m"><p class="q">في السؤال السابق نفسه، احسب إزاحة الطفل.</p><ol class="s"><li>الإزاحة تعتمد على البداية والنهاية فقط.</li><li>\(\Delta x = x_f - x_i = 1 - 0 = +1\,\text{m}\).</li><li>لاحظ الفرق: المسافة 11 m والإزاحة 1 m فقط.</li></ol></div>
+</div>
+<div class="mcq">
+<div data-a="1"><p class="q">رمز الإزاحة هو:</p><ol><li data-w="d رمز المسافة لا الإزاحة، والمسافة كمية قياسية بلا سهم.">\(d\)</li><li data-w="">\(\vec{x}\)</li><li data-w="t رمز الزمن.">\(t\)</li><li data-w="a رمز التعجيل.">\(a\)</li></ol><p class="e">الإزاحة يرمز لها بـ \(\vec{x}\) مع سهم لأنها متجهة. الرمز \(d\) للمسافة.</p></div>
+<div data-a="1"><p class="q">وحدة قياس المسافة هي:</p><ol><li data-w="s (الثانية) وحدة الزمن.">s</li><li data-w="">m</li><li data-w="m/s وحدة السرعة والانطلاق، لا المسافة.">m/s</li><li data-w="kg وحدة الكتلة.">kg</li></ol><p class="e">المسافة والإزاحة تقاسان بالمتر m وأجزائه.</p></div>
+<div data-a="2"><p class="q">الرمز Δ يعني:</p><ol><li data-w="رمز المجموع هو Σ (سيغما)، أما Δ فتعني التغيّر.">المجموع</li><li data-w="رمز الزمن t، أما Δ فتعني التغيّر بين قيمتين.">الزمن</li><li data-w="">التغيّر بين قيمتين (النهائية − الابتدائية)</li><li data-w="رمز المسافة d.">المسافة</li></ol><p class="e">دلتا تعني التغيّر الحاصل بين قيمتين.</p></div>
+<div data-a="0"><p class="q">جسم بدأ حركته من \(x = 5\,\text{m}\) وعاد في النهاية إلى \(x = 5\,\text{m}\). إزاحته:</p><ol><li data-w="">صفر</li><li data-w="5 m هو الموقع نفسه، لا الإزاحة. الإزاحة = النهائي − الابتدائي = 5 − 5.">5 m</li><li data-w="10 m ناتج جمع الموقعين، والإزاحة تُحسب بالطرح لا بالجمع.">10 m</li><li data-w="يمكن تحديدها، لأن الإزاحة تحتاج الموقعين الابتدائي والنهائي فقط، وهما معلومان.">لا يمكن تحديدها</li></ol><p class="e">\(\Delta x = 5 - 5 = 0\)، لأن الموقعين الابتدائي والنهائي متساويان.</p></div>
+<div data-a="2"><p class="q">أي مما يأتي كمية قياسية؟</p><ol><li data-w="الموقع كمية متجهة لأن له مقداراً واتجاهاً نسبةً إلى نقطة الأصل.">الموقع</li><li data-w="الإزاحة كمية متجهة (لها سهم فوق رمزها).">الإزاحة</li><li data-w="">المسافة</li><li data-w="ليست كلها قياسية؛ الموقع والإزاحة متجهتان.">جميع ما سبق</li></ol><p class="e">المسافة تتحدد بالمقدار فقط. الموقع والإزاحة كميتان متجهتان.</p></div>
+<div data-a="1"><p class="q">إذا تحرك جسم من \(x = 4\,\text{m}\) إلى \(x = -2\,\text{m}\) فإن إزاحته:</p><ol><li data-w="أخطأت في الإشارة: الموقع النهائي (−2) أصغر من الابتدائي (4)، فالإزاحة سالبة.">\(+6\,\text{m}\)</li><li data-w="">\(-6\,\text{m}\)</li><li data-w="+2 ناتج جمع 4 و(−2)، والإزاحة = النهائي − الابتدائي = −2 − 4.">\(+2\,\text{m}\)</li><li data-w="−2 هو الموقع النهائي فقط، لا الإزاحة. احسب: −2 − 4.">\(-2\,\text{m}\)</li></ol><p class="e">\(\Delta x = -2 - 4 = -6\,\text{m}\). السالب يعني أنه تحرك بعكس الاتجاه الموجب.</p></div>
+</div>
+</template>
+
+<!-- ===================== الجزء 3 ===================== -->
+<template class="L" data-ch="الفصل الثاني: الحركة" data-t="السرعة المتوسطة والانطلاق المتوسط" data-short="السرعة والانطلاق" data-src="ملزمة الفصل الثاني، الصفحات 3 إلى 6">
+<div class="ex">
+<h3>الفكرة: كم بسرعة؟</h3>
+<p>الإزاحة تخبرنا أين انتهى الجسم، لكنها لا تخبرنا كم استغرق من الوقت. شخصان قطعا الإزاحة نفسها: الأول في 10 ثوانٍ والثاني في دقيقة. لكي نقارن بينهما نقسم الإزاحة على الزمن، فنحصل على <b>السرعة</b>.</p>
+<h3>السرعة المتوسطة (معدل السرعة)</h3>
+<div class="f">\[\vec{v}_{avg} = \frac{\Delta \vec{x}}{\Delta t} = \frac{\vec{x}_f - \vec{x}_i}{t_f - t_i}\]</div>
+<div class="scroll"><table>
+<tr><th>الرمز</th><th>معناه</th><th>الوحدة</th></tr>
+<tr><td>\(\vec{v}_{avg}\)</td><td>السرعة المتوسطة (avg من average أي متوسط)</td><td>m/s</td></tr>
+<tr><td>\(\vec{x}_f,\ \vec{x}_i\)</td><td>الموقع النهائي والموقع الابتدائي</td><td>m</td></tr>
+<tr><td>\(t_f,\ t_i\)</td><td>الزمن النهائي والزمن الابتدائي</td><td>s</td></tr>
+</table></div>
+<p><b>معنى الوحدة m/s:</b> متر لكل ثانية. سرعة مقدارها 5 m/s تعني أن الجسم يقطع 5 أمتار في كل ثانية. وجاءت الوحدة من قسمة المتر (وحدة الإزاحة) على الثانية (وحدة الزمن).</p>
+<div class="note">إشارة السرعة المتوسطة تأخذ إشارة الإزاحة نفسها. فإذا كانت الإزاحة بالاتجاه الموجب لمحور \(x\) فإن السرعة المتوسطة موجبة، والعكس صحيح.</div>
+<p><b>لماذا؟</b> لأن الزمن يتقدم دائماً إلى الأمام فيكون \(\Delta t\) موجباً دائماً، وبالتالي إشارة الكسر كله تتبع إشارة البسط \(\Delta x\).</p>
+<p><b>طريقة أخرى:</b> يمكن حساب معدل السرعة من متوسط السرعتين الابتدائية والنهائية:</p>
+<div class="f">\[v = \frac{v_i + v_f}{2}\]</div>
+<p>سنستعمل هذا القانون في الجزء 5 لاشتقاق معادلات الحركة بتعجيل منتظم.</p>
+<h3>الانطلاق المتوسط</h3>
+<div class="dbox"><b>الانطلاق المتوسط:</b> هو نسبة المسافة الكلية إلى الزمن الكلي، وهو من الكميات القياسية لأن المسافة من الكميات القياسية.</div>
+<div class="f">\[v_{avg} = \frac{d_{tot}}{t_{tot}}\]</div>
+<p>\(tot\) من total أي الكلي. لاحظ أن رمز الانطلاق \(v\) يُكتب <b>بدون سهم</b>.</p>
+<h3>السرعة أم الانطلاق؟</h3>
+<div class="scroll"><table>
+<tr><th></th><th>السرعة \(\vec{v}\)</th><th>الانطلاق \(v\)</th></tr>
+<tr><td>نوع الكمية</td><td>متجهة</td><td>قياسية (عددية)</td></tr>
+<tr><td>ما الذي يحددها</td><td>المقدار والاتجاه</td><td>المقدار العددي فقط</td></tr>
+<tr><td>تُحسب من</td><td>الإزاحة ÷ الزمن</td><td>المسافة ÷ الزمن</td></tr>
+<tr><td>الكتابة والوحدة</td><td>\(\vec{v}\) بسهم، m/s</td><td>\(v\) بدون سهم، m/s</td></tr>
+<tr><td>متى تتغير</td><td>بتغيّر المقدار أو الاتجاه أو كليهما</td><td>بتغيّر المقدار فقط</td></tr>
+</table></div>
+<div class="note">إذا انتقل جسم على مسار مستقيم فإن مقدار سرعته المتوسطة يساوي انطلاقه المتوسط، أي أن الانطلاق يعبّر عن المقدار العددي للسرعة.</div>
+<p><b>مثال:</b> سيارة قطعت 100 m على طريق مستقيم باتجاه واحد خلال 20 s. المسافة 100 m والإزاحة 100 m، فالانطلاق المتوسط \(= 100 / 20 = 5\,\text{m/s}\) ومقدار السرعة المتوسطة \(= 5\,\text{m/s}\) أيضاً.</p>
+<p>أما لو رجع الجسم (كمثال الجزء 2: مسافة 8 m وإزاحة 2 m خلال 4 s) فالانطلاق المتوسط \(= 8/4 = 2\,\text{m/s}\) والسرعة المتوسطة \(= 2/4 = 0.5\,\text{m/s}\). لذلك يتساويان فقط عندما يتحرك الجسم في خط مستقيم دون أن يرجع.</p>
+<h3>عدّاد السيارة</h3>
+<p>العدّاد أمام السائق يعطي رقماً فقط (مثلاً 60) ولا يعطي اتجاهاً، لذلك فهو يقيس <b>الانطلاق</b> لا السرعة.</p>
+</div>
+<dl class="defs">
+<dt>السرعة المتوسطة (معدل السرعة)</dt><dd>نسبة الإزاحة إلى الزمن: \(\vec{v}_{avg} = \dfrac{\vec{x}_f - \vec{x}_i}{t_f - t_i}\)، وهي كمية متجهة تقاس بوحدة m/s، وتأخذ إشارة الإزاحة.</dd>
+<dt>الانطلاق المتوسط</dt><dd>نسبة المسافة الكلية إلى الزمن الكلي: \(v_{avg} = \dfrac{d_{tot}}{t_{tot}}\)، وهو كمية قياسية.</dd>
+<dt>الانطلاق</dt><dd>يُعرف بمقداره العددي فقط، وهو كمية عددية (قياسية).</dd>
+<dt>السرعة</dt><dd>تُعرف بالمقدار إضافة إلى الاتجاه، فهي كمية اتجاهية.</dd>
+</dl>
+<div class="why">
+<div><p class="q">علّل: العدّاد أمام السائق في السيارة يعطي قيمة الانطلاق ولا يعطي السرعة.</p><div class="a">لأنه يعطي القيمة العددية فقط ولا يعطي الاتجاه، والسرعة كمية متجهة تحتاج إلى مقدار واتجاه.</div></div>
+<div><p class="q">علّل: يمكن أن نقول إن السيارة تتحرك بمقدار انطلاق يساوي السرعة، ولا يمكن أن نقول العكس.</p><div class="a">لأن السرعة كمية اتجاهية أما الانطلاق فكمية مقدارية، ويمكن أن يشاركها في المقدار فقط، فنقول إن الانطلاق يساوي (مقدار) السرعة. ولكن السرعة يمكن أن تتغير بتغيّر الاتجاه أو المقدار، فلا تساوي الانطلاق دائماً.</div></div>
+<div><p class="q">علّل: إشارة السرعة المتوسطة هي نفسها إشارة الإزاحة.</p><div class="a">لأن السرعة المتوسطة = الإزاحة ÷ الزمن، والزمن \(\Delta t\) موجب دائماً، فتكون إشارة الناتج هي إشارة الإزاحة.</div></div>
+<div><p class="q">علّل: الانطلاق المتوسط كمية قياسية.</p><div class="a">لأنه ناتج قسمة المسافة الكلية على الزمن الكلي، والمسافة من الكميات القياسية.</div></div>
+</div>
+<div class="oq">
+<div><p class="q">ما الفرق بين السرعة والانطلاق؟</p><div class="m">السرعة كمية متجهة تتحدد بالمقدار والاتجاه وتُحسب من الإزاحة ÷ الزمن، وتتغير بتغيّر المقدار أو الاتجاه أو كليهما. الانطلاق كمية قياسية تتحدد بالمقدار فقط وتُحسب من المسافة ÷ الزمن، ويتغير بتغيّر المقدار فقط.</div></div>
+<div><p class="q">سيارة تدور حول دوّار بانطلاق ثابت 10 m/s. هل سرعتها ثابتة؟ لماذا؟</p><div class="m">لا، سرعتها غير ثابتة لأن اتجاه حركتها يتغير باستمرار، والسرعة كمية متجهة تتغير بتغيّر الاتجاه حتى لو بقي المقدار ثابتاً. أما انطلاقها فثابت.</div></div>
+<div><p class="q">متى يتساوى مقدار السرعة المتوسطة مع الانطلاق المتوسط؟</p><div class="m">عندما يتحرك الجسم على مسار مستقيم (باتجاه واحد دون رجوع)، فتكون المسافة مساوية لمقدار الإزاحة.</div></div>
+</div>
+<div class="calc">
+<div data-ans="20" data-unit="m/s"><p class="q">سيارة انتقلت من الموقع \(x = 20\,\text{m}\) إلى الموقع \(x = 120\,\text{m}\) خلال 5 s. احسب سرعتها المتوسطة.</p><ol class="s"><li>المعطيات: \(x_i = 20\,\text{m}\)، \(x_f = 120\,\text{m}\)، \(\Delta t = 5\,\text{s}\).</li><li>القانون: \(v_{avg} = \dfrac{x_f - x_i}{\Delta t}\).</li><li>\(v_{avg} = \dfrac{120 - 20}{5} = \dfrac{100}{5} = 20\,\text{m/s}\). موجبة لأن الإزاحة موجبة.</li></ol></div>
+<div data-ans="-5" data-unit="m/s"><p class="q">جسم انتقل من الموقع \(x = 50\,\text{m}\) إلى الموقع \(x = 10\,\text{m}\) خلال 8 s. احسب سرعته المتوسطة.</p><ol class="s"><li>\(\Delta x = 10 - 50 = -40\,\text{m}\).</li><li>\(v_{avg} = \dfrac{-40}{8} = -5\,\text{m/s}\).</li><li>السرعة سالبة لأن الإزاحة سالبة: الجسم تحرك بعكس الاتجاه الموجب.</li></ol></div>
+<div data-ans="5" data-unit="m/s"><p class="q">عدّاء قطع مسافة كلية مقدارها 400 m في 80 s. احسب انطلاقه المتوسط.</p><ol class="s"><li>المعطى مسافة كلية وزمن كلي، والمطلوب الانطلاق المتوسط.</li><li>\(v_{avg} = \dfrac{d_{tot}}{t_{tot}} = \dfrac{400}{80} = 5\,\text{m/s}\).</li></ol></div>
+<div data-ans="7" data-unit="m/s"><p class="q">جسم بدأ بسرعة 4 m/s وانتهى بسرعة 10 m/s (بتعجيل منتظم). احسب معدل سرعته.</p><ol class="s"><li>القانون: \(v = \dfrac{v_i + v_f}{2}\).</li><li>\(v = \dfrac{4 + 10}{2} = \dfrac{14}{2} = 7\,\text{m/s}\).</li></ol></div>
+</div>
+<div class="mcq">
+<div data-a="2"><p class="q">وحدة قياس السرعة هي:</p><ol><li data-w="m وحدة المسافة والإزاحة.">m</li><li data-w="s وحدة الزمن.">s</li><li data-w="">m/s</li><li data-w="m/s² وحدة التعجيل، لا السرعة.">m/s²</li></ol><p class="e">السرعة = إزاحة (m) ÷ زمن (s)، فوحدتها m/s.</p></div>
+<div data-a="1"><p class="q">العدّاد أمام سائق السيارة يقيس:</p><ol><li data-w="العدّاد لا يعطي اتجاهاً، والسرعة تحتاج مقداراً واتجاهاً.">السرعة</li><li data-w="">الانطلاق</li><li data-w="الإزاحة تقاس بالمتر، أما العدّاد فيقرأ قيمة الانطلاق.">الإزاحة</li><li data-w="التعجيل هو تغيّر السرعة كل ثانية، والعدّاد يقرأ الانطلاق نفسه.">التعجيل</li></ol><p class="e">يعطي قيمة عددية بلا اتجاه، فهو يقيس الانطلاق.</p></div>
+<div data-a="0"><p class="q">الانطلاق المتوسط يساوي:</p><ol><li data-w="">المسافة الكلية ÷ الزمن الكلي</li><li data-w="الإزاحة ÷ الزمن هي السرعة المتوسطة، لا الانطلاق المتوسط.">الإزاحة ÷ الزمن</li><li data-w="هذا مقلوب القانون؛ المسافة في البسط والزمن في المقام.">الزمن ÷ المسافة</li><li data-w="نقسم المسافة على الزمن، لا نضربهما.">المسافة × الزمن</li></ol><p class="e">هذا تعريفه: \(v_{avg} = d_{tot} / t_{tot}\).</p></div>
+<div data-a="1"><p class="q">إذا كانت إزاحة جسم سالبة فإن سرعته المتوسطة:</p><ol><li data-w="السرعة المتوسطة تأخذ إشارة الإزاحة، والإزاحة هنا سالبة.">موجبة</li><li data-w="">سالبة</li><li data-w="تكون صفراً فقط إذا كانت الإزاحة صفراً.">صفر</li><li data-w="يمكن تحديدها: إشارتها هي إشارة الإزاحة لأن الزمن موجب دائماً.">لا يمكن تحديدها</li></ol><p class="e">السرعة المتوسطة تأخذ إشارة الإزاحة نفسها.</p></div>
+<div data-a="3"><p class="q">تتغير سرعة الجسم عندما يتغير:</p><ol><li data-w="ناقصة: السرعة تتغير أيضاً بتغيّر الاتجاه وحده.">مقدارها فقط</li><li data-w="ناقصة: السرعة تتغير أيضاً بتغيّر المقدار وحده.">اتجاهها فقط</li><li data-w="السرعة تتغير كلما تغيّر مقدارها أو اتجاهها.">لا تتغير أبداً</li><li data-w="">المقدار أو الاتجاه أو كلاهما</li></ol><p class="e">السرعة كمية متجهة، فتغيّر أيٍّ من المقدار أو الاتجاه يغيّرها.</p></div>
+<div data-a="0"><p class="q">أي العبارات الآتية صحيحة؟</p><ol><li data-w="">الانطلاق يعبّر عن المقدار العددي للسرعة</li><li data-w="السرعة كمية متجهة لأن لها مقداراً واتجاهاً.">السرعة كمية قياسية</li><li data-w="الانطلاق مقدار عددي فقط بلا اتجاه.">الانطلاق له اتجاه</li><li data-w="المسافة كمية قياسية (مقدار فقط).">المسافة كمية متجهة</li></ol><p class="e">الانطلاق هو المقدار العددي للسرعة دون اتجاه. باقي العبارات خاطئة.</p></div>
+</div>
+</template>
+
+<!-- ===================== الجزء 4 ===================== -->
+<template class="L" data-ch="الفصل الثاني: الحركة" data-t="الحركة بسرعة ثابتة والتعجيل" data-short="التعجيل" data-src="ملزمة الفصل الثاني، الصفحات 5 و6 و8">
+<div class="ex">
+<h3>الحركة بسرعة ثابتة</h3>
+<div class="dbox"><b>الحركة بسرعة ثابتة:</b> هي حركة جسم ما على خط مستقيم يقطع إزاحات متساوية خلال فترات زمنية متساوية.</div>
+<p><b>مثال:</b> سيارة تقطع 10 أمتار في كل ثانية:</p>
+<div class="scroll"><table>
+<tr><th>الزمن (s)</th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td></tr>
+<tr><th>الموقع (m)</th><td>0</td><td>10</td><td>20</td><td>30</td><td>40</td></tr>
+</table></div>
+<p>في كل ثانية تتحرك 10 m بالضبط، فسرعتها ثابتة: 10 m/s.</p>
+<p><b>لماذا «على خط مستقيم»؟</b> تذكّر من الجزء 3 أن السرعة متجهة، فلكي تكون ثابتة يجب أن يبقى مقدارها <b>واتجاهها</b> ثابتين، والاتجاه لا يبقى ثابتاً إلا على خط مستقيم.</p>
+<h3>التعجيل</h3>
+<p>ماذا لو تغيّرت السرعة؟ نحتاج كمية تقيس <b>مدى سرعة تغيّر السرعة</b>، وهذه الكمية هي التعجيل.</p>
+<div class="f">\[\vec{a} = \frac{\Delta \vec{v}}{\Delta t} = \frac{\vec{v}_f - \vec{v}_i}{\Delta t}\]</div>
+<div class="dbox"><b>التعجيل:</b> هو المعدل الزمني للتغيّر في سرعة الجسم، يرمز له بـ \(\vec{a}\)، وهو كمية متجهة، ويقاس بوحدة \(\text{m/s}^2\).</div>
+<p><b>«المعدل الزمني» يعني: كم يحدث من التغيّر في كل ثانية.</b> سيارة زادت سرعتها من 0 إلى 20 m/s خلال 4 s، أي أن سرعتها زادت 5 m/s في كل ثانية:</p>
+<div class="f">\[a = \frac{20 - 0}{4} = 5\ \text{m/s}^2\]</div>
+<p><b>من أين جاءت الوحدة \(\text{m/s}^2\)؟</b> التعجيل = تغيّر السرعة (m/s) ÷ الزمن (s) = \(\text{m/s}\) ÷ s = \(\text{m/s}^2\). تُقرأ: «متر لكل ثانية، في كل ثانية».</p>
+<h3>إشارة التعجيل</h3>
+<div class="scroll"><table>
+<tr><th>نوع الحركة</th><th>ماذا يحدث للسرعة؟</th><th>إشارة التعجيل</th></tr>
+<tr><td>تسارعية</td><td>تزداد</td><td>موجب</td></tr>
+<tr><td>تباطؤية</td><td>تقل</td><td>سالب</td></tr>
+</table></div>
+<p><b>مثال على التباطؤ:</b> سيارة سرعتها 20 m/s ضغط سائقها على الكوابح فأصبحت 8 m/s خلال 3 s:</p>
+<div class="f">\[a = \frac{8 - 20}{3} = \frac{-12}{3} = -4\ \text{m/s}^2\]</div>
+<p>الإشارة السالبة سببها أن السرعة النهائية أصغر من الابتدائية.</p>
+<h3>متى يكون التعجيل صفراً؟</h3>
+<p>عندما تكون السرعة ثابتة <b>المقدار والاتجاه</b>، لأن \(\Delta v = 0\) فيكون \(a = 0\).</p>
+<h3>التعجيل المركزي</h3>
+<div class="note">عند حركة سيارة على منعطف أفقي دائري بانطلاق ثابت، يمثّل تعجيلها التعجيل المركزي \(\vec{a}_c\).</div>
+<p>كيف يوجد تعجيل والانطلاق ثابت؟ لأن <b>اتجاه</b> الحركة يتغير في كل لحظة، فتتغير السرعة (لأنها متجهة)، وأي تغيّر في السرعة يعني وجود تعجيل.</p>
+<figure>
+<svg viewBox="0 0 260 200" role="img" aria-label="سيارة على مسار دائري: السرعة مماسية والتعجيل المركزي نحو المركز" direction="ltr">
+<circle cx="120" cy="105" r="70" class="k"/>
+<circle cx="120" cy="105" r="3.5" style="fill:var(--ink)"/><text x="120" y="124" text-anchor="middle">المركز</text>
+<rect x="111" y="28" width="18" height="14" rx="3" class="box"/>
+<line x1="129" y1="35" x2="196" y2="35" class="b" marker-end="url(#aB)"/><text x="202" y="39">v</text>
+<line x1="120" y1="42" x2="120" y2="82" class="o" marker-end="url(#aO)"/><text x="126" y="68">a꜀</text>
+<rect x="183" y="96" width="14" height="18" rx="3" class="box"/>
+<line x1="190" y1="114" x2="190" y2="176" class="b" marker-end="url(#aB)"/><text x="196" y="172">v</text>
+<line x1="183" y1="105" x2="146" y2="105" class="o" marker-end="url(#aO)"/><text x="156" y="98">a꜀</text>
+</svg>
+<figcaption>السرعة (أزرق) يتغير اتجاهها باستمرار مع أن مقدارها ثابت، لذلك يوجد تعجيل مركزي (برتقالي).</figcaption>
+</figure>
+</div>
+<dl class="defs">
+<dt>الحركة بسرعة ثابتة</dt><dd>حركة جسم ما على خط مستقيم يقطع إزاحات متساوية خلال فترات زمنية متساوية.</dd>
+<dt>التعجيل</dt><dd>المعدل الزمني للتغيّر في سرعة الجسم، يرمز له بـ \(\vec{a}\)، وهو كمية متجهة ويقاس بوحدة \(\text{m/s}^2\).</dd>
+<dt>التعجيل الموجب</dt><dd>تعجيل الحركة التسارعية (السرعة تزداد).</dd>
+<dt>التعجيل السالب</dt><dd>تعجيل الحركة التباطؤية (السرعة تقل).</dd>
+<dt>التعجيل المركزي \(\vec{a}_c\)</dt><dd>التعجيل الذي تمتلكه سيارة تتحرك على منعطف أفقي دائري بانطلاق ثابت.</dd>
+</dl>
+<div class="why">
+<div><p class="q">علّل: يوجد تعجيل لسيارة تسير على منعطف دائري بانطلاق ثابت.</p><div class="a">لأن اتجاه حركتها يتغير باستمرار فتتغير سرعتها (السرعة كمية متجهة)، وتغيّر السرعة يعني وجود تعجيل، ويسمّى التعجيل المركزي.</div></div>
+<div><p class="q">علّل: التعجيل كمية متجهة.</p><div class="a">لأنه ناتج عن تغيّر السرعة، والسرعة كمية متجهة، فيكون للتعجيل مقدار واتجاه.</div></div>
+<div><p class="q">علّل: يكون تعجيل الجسم صفراً عندما يتحرك بسرعة ثابتة المقدار والاتجاه.</p><div class="a">لأن السرعة لا تتغير مقداراً ولا اتجاهاً فيكون \(\Delta v = 0\)، وبالتالي \(a = \Delta v / \Delta t = 0\).</div></div>
+<div><p class="q">علّل: يكون تعجيل السيارة سالباً عند الضغط على الكوابح.</p><div class="a">لأن سرعتها تتناقص فتكون \(v_f\) أصغر من \(v_i\) و\(\Delta v\) سالبة، وهذه حركة تباطؤية تعجيلها سالب.</div></div>
+</div>
+<div class="oq">
+<div><p class="q">ما معنى أن تعجيل جسم يساوي \(3\,\text{m/s}^2\)؟</p><div class="m">معناه أن سرعة الجسم تزداد بمقدار 3 m/s في كل ثانية.</div></div>
+<div><p class="q">هل يمكن أن يكون لجسم تعجيل مع أن انطلاقه ثابت؟ مثّل لذلك.</p><div class="m">نعم، عندما يتغير اتجاه حركته مع بقاء مقدار السرعة ثابتاً، مثل سيارة على منعطف أفقي دائري بانطلاق ثابت؛ فلها تعجيل مركزي لأن سرعتها تتغير بتغيّر الاتجاه.</div></div>
+<div><p class="q">ما الفرق بين التعجيل الموجب والتعجيل السالب؟</p><div class="m">التعجيل الموجب يكون في الحركة التسارعية حيث تزداد السرعة، والتعجيل السالب يكون في الحركة التباطؤية حيث تقل السرعة.</div></div>
+</div>
+<div class="calc">
+<div data-ans="5" data-unit="m/s²"><p class="q">سيارة زادت سرعتها من 10 m/s إلى 30 m/s خلال 4 s. احسب تعجيلها.</p><ol class="s"><li>المعطيات: \(v_i = 10\)، \(v_f = 30\)، \(\Delta t = 4\,\text{s}\).</li><li>\(a = \dfrac{v_f - v_i}{\Delta t} = \dfrac{30 - 10}{4} = \dfrac{20}{4}\).</li><li>\(a = 5\,\text{m/s}^2\). موجب لأن الحركة تسارعية.</li></ol></div>
+<div data-ans="-4" data-unit="m/s²"><p class="q">دراجة تباطأت من 12 m/s إلى 4 m/s خلال 2 s. احسب تعجيلها.</p><ol class="s"><li>\(a = \dfrac{4 - 12}{2} = \dfrac{-8}{2}\).</li><li>\(a = -4\,\text{m/s}^2\). سالب لأن الحركة تباطؤية.</li></ol></div>
+<div data-ans="0" data-unit="m/s²"><p class="q">قطار يتحرك على سكة مستقيمة بسرعة ثابتة مقدارها 25 m/s لمدة 10 s. احسب تعجيله.</p><ol class="s"><li>السرعة ثابتة المقدار والاتجاه، إذن \(v_f = v_i = 25\).</li><li>\(a = \dfrac{25 - 25}{10} = 0\).</li></ol></div>
+<div data-ans="60" data-unit="m"><p class="q">جسم يتحرك بسرعة ثابتة فيقطع 15 m في كل ثانية. ما إزاحته خلال 4 s؟</p><ol class="s"><li>السرعة ثابتة: إزاحات متساوية في أزمنة متساوية، 15 m كل ثانية.</li><li>الإزاحة = \(15 \times 4 = 60\,\text{m}\).</li></ol></div>
+</div>
+<div class="mcq">
+<div data-a="2"><p class="q">وحدة قياس التعجيل هي:</p><ol><li data-w="m/s وحدة السرعة. التعجيل هو تغيّر السرعة في كل ثانية، فنقسم مرة أخرى على s.">m/s</li><li data-w="m وحدة المسافة.">m</li><li data-w="">m/s²</li><li data-w="N وحدة القوة.">N</li></ol><p class="e">التعجيل = (m/s) ÷ s = m/s².</p></div>
+<div data-a="1"><p class="q">يكون التعجيل صفراً عندما:</p><ol><li data-w="الانطلاق الثابت وحده لا يكفي؛ إذا تغيّر الاتجاه (كما في المنعطف) يوجد تعجيل.">يكون الانطلاق ثابتاً فقط</li><li data-w="">تكون السرعة ثابتة المقدار والاتجاه</li><li data-w="في الحركة الدائرية يتغير الاتجاه، فيوجد تعجيل مركزي.">يتحرك الجسم في دائرة</li><li data-w="إذا زادت السرعة فالتعجيل موجب، لا صفر.">تزداد السرعة</li></ol><p class="e">إذا كانت السرعة ثابتة مقداراً واتجاهاً فإن Δv = 0. أما الانطلاق الثابت وحده فلا يكفي (مثال المنعطف الدائري).</p></div>
+<div data-a="1"><p class="q">في الحركة التباطؤية يكون التعجيل:</p><ol><li data-w="التعجيل الموجب للحركة التسارعية، حيث تزداد السرعة.">موجباً</li><li data-w="">سالباً</li><li data-w="التعجيل يكون صفراً عندما لا تتغير السرعة، أما في التباطؤ فالسرعة تقل.">صفراً</li><li data-w="«ثابت دائماً» لا يحدد الإشارة، والسؤال عن إشارة تعجيل التباطؤ.">ثابتاً دائماً</li></ol><p class="e">السرعة تقل فيكون Δv سالباً، والتعجيل سالباً.</p></div>
+<div data-a="3"><p class="q">سيارة تسير على منعطف أفقي دائري بانطلاق ثابت، فإن لها:</p><ol><li data-w="سرعتها غير ثابتة لأن اتجاهها يتغير باستمرار.">سرعة ثابتة</li><li data-w="التعجيل ليس صفراً لأن السرعة تتغير بتغيّر الاتجاه.">تعجيلاً صفرياً</li><li data-w="الإزاحة تتغير مع حركتها على المنعطف، وليست صفراً دائماً.">إزاحة صفرية دائماً</li><li data-w="">تعجيلاً مركزياً</li></ol><p class="e">اتجاه السرعة يتغير فيوجد تعجيل، وهو التعجيل المركزي.</p></div>
+<div data-a="0"><p class="q">«حركة جسم على خط مستقيم يقطع إزاحات متساوية خلال فترات زمنية متساوية» هذا تعريف:</p><ol><li data-w="">الحركة بسرعة ثابتة</li><li data-w="التعجيل هو المعدل الزمني لتغيّر السرعة، لا قطع إزاحات متساوية.">التعجيل</li><li data-w="الاهتزازية ذهاب وإياب حول موضع الاستقرار، لا حركة على خط مستقيم.">الحركة الاهتزازية</li><li data-w="في السقوط الحر تزداد السرعة، فلا يقطع الجسم إزاحات متساوية في أزمنة متساوية.">السقوط الحر</li></ol><p class="e">هذا نص تعريف الحركة بسرعة ثابتة.</p></div>
+<div data-a="2"><p class="q">التعجيل هو المعدل الزمني للتغيّر في:</p><ol><li data-w="المعدل الزمني لتغيّر الموقع هو السرعة، لا التعجيل.">الموقع</li><li data-w="المسافة ÷ الزمن هي الانطلاق.">المسافة</li><li data-w="">السرعة</li><li data-w="الكتلة لا تدخل في تعريف التعجيل.">الكتلة</li></ol><p class="e">\(a = \Delta v / \Delta t\): التغيّر في السرعة لكل وحدة زمن.</p></div>
+</div>
+</template>
+
+<!-- ===================== الجزء 5 ===================== -->
+<template class="L" data-ch="الفصل الثاني: الحركة" data-t="معادلات الحركة الخطية بتعجيل منتظم واشتقاقاتها" data-short="معادلات الحركة" data-src="ملزمة الفصل الثاني، الصفحة 7، وملخص الاشتقاقات">
+<div class="ex">
+<h3>متى نستعمل هذه المعادلات؟</h3>
+<p>عندما يتحرك الجسم على <b>خط مستقيم</b> بـ<b>تعجيل منتظم</b>، أي أن تعجيله ثابت لا يتغير طوال الحركة. «نستخدم هذه المعادلات في حل المسائل».</p>
+<h3>الرموز</h3>
+<div class="scroll"><table>
+<tr><th>الرمز</th><th>معناه</th><th>الوحدة</th></tr>
+<tr><td>\(v_f\)</td><td>السرعة النهائية</td><td>m/s</td></tr>
+<tr><td>\(v_i\)</td><td>السرعة الابتدائية</td><td>m/s</td></tr>
+<tr><td>\(a\)</td><td>التعجيل الخطي المنتظم</td><td>m/s²</td></tr>
+<tr><td>\(t\) أو \(\Delta t\)</td><td>الزمن</td><td>s</td></tr>
+<tr><td>\(\Delta x\)</td><td>الإزاحة</td><td>m</td></tr>
+</table></div>
+<h3>المعادلات</h3>
+<div class="f">\[(1)\quad v_f = v_i + a\,\Delta t\]</div>
+<div class="f">\[(2)\quad v_f^2 = v_i^2 + 2a\,\Delta x\]</div>
+<div class="f">\[(3)\quad \Delta x = v_i\,t + \tfrac{1}{2}a\,t^2\]</div>
+<div class="f">\[(4)\quad \Delta x = \frac{v_i + v_f}{2}\,\Delta t\]</div>
+<div class="note">1. إذا بدأ الجسم الحركة من السكون فإن \(v_i = 0\). 2. إذا توقف عن الحركة فإن \(v_f = 0\).</div>
+
+<h3>كيف تختار المعادلة المناسبة؟</h3>
+<p>كل معادلة تربط أربع كميات وتغيب عنها كمية واحدة. هذه هي الفكرة الذهبية:</p>
+<div class="scroll"><table>
+<tr><th>المعادلة</th><th>الكمية الغائبة عنها</th><th>نستعملها عندما…</th></tr>
+<tr><td>(1) \(v_f = v_i + a\Delta t\)</td><td>الإزاحة \(\Delta x\)</td><td>لا تُعطى الإزاحة ولا تُطلب</td></tr>
+<tr><td>(2) \(v_f^2 = v_i^2 + 2a\Delta x\)</td><td>الزمن \(t\)</td><td>لا يُعطى الزمن ولا يُطلب</td></tr>
+<tr><td>(3) \(\Delta x = v_i t + \frac12 a t^2\)</td><td>السرعة النهائية \(v_f\)</td><td>لا تُعطى \(v_f\) ولا تُطلب</td></tr>
+<tr><td>(4) \(\Delta x = \frac{v_i+v_f}{2}\Delta t\)</td><td>التعجيل \(a\)</td><td>لا يُعطى التعجيل ولا يُطلب</td></tr>
+</table></div>
+<div class="tip"><ol><li>اكتب المعطيات بالرموز. ترجم الكلمات: «من السكون» تعني \(v_i = 0\)، و«توقف» تعني \(v_f = 0\)، و«يتباطأ» تعني أن \(a\) سالب.</li><li>حدّد المطلوب.</li><li>ابحث عن الكمية التي لم تُذكر ولم تُطلب، واختر المعادلة التي لا تحتوي عليها.</li><li>عوّض واحسب، واكتب الوحدة.</li></ol></div>
+<p><b>مثال:</b> جسم بدأ الحركة من السكون بتعجيل \(4\,\text{m/s}^2\) لمدة 5 s. احسب سرعته النهائية.</p>
+<p>المعطيات: \(v_i = 0\)، \(a = 4\)، \(t = 5\)، والمطلوب \(v_f\). الإزاحة لم تُذكر ولم تُطلب، إذن نستعمل المعادلة (1): \(v_f = 0 + 4 \times 5 = 20\,\text{m/s}\).</p>
+
+<h3>الاشتقاق الأول: الإزاحة بدلالة السرعتين والزمن</h3>
+<p><b>صيغة السؤال:</b> اشتق معادلة الإزاحة \(\Delta x\) بدلالة السرعة الابتدائية \(v_i\) والنهائية \(v_f\) والزمن \(\Delta t\).</p>
+<p class="tip">نساوي بين قانونَي السرعة المتوسطة.</p>
+<ol>
+<li>لدينا قانونان للسرعة المتوسطة: \(v_{avg} = \dfrac{\Delta x}{\Delta t}\) و\(v_{avg} = \dfrac{v_i + v_f}{2}\).</li>
+<li>نساوي الطرفين لأن كليهما يساوي \(v_{avg}\): \(\dfrac{\Delta x}{\Delta t} = \dfrac{v_i + v_f}{2}\).</li>
+<li>نضرب طرفي المعادلة في \(\Delta t\) للتخلص من المقام:</li>
+</ol>
+<div class="f">\[\Delta x = \left(\frac{v_i + v_f}{2}\right)\Delta t\]</div>
+
+<h3>الاشتقاق الثاني: السرعة النهائية بدلالة التعجيل والزمن</h3>
+<p><b>صيغة السؤال:</b> اشتق معادلة السرعة النهائية \(v_f\) بدلالة السرعة الابتدائية \(v_i\) والتعجيل \(a\) والزمن \(\Delta t\).</p>
+<p class="tip">نبدأ من قانون تعريف التعجيل.</p>
+<ol>
+<li>\(a = \dfrac{\Delta v}{\Delta t} = \dfrac{v_f - v_i}{\Delta t}\).</li>
+<li>نضرب وسطين في طرفين (نضرب في \(\Delta t\)): \(a\,\Delta t = v_f - v_i\).</li>
+<li>ننقل \((-v_i)\) إلى الطرف الثاني فتتغير إشارتها إلى موجب:</li>
+</ol>
+<div class="f">\[v_f = v_i + a\,\Delta t\]</div>
+
+<h3>الاشتقاق الثالث: الإزاحة بدلالة التعجيل والزمن</h3>
+<p><b>صيغة السؤال:</b> اشتق معادلة الإزاحة \(\Delta x\) بدلالة السرعة الابتدائية \(v_i\) والتعجيل \(a\) والزمن \(\Delta t\).</p>
+<p class="tip">نعوّض نتيجة الاشتقاق الثاني داخل نتيجة الاشتقاق الأول.</p>
+<ol>
+<li>نبدأ من: \(\Delta x = \left(\dfrac{v_i + v_f}{2}\right)\Delta t\).</li>
+<li>نعوّض \(v_f = v_i + a\Delta t\): \(\Delta x = \left(\dfrac{v_i + (v_i + a\Delta t)}{2}\right)\Delta t\).</li>
+<li>نجمع \(v_i + v_i = 2v_i\) ونوزّع \(\Delta t\) على القوس: \(\Delta x = \dfrac{2v_i\,\Delta t + a(\Delta t)^2}{2}\).</li>
+<li>نوزّع المقام (2) على البسط ونختصر:</li>
+</ol>
+<div class="f">\[\Delta x = v_i\,\Delta t + \tfrac{1}{2}a(\Delta t)^2\]</div>
+<div class="warn">الاشتقاق الرابع غير مطلوب منكم. احفظوا القانون النهائي فقط لحل المسائل: \(v_f^2 = v_i^2 + 2a\Delta x\)، وإذا بدأ الجسم من السكون فإن \(v_i = 0\).</div>
+</div>
+<dl class="defs">
+<dt>الحركة الخطية بتعجيل منتظم</dt><dd>حركة على خط مستقيم يكون فيها التعجيل ثابتاً، وتنطبق عليها معادلات الحركة الأربع.</dd>
+<dt>\(v_i = 0\)</dt><dd>عندما يبدأ الجسم الحركة من السكون.</dd>
+<dt>\(v_f = 0\)</dt><dd>عندما يتوقف الجسم عن الحركة.</dd>
+<dt>المعادلات</dt><dd>\(v_f = v_i + a\Delta t\)، \(v_f^2 = v_i^2 + 2a\Delta x\)، \(\Delta x = v_i t + \frac12 a t^2\)، \(\Delta x = \frac{v_i+v_f}{2}\Delta t\).</dd>
+</dl>
+<div class="why">
+<div><p class="q">علّل: عند بدء الحركة من السكون نعوّض \(v_i = 0\).</p><div class="a">لأن الجسم الساكن لا يتحرك، فسرعته في لحظة بدء الحركة تساوي صفراً.</div></div>
+<div><p class="q">علّل: نعوّض \(v_f = 0\) عندما يتوقف الجسم.</p><div class="a">لأن الجسم المتوقف سرعته صفر في نهاية الحركة.</div></div>
+<div><p class="q">علّل: في الاشتقاق الأول نساوي بين القانونين \(\dfrac{\Delta x}{\Delta t}\) و\(\dfrac{v_i + v_f}{2}\).</p><div class="a">لأن كليهما يساوي السرعة المتوسطة نفسها \(v_{avg}\)، والكميتان المساويتان لكمية واحدة متساويتان.</div></div>
+<div><p class="q">علّل: نختار المعادلة \(v_f^2 = v_i^2 + 2a\Delta x\) عندما لا يُعطى الزمن ولا يُطلب.</p><div class="a">لأنها المعادلة الوحيدة التي لا تحتوي على الزمن.</div></div>
+</div>
+<div class="oq">
+<div><p class="q">اشتق معادلة السرعة النهائية \(v_f = v_i + a\Delta t\) مع ذكر سبب كل خطوة.</p><div class="m">نبدأ من تعريف التعجيل: a = (vf − vi) / Δt. نضرب الطرفين في Δt للتخلص من المقام: a·Δt = vf − vi. ننقل (−vi) إلى الطرف الآخر فتصبح موجبة: vf = vi + a·Δt.</div></div>
+<div><p class="q">اشتق معادلة الإزاحة \(\Delta x = v_i\Delta t + \frac12 a(\Delta t)^2\).</p><div class="m">نبدأ من Δx = ((vi + vf)/2)·Δt، ونعوّض vf = vi + a·Δt فتصبح Δx = ((2vi + a·Δt)/2)·Δt = (2vi·Δt + a(Δt)²)/2، ثم نوزع المقام فنحصل على Δx = vi·Δt + ½·a·(Δt)².</div></div>
+<div><p class="q">متى نستعمل المعادلة \(v_f^2 = v_i^2 + 2a\Delta x\)؟ وما المعادلة المناسبة إذا لم يُعطَ التعجيل ولم يُطلب؟</p><div class="m">نستعمل vf² = vi² + 2aΔx عندما لا يُعطى الزمن ولا يُطلب، لأنها لا تحتوي على الزمن. وإذا لم يُعطَ التعجيل ولم يُطلب نستعمل Δx = ((vi + vf)/2)·Δt لأنها لا تحتوي على التعجيل.</div></div>
+</div>
+<div class="calc">
+<div data-ans="12" data-unit="m/s"><p class="q">جسم بدأ الحركة من السكون بتعجيل \(3\,\text{m/s}^2\) لمدة 4 s. احسب سرعته النهائية.</p><ol class="s"><li>المعطيات: \(v_i = 0\) (من السكون)، \(a = 3\)، \(t = 4\). المطلوب \(v_f\).</li><li>الإزاحة غائبة، فنستعمل المعادلة (1): \(v_f = v_i + a\Delta t\).</li><li>\(v_f = 0 + 3 \times 4 = 12\,\text{m/s}\).</li></ol></div>
+<div data-ans="24" data-unit="m"><p class="q">للجسم نفسه، احسب إزاحته خلال الثواني الأربع.</p><ol class="s"><li>المطلوب \(\Delta x\)، والمعطيات \(v_i, a, t\). نستعمل المعادلة (3).</li><li>\(\Delta x = 0 \times 4 + \tfrac12 \times 3 \times 4^2\).</li><li>\(\Delta x = \tfrac12 \times 3 \times 16 = 24\,\text{m}\).</li></ol></div>
+<div data-ans="125" data-unit="m"><p class="q">سيارة سرعتها 20 m/s تسارعت بتعجيل \(2\,\text{m/s}^2\) حتى أصبحت سرعتها 30 m/s. احسب الإزاحة التي قطعتها.</p><ol class="s"><li>المعطيات: \(v_i = 20\)، \(v_f = 30\)، \(a = 2\). الزمن غائب، فنستعمل المعادلة (2).</li><li>\(30^2 = 20^2 + 2 \times 2 \times \Delta x\)، أي \(900 = 400 + 4\Delta x\).</li><li>\(4\Delta x = 500\) فيكون \(\Delta x = 125\,\text{m}\).</li></ol></div>
+<div data-ans="40" data-unit="m"><p class="q">جسم سرعته الابتدائية 6 m/s والنهائية 14 m/s خلال 4 s. احسب إزاحته.</p><ol class="s"><li>التعجيل غائب، فنستعمل المعادلة (4).</li><li>\(\Delta x = \dfrac{6 + 14}{2} \times 4 = 10 \times 4 = 40\,\text{m}\).</li></ol></div>
+</div>
+<div class="mcq">
+<div data-a="1"><p class="q">المعادلة التي لا تحتوي على الزمن هي:</p><ol><li data-w="هذه المعادلة تحتوي على الزمن Δt.">\(v_f = v_i + a\Delta t\)</li><li data-w="">\(v_f^2 = v_i^2 + 2a\Delta x\)</li><li data-w="هذه المعادلة تحتوي على الزمن t.">\(\Delta x = v_i t + \frac12 a t^2\)</li><li data-w="هذه المعادلة تحتوي على الزمن Δt.">\(\Delta x = \frac{v_i+v_f}{2}\Delta t\)</li></ol><p class="e">المعادلة الثانية لا تحتوي على t، لذلك نستعملها عندما لا يُعطى الزمن ولا يُطلب.</p></div>
+<div data-a="0"><p class="q">عبارة «بدأ الجسم الحركة من السكون» تعني:</p><ol><li data-w="">\(v_i = 0\)</li><li data-w="vf = 0 تعني أن الجسم توقف في النهاية، لا أنه بدأ من السكون.">\(v_f = 0\)</li><li data-w="a = 0 تعني أن السرعة ثابتة، وهذا غير مذكور.">\(a = 0\)</li><li data-w="Δx = 0 تعني أن الجسم رجع إلى نقطة بدايته.">\(\Delta x = 0\)</li></ol><p class="e">السكون في البداية يعني أن السرعة الابتدائية صفر.</p></div>
+<div data-a="2"><p class="q">في اشتقاق \(v_f = v_i + a\Delta t\) نبدأ من:</p><ol><li data-w="قانونا السرعة المتوسطة هما مفتاح الاشتقاق الأول، لا الثاني.">قانون السرعة المتوسطة</li><li data-w="قانون الانطلاق لا يُستعمل في هذا الاشتقاق.">قانون الانطلاق</li><li data-w="">تعريف التعجيل</li><li data-w="قانون الإزاحة ناتج الاشتقاقين الأول والثالث، وليس نقطة البداية هنا.">قانون الإزاحة</li></ol><p class="e">مفتاح الاشتقاق الثاني: نبدأ من \(a = (v_f - v_i)/\Delta t\).</p></div>
+<div data-a="3"><p class="q">نحصل على \(\Delta x = v_i\Delta t + \frac12 a(\Delta t)^2\) بتعويض:</p><ol><li data-w="الترتيب معكوس: نعوّض معادلة vf (الثانية) داخل معادلة Δx (الأولى).">الأولى في الثانية</li><li data-w="لا نستعمل قانون الانطلاق في هذا الاشتقاق.">قانون الانطلاق في التعجيل</li><li data-w="العكس: نعوّض السرعة النهائية داخل معادلة الإزاحة.">الإزاحة في السرعة</li><li data-w="">معادلة \(v_f\) داخل معادلة \(\Delta x\) بدلالة السرعتين</li></ol><p class="e">مفتاح الاشتقاق الثالث: نعوّض \(v_f = v_i + a\Delta t\) داخل \(\Delta x = \frac{v_i+v_f}{2}\Delta t\).</p></div>
+<div data-a="3"><p class="q">لحساب الإزاحة وقد أُعطيت \(v_i\) و\(v_f\) و\(t\) فقط، نستعمل:</p><ol><li data-w="هذه المعادلة لا تحتوي على الإزاحة المطلوبة.">\(v_f = v_i + a\Delta t\)</li><li data-w="هذه المعادلة تحتاج التعجيل، وهو غير معطى.">\(v_f^2 = v_i^2 + 2a\Delta x\)</li><li data-w="هذه المعادلة تحتاج التعجيل، وهو غير معطى.">\(\Delta x = v_i t + \frac12 a t^2\)</li><li data-w="">\(\Delta x = \frac{v_i+v_f}{2}\Delta t\)</li></ol><p class="e">التعجيل غير معطى وغير مطلوب، والمعادلة الرابعة لا تحتوي عليه.</p></div>
+<div data-a="1"><p class="q">الاشتقاق غير المطلوب منكم هو اشتقاق:</p><ol><li data-w="هذا اشتقاق مطلوب (الاشتقاق الثاني).">\(v_f = v_i + a\Delta t\)</li><li data-w="">\(v_f^2 = v_i^2 + 2a\Delta x\)</li><li data-w="هذا اشتقاق مطلوب (الاشتقاق الثالث).">\(\Delta x = v_i\Delta t + \frac12 a(\Delta t)^2\)</li><li data-w="هذا اشتقاق مطلوب (الاشتقاق الأول).">\(\Delta x = \frac{v_i+v_f}{2}\Delta t\)</li></ol><p class="e">حسب الملاحظة المهمة: الاشتقاق الرابع غير مطلوب، ونحفظ قانونه النهائي فقط.</p></div>
+</div>
+</template>
+
+<!-- ===================== الجزء 6 ===================== -->
+<template class="L" data-ch="الفصل الثاني: الحركة" data-t="حل مسألة السيارة خطوة بخطوة" data-short="مسألة السيارة" data-src="ورقة «حل مسائل الفصل الثاني»، السؤال الأول">
+<div class="ex">
+<p>نص السؤال مختصر في الملف («سيارة تتحرك بسرعة 30 m/s…»)، فأعدنا صياغته كاملاً من المعطيات والحل الموجودين في الورقة:</p>
+<div class="dbox"><b>س1:</b> سيارة تتحرك بسرعة 30 m/s، ضغط سائقها على الكوابح فتباطأت بتعجيل ثابت مقداره \(6\,\text{m/s}^2\). احسب: (1) سرعتها بعد 2 s من بدء التباطؤ. (2) الزمن اللازم لتتوقف. (3) المسافة التي تقطعها حتى تتوقف.</div>
+<h3>الخطوة صفر: المعطيات</h3>
+<div class="f">\[v_i = 30\ \text{m/s},\qquad a = -6\ \text{m/s}^2\]</div>
+<p><b>لماذا التعجيل سالب؟</b> لأن السيارة تتباطأ (سرعتها تقل)، والحركة التباطؤية تعجيلها سالب (الجزء 4). هذه أهم نقطة في المسألة.</p>
+<h3>المطلب (1): السرعة بعد 2 s</h3>
+<p>المعطى: \(v_i\)، \(a\)، \(\Delta t = 2\). المطلوب: \(v_f\). الإزاحة غائبة، فنستعمل المعادلة (1):</p>
+<div class="f">\[v_f = v_i + a\,\Delta t = 30 + (-6)(2) = 30 - 12 = 18\ \text{m/s}\]</div>
+<p><b>معنى النتيجة:</b> السيارة تفقد 6 m/s كل ثانية، ففي ثانيتين فقدت 12 m/s.</p>
+<h3>المطلب (2): زمن التوقف</h3>
+<p>«تتوقف» تعني \(v_f = 0\). المطلوب \(\Delta t\)، والإزاحة غائبة، فنستعمل المعادلة (1) مرة أخرى:</p>
+<div class="f">\[0 = 30 - 6\,\Delta t \;\Rightarrow\; 6\,\Delta t = 30 \;\Rightarrow\; \Delta t = \frac{30}{6} = 5\ \text{s}\]</div>
+<p><b>تحقّق ذهني:</b> تفقد 6 m/s كل ثانية، و\(6 \times 5 = 30\)، أي أنها فقدت سرعتها كلها. ✓</p>
+<h3>المطلب (3): المسافة حتى التوقف</h3>
+<p>\(v_f = 0\)، والمطلوب \(\Delta x\). نستعمل المعادلة (2) لأنها تعطينا الإزاحة مباشرة من المعطيات الأصلية دون الحاجة إلى الزمن:</p>
+<div class="f">\[0 = (30)^2 + 2(-6)\,\Delta x \;\Rightarrow\; 0 = 900 - 12\,\Delta x \;\Rightarrow\; \Delta x = \frac{900}{12} = 75\ \text{m}\]</div>
+<div class="note">اعتبرنا \(v_f = 0\) لأن السيارة تتوقف عن الحركة.</div>
+<p><b>تحقّق بطريقة ثانية:</b> بالمعادلة (4): \(\Delta x = \dfrac{30 + 0}{2} \times 5 = 15 \times 5 = 75\,\text{m}\). ✓ النتيجتان متطابقتان.</p>
+<h3>أخطاء شائعة</h3>
+<ul>
+<li>نسيان إشارة السالب في التعجيل: تصبح السرعة بعد 2 s \(30 + 12 = 42\,\text{m/s}\)، وهذا غير منطقي لأن السيارة تتباطأ.</li>
+<li>نسيان تربيع \(v_i\) في المعادلة (2): يجب أن نكتب \(30^2 = 900\) لا 30.</li>
+</ul>
+</div>
+<dl class="defs">
+<dt>«يتباطأ / يضغط على الكوابح»</dt><dd>التعجيل سالب.</dd>
+<dt>«يتوقف»</dt><dd>\(v_f = 0\).</dd>
+<dt>«من السكون»</dt><dd>\(v_i = 0\).</dd>
+<dt>خطوات الحل</dt><dd>المعطيات بالرموز ← المطلوب ← الكمية الغائبة ← المعادلة ← التعويض بالإشارات ← الوحدة.</dd>
+</dl>
+<div class="why">
+<div><p class="q">علّل: عوّضنا التعجيل في المسألة بإشارة سالبة.</p><div class="a">لأن السيارة تتباطأ (تتناقص سرعتها)، والتعجيل في الحركة التباطؤية سالب.</div></div>
+<div><p class="q">علّل: عوّضنا \(v_f = 0\) في المطلبين الثاني والثالث.</p><div class="a">لأن السيارة تتوقف عن الحركة، فسرعتها النهائية صفر.</div></div>
+<div><p class="q">علّل: استعملنا المعادلة \(v_f^2 = v_i^2 + 2a\Delta x\) في المطلب الثالث.</p><div class="a">لأنها تربط \(v_f\) و\(v_i\) و\(a\) و\(\Delta x\) دون الحاجة إلى الزمن، فنحسب الإزاحة مباشرة من المعطيات الأصلية.</div></div>
+</div>
+<div class="oq">
+<div><p class="q">لماذا لا يمكن أن تكون سرعة السيارة بعد 2 s أكبر من 30 m/s؟</p><div class="m">لأن السيارة تتباطأ بتعجيل سالب، فسرعتها تقل مع الزمن، ولا يمكن أن تزيد على سرعتها الابتدائية 30 m/s.</div></div>
+<div><p class="q">لو نسيت الإشارة السالبة للتعجيل، ماذا ستكون نتيجة المطلب الأول؟ ولماذا هي غير منطقية؟</p><div class="m">ستكون vf = 30 + 6×2 = 42 m/s، وهي غير منطقية لأن السيارة تتباطأ فيجب أن تقل سرعتها لا أن تزيد.</div></div>
+<div><p class="q">اشرح كيف اخترت المعادلة في المطلب الثاني.</p><div class="m">المعطى vi = 30 و a = −6 و vf = 0 (لأنها تتوقف)، والمطلوب الزمن. الإزاحة غير معطاة وغير مطلوبة، فنختار المعادلة التي لا تحتوي على الإزاحة: vf = vi + a·Δt.</div></div>
+</div>
+<div class="calc">
+<div data-ans="8" data-unit="m/s"><p class="q">سيارة سرعتها 20 m/s تتباطأ بتعجيل مقداره \(4\,\text{m/s}^2\). احسب سرعتها بعد 3 s.</p><ol class="s"><li>المعطيات: \(v_i = 20\)، \(a = -4\) (تتباطأ)، \(t = 3\).</li><li>\(v_f = v_i + a\Delta t = 20 + (-4)(3) = 20 - 12\).</li><li>\(v_f = 8\,\text{m/s}\).</li></ol></div>
+<div data-ans="5" data-unit="s"><p class="q">للسيارة نفسها، احسب الزمن اللازم لتتوقف.</p><ol class="s"><li>تتوقف: \(v_f = 0\).</li><li>\(0 = 20 - 4\Delta t\) فيكون \(4\Delta t = 20\).</li><li>\(\Delta t = 5\,\text{s}\).</li></ol></div>
+<div data-ans="50" data-unit="m"><p class="q">للسيارة نفسها، احسب المسافة التي تقطعها حتى تتوقف.</p><ol class="s"><li>\(v_f^2 = v_i^2 + 2a\Delta x\) مع \(v_f = 0\).</li><li>\(0 = 400 + 2(-4)\Delta x = 400 - 8\Delta x\).</li><li>\(\Delta x = 400 / 8 = 50\,\text{m}\).</li></ol></div>
+<div data-ans="5" data-unit="s"><p class="q">دراجة نارية بدأت من السكون وتسارعت بتعجيل \(5\,\text{m/s}^2\) حتى بلغت سرعتها 25 m/s. احسب الزمن اللازم.</p><ol class="s"><li>\(v_i = 0\)، \(a = 5\)، \(v_f = 25\). المطلوب الزمن، والإزاحة غائبة.</li><li>\(25 = 0 + 5\Delta t\).</li><li>\(\Delta t = 5\,\text{s}\).</li></ol></div>
+</div>
+<div class="mcq">
+<div data-a="1"><p class="q">في مسألة السيارة، قيمة التعجيل التي نعوّضها هي:</p><ol><li data-w="نسيت الإشارة: السيارة تتباطأ، فالتعجيل سالب.">\(+6\,\text{m/s}^2\)</li><li data-w="">\(-6\,\text{m/s}^2\)</li><li data-w="30 m/s هي السرعة الابتدائية، لا التعجيل.">\(30\,\text{m/s}^2\)</li><li data-w="التعجيل ليس صفراً لأن سرعة السيارة تتغير.">صفر</li></ol><p class="e">السيارة تتباطأ فالتعجيل سالب.</p></div>
+<div data-a="0"><p class="q">لحساب زمن توقف السيارة نعوّض:</p><ol><li data-w="">\(v_f = 0\)</li><li data-w="vi = 30 m/s لأن السيارة كانت تتحرك في البداية.">\(v_i = 0\)</li><li data-w="التعجيل −6 وليس صفراً.">\(a = 0\)</li><li data-w="السيارة تقطع مسافة قبل أن تتوقف، فالإزاحة ليست صفراً.">\(\Delta x = 0\)</li></ol><p class="e">التوقف يعني أن السرعة النهائية صفر.</p></div>
+<div data-a="2"><p class="q">سرعة السيارة بعد 2 s تساوي:</p><ol><li data-w="42 تنتج من نسيان الإشارة السالبة للتعجيل؛ السيارة تتباطأ فلا تزيد سرعتها.">42 m/s</li><li data-w="12 m/s مقدار ما فقدته السيارة من سرعتها، لا سرعتها النهائية.">12 m/s</li><li data-w="">18 m/s</li><li data-w="24 خطأ حسابي؛ vf = 30 − 6×2 = 18.">24 m/s</li></ol><p class="e">\(v_f = 30 + (-6)(2) = 18\,\text{m/s}\).</p></div>
+<div data-a="3"><p class="q">المسافة التي تقطعها السيارة حتى تتوقف:</p><ol><li data-w="150 تنتج من نسيان الرقم 2 في 2aΔx، أي القسمة على 6 بدل 12.">150 m</li><li data-w="30 هي السرعة الابتدائية، لا المسافة.">30 m</li><li data-w="900 هي قيمة vi² فقط، ويجب قسمتها على 12.">900 m</li><li data-w="">75 m</li></ol><p class="e">\(0 = 900 - 12\Delta x\) فيكون \(\Delta x = 75\,\text{m}\).</p></div>
+<div data-a="1"><p class="q">سيارة تفقد 6 m/s في كل ثانية وبدأت بسرعة 30 m/s. تتوقف بعد:</p><ol><li data-w="6 مقدار ما تفقده السيارة من سرعتها كل ثانية، لا الزمن.">6 s</li><li data-w="">5 s</li><li data-w="30 هي السرعة الابتدائية.">30 s</li><li data-w="180 ناتج ضرب 30 × 6، والصحيح القسمة 30 ÷ 6.">180 s</li></ol><p class="e">\(30 \div 6 = 5\,\text{s}\).</p></div>
+</div>
+</template>
+
+<!-- ===================== الجزء 7 ===================== -->
+<template class="L" data-ch="الفصل الثاني: الحركة" data-t="تعجيل الجاذبية والسقوط الحر، ومسألة الحجر" data-short="السقوط الحر" data-src="ملزمة الفصل الثاني، الصفحتان 8 و9، وورقة الحلول، السؤال الثاني">
+<div class="ex">
+<h3>تعجيل الجاذبية الأرضية</h3>
+<div class="dbox">جميع الأجسام القريبة من سطح الأرض تسقط بتعجيل هو <b>تعجيل الجاذبية الأرضية</b>. مقداره يختلف من مكان إلى آخر، ولكن قيمته تساوي \(9.8\,\text{m/s}^2\) ويُرمز له بالرمز \(g\)، أو تقريباً \(10\,\text{m/s}^2\). ويكون بإشارة سالبة دائماً لأنه يتجه نحو الأسفل.</div>
+<ul>
+<li><b>لماذا «تعجيل»؟</b> لأن سرعة الجسم الساقط تزداد كلما نزل، وتغيّر السرعة يعني وجود تعجيل.</li>
+<li><b>ما معنى 10 m/s²؟</b> أن سرعة الجسم الساقط تزداد بمقدار 10 m/s في كل ثانية (تقريباً).</li>
+<li><b>لماذا سالب؟</b> لأننا نعدّ الاتجاه نحو الأعلى موجباً، والجاذبية تسحب نحو الأسفل.</li>
+</ul>
+<h3>السقوط الحر</h3>
+<div class="dbox">في حالة إهمال تأثير الهواء (مقاومة الهواء للجسم) تسمّى الحركة <b>السقوط الحر</b>.</div>
+<h3>معادلات الحركة في السقوط الحر</h3>
+<p>هي معادلات الجزء 5 نفسها، مع تغييرين: التعجيل \(a\) يصبح \(g\)، والإزاحة الأفقية \(x\) تصبح إزاحة رأسية \(y\) لأن الحركة عمودية.</p>
+<div class="f">\[v_f = v_i + g\,t\]</div>
+<div class="f">\[v_f^2 = v_i^2 + 2g\,y\]</div>
+<div class="f">\[\Delta y = v_i\,t + \tfrac{1}{2}g\,t^2\]</div>
+<div class="note">\(g\) هو تعجيل الجاذبية ويساوي \(-10\,\text{m/s}^2\)، وهو ثابت.</div>
+<h3>ملاحظتان مهمتان</h3>
+<ol>
+<li>الجسم الساقط من السكون أو سقوطاً حراً: \(v_i = 0\).</li>
+<li>عند قذف الكرة شاقولياً نحو الأعلى فإن سرعتها \(v_f = 0\) لحظة وصولها إلى أعلى نقطة من مسارها.</li>
+</ol>
+<figure>
+<svg viewBox="0 0 300 210" role="img" aria-label="كرة مقذوفة إلى الأعلى تتباطأ حتى تتوقف لحظياً ثم تسقط">
+<line x1="40" y1="192" x2="260" y2="192" class="k"/>
+<line x1="150" y1="188" x2="150" y2="34" class="dash"/>
+<circle cx="150" cy="28" r="9" style="fill:var(--acc)"/>
+<text x="150" y="12" text-anchor="middle">أعلى نقطة: vf = 0</text>
+<circle cx="150" cy="180" r="9" class="box"/>
+<line x1="125" y1="170" x2="125" y2="50" class="b" marker-end="url(#aB)"/>
+<line x1="175" y1="50" x2="175" y2="170" class="r" marker-end="url(#aR)"/>
+<text x="118" y="105" text-anchor="end">صعود</text><text x="118" y="123" text-anchor="end">السرعة تقل</text>
+<text x="182" y="105">نزول</text><text x="182" y="123">السرعة تزداد</text>
+</svg>
+<figcaption>الجاذبية تبطئ الكرة أثناء الصعود حتى تتوقف لحظة واحدة في الأعلى، ثم تسرّعها أثناء النزول.</figcaption>
+</figure>
+<h3>معنى الإشارات في الجواب</h3>
+<ul>
+<li>\(y\) سالبة: الجسم أصبح <b>أسفل</b> نقطة البداية.</li>
+<li>\(v\) سالبة: الجسم <b>يتحرك نحو الأسفل</b>.</li>
+</ul>
+<h3>المسألة المحلولة: الحجر الساقط من الجسر</h3>
+<div class="dbox"><b>س2:</b> سقط حجر سقوطاً حراً من جسر فوصل إلى سطح الماء بعد 2 s. احسب: (1) ارتفاع الجسر عن سطح الماء. (2) ارتفاع الحجر فوق سطح الماء بعد 1 s من سقوطه. (3) سرعة الحجر لحظة وصوله إلى الماء. (أعدنا صياغة النص المختصر من المعطيات والحل.)</div>
+<div class="f">\[t = 2\ \text{s},\qquad g = -10\ \text{m/s}^2,\qquad v_i = 0\ (\text{سقوط حر})\]</div>
+<p><b>المطلب (1):</b> المطلوب الإزاحة، والسرعة النهائية غير معطاة، فنستعمل \(\Delta y = v_i t + \frac12 g t^2\):</p>
+<div class="f">\[y = 0 + \tfrac{1}{2}(-10)(2)^2 = -20\ \text{m}\]</div>
+<p>السالب يعني أن الحجر نزل 20 m تحت نقطة البداية، إذن <b>ارتفاع الجسر = 20 m</b>.</p>
+<p><b>المطلب (2):</b> بعد 1 s فقط:</p>
+<div class="f">\[y = 0 + \tfrac{1}{2}(-10)(1)^2 = -5\ \text{m}\]</div>
+<p>الحجر نزل 5 m من أصل 20 m، فارتفاعه فوق سطح الماء: \(h = 20 - 5 = 15\,\text{m}\).</p>
+<p><b>المطلب (3):</b> المطلوب \(v_f\) والمعطى \(v_i, g, t\)، فنستعمل \(v_f = v_i + g t\):</p>
+<div class="f">\[v_f = 0 + (-10)(2) = -20\ \text{m/s}\]</div>
+<p>السالب يعني أن الحجر يتحرك نحو الأسفل بسرعة مقدارها 20 m/s.</p>
+<div class="note">لاحظ: في الثانية الأولى نزل الحجر 5 m، وفي الثانية الثانية نزل 15 m (من 5 إلى 20). المسافة في كل ثانية تزداد لأن الحجر يتسارع.</div>
+</div>
+<dl class="defs">
+<dt>تعجيل الجاذبية الأرضية \(g\)</dt><dd>التعجيل الذي تسقط به جميع الأجسام القريبة من سطح الأرض. مقداره يختلف من مكان إلى آخر، وقيمته \(9.8\,\text{m/s}^2\) أو تقريباً \(10\,\text{m/s}^2\)، وإشارته سالبة دائماً لأنه يتجه نحو الأسفل.</dd>
+<dt>السقوط الحر</dt><dd>حركة الجسم الساقط في حالة إهمال تأثير الهواء أو مقاومة الهواء للجسم.</dd>
+<dt>أعلى نقطة لجسم مقذوف شاقولياً</dt><dd>عندها تكون سرعته \(v_f = 0\).</dd>
+</dl>
+<div class="why">
+<div><p class="q">علّل: تعجيل الجاذبية يكون بإشارة سالبة دائماً.</p><div class="a">لأنه يتجه نحو الأسفل، أي عكس الاتجاه الموجب (نحو الأعلى).</div></div>
+<div><p class="q">علّل: سرعة الكرة المقذوفة شاقولياً نحو الأعلى تساوي صفراً عند أعلى نقطة.</p><div class="a">لأن الجاذبية تبطئها أثناء الصعود (تعجيل سالب) فتتناقص سرعتها حتى تنعدم لحظياً في أعلى نقطة، ثم تبدأ بالنزول.</div></div>
+<div><p class="q">علّل: نعوّض \(v_i = 0\) للجسم الساقط سقوطاً حراً.</p><div class="a">لأنه يسقط من السكون، أي أن سرعته الابتدائية صفر.</div></div>
+<div><p class="q">علّل: الحجر الساقط يقطع في الثانية الثانية مسافة أكبر مما يقطعه في الثانية الأولى.</p><div class="a">لأنه يتحرك بتعجيل الجاذبية، فتزداد سرعته كل ثانية بمقدار 10 m/s تقريباً، فيقطع مسافات متزايدة.</div></div>
+</div>
+<div class="oq">
+<div><p class="q">ما المقصود بالسقوط الحر؟</p><div class="m">هو حركة الجسم الساقط بتعجيل الجاذبية الأرضية في حالة إهمال تأثير الهواء أو مقاومة الهواء للجسم.</div></div>
+<div><p class="q">لماذا نستعمل \(y\) بدل \(x\) و\(g\) بدل \(a\) في معادلات السقوط؟</p><div class="m">لأن حركة السقوط عمودية (على المحور y) لا أفقية، ولأن التعجيل في هذه الحركة هو تعجيل الجاذبية الأرضية g.</div></div>
+<div><p class="q">ماذا تعني الإشارة السالبة في \(v_f = -20\,\text{m/s}\) في مسألة الحجر؟</p><div class="m">تعني أن الحجر يتحرك نحو الأسفل (عكس الاتجاه الموجب)، ومقدار سرعته 20 m/s.</div></div>
+</div>
+<div class="calc">
+<div data-ans="-30" data-unit="m/s"><p class="q">سقطت كرة من السكون سقوطاً حراً. احسب سرعتها بعد 3 s (\(g = -10\,\text{m/s}^2\)).</p><ol class="s"><li>\(v_i = 0\)، \(g = -10\)، \(t = 3\).</li><li>\(v_f = v_i + g t = 0 + (-10)(3)\).</li><li>\(v_f = -30\,\text{m/s}\)، والسالب يعني أنها تتحرك نحو الأسفل.</li></ol></div>
+<div data-ans="-45" data-unit="m"><p class="q">للكرة نفسها، احسب إزاحتها خلال الثواني الثلاث.</p><ol class="s"><li>\(\Delta y = v_i t + \frac12 g t^2\).</li><li>\(\Delta y = 0 + \frac12(-10)(3)^2 = -5 \times 9\).</li><li>\(\Delta y = -45\,\text{m}\)، أي أنها نزلت 45 m.</li></ol></div>
+<div data-ans="2" data-unit="s"><p class="q">قُذفت كرة شاقولياً نحو الأعلى بسرعة 20 m/s. احسب الزمن اللازم لتصل إلى أعلى نقطة.</p><ol class="s"><li>عند أعلى نقطة \(v_f = 0\). المعطيات: \(v_i = +20\)، \(g = -10\).</li><li>\(0 = 20 + (-10)t\).</li><li>\(10t = 20\) فيكون \(t = 2\,\text{s}\).</li></ol></div>
+<div data-ans="20" data-unit="m"><p class="q">للكرة نفسها، احسب أقصى ارتفاع تصل إليه.</p><ol class="s"><li>الزمن غير مطلوب، فنستعمل \(v_f^2 = v_i^2 + 2g y\) مع \(v_f = 0\).</li><li>\(0 = 400 + 2(-10)y = 400 - 20y\).</li><li>\(y = 400 / 20 = 20\,\text{m}\)، موجبة لأنها فوق نقطة القذف.</li></ol></div>
+</div>
+<div class="mcq">
+<div data-a="2"><p class="q">القيمة التقريبية لتعجيل الجاذبية الأرضية المستعملة في المسائل:</p><ol><li data-w="القيمة 9.8 m/s² وتقريباً 10، لا 1.">\(1\,\text{m/s}^2\)</li><li data-w="5 ليست قيمة g؛ ربما تذكرتها من ½g = 5 في المعادلة.">\(5\,\text{m/s}^2\)</li><li data-w="">\(10\,\text{m/s}^2\)</li><li data-w="100 كبيرة جداً؛ القيمة 9.8 ≈ 10 m/s².">\(100\,\text{m/s}^2\)</li></ol><p class="e">قيمته 9.8 m/s²، وتقريباً 10 m/s².</p></div>
+<div data-a="1"><p class="q">إشارة تعجيل الجاذبية \(g\):</p><ol><li data-w="g يتجه نحو الأسفل، عكس الاتجاه الموجب (نحو الأعلى).">موجبة دائماً</li><li data-w="">سالبة دائماً</li><li data-w="g لا يغيّر اتجاهه؛ يتجه نحو الأسفل دائماً سواء صعد الجسم أو نزل.">موجبة عند الصعود وسالبة عند النزول</li><li data-w="g ليس صفراً؛ قيمته ≈ 10 m/s².">صفر</li></ol><p class="e">g يتجه نحو الأسفل دائماً، فإشارته سالبة دائماً، سواء كان الجسم صاعداً أو نازلاً.</p></div>
+<div data-a="0"><p class="q">سرعة كرة مقذوفة شاقولياً نحو الأعلى لحظة وصولها إلى أعلى نقطة:</p><ol><li data-w="">صفر</li><li data-w="أكبر سرعة تكون لحظة القذف، وتقل أثناء الصعود.">أكبر ما يمكن</li><li data-w="10 هي قيمة g تقريباً، لا السرعة عند أعلى نقطة.">10 m/s</li><li data-w="سرعة القذف هي السرعة الابتدائية، وتتناقص حتى تنعدم في أعلى نقطة.">تساوي سرعة القذف</li></ol><p class="e">تتوقف لحظياً في أعلى نقطة: \(v_f = 0\).</p></div>
+<div data-a="3"><p class="q">نسمّي الحركة سقوطاً حراً عندما نهمل:</p><ol><li data-w="الكتلة لا تُهمل في تعريف السقوط الحر.">الكتلة</li><li data-w="الزمن لا يُهمل؛ هو من متغيرات الحركة.">الزمن</li><li data-w="لا نهمل الجاذبية؛ هي سبب السقوط أصلاً.">الجاذبية</li><li data-w="">مقاومة الهواء</li></ol><p class="e">السقوط الحر: إهمال تأثير الهواء أو مقاومته.</p></div>
+<div data-a="1"><p class="q">في مسألة الجسر، ارتفاع الجسر عن سطح الماء:</p><ol><li data-w="10 هي قيمة g. الارتفاع = ½ × 10 × 2² = 20.">10 m</li><li data-w="">20 m</li><li data-w="40 تنتج من نسيان ½ في المعادلة.">40 m</li><li data-w="5 m هي المسافة في الثانية الأولى فقط.">5 m</li></ol><p class="e">\(y = \frac12(-10)(2)^2 = -20\,\text{m}\)، أي 20 m.</p></div>
+<div data-a="2"><p class="q">سرعة الحجر لحظة وصوله إلى الماء:</p><ol><li data-w="المقدار صحيح، لكن الحجر ينزل فالسرعة سالبة.">\(+20\,\text{m/s}\)</li><li data-w="−10 هي السرعة بعد ثانية واحدة فقط، والحجر وصل إلى الماء بعد ثانيتين.">\(-10\,\text{m/s}\)</li><li data-w="">\(-20\,\text{m/s}\)</li><li data-w="السرعة صفر في البداية فقط (vi = 0)، لا لحظة الوصول إلى الماء.">صفر</li></ol><p class="e">\(v_f = 0 + (-10)(2) = -20\,\text{m/s}\)، والسالب يعني نحو الأسفل.</p></div>
+</div>
+</template>
+
+<!-- ===================== الجزء 8 ===================== -->
+<template class="L" data-ch="الفصل الثالث: قوانين الحركة" data-t="القوة وأنواعها، والوزن، والقوى الأساس في الطبيعة" data-short="القوة وأنواعها" data-src="ملزمة الفصل الثالث، الصفحة 1">
+<div class="ex">
+<h3>من «كيف» إلى «لماذا»</h3>
+<p>في الفصل الثاني وصفنا الحركة (كينماتيك). الآن نسأل: <b>ما الذي يسبب الحركة أو يغيّرها؟</b> هذا هو الداينمك، وجوابه: <b>القوة</b>.</p>
+<h3>القوة</h3>
+<div class="dbox"><b>القوة:</b> هي المؤثر الذي يغيّر أو يحاول تغيير الحالة الحركية للجسم أو شكل الجسم، وهي كمية متجهة تقاس بوحدة <b>النيوتن (N)</b>.</div>
+<div class="scroll"><table>
+<tr><th>جزء التعريف</th><th>معناه ومثاله</th></tr>
+<tr><td>«يغيّر»</td><td>تدفع كرة ساكنة فتتحرك.</td></tr>
+<tr><td>«أو يحاول تغيير»</td><td>تدفع جداراً فلا يتحرك. ومع ذلك أثّرت فيه بقوة، لأنك حاولت تغيير حالته.</td></tr>
+<tr><td>«الحالة الحركية»</td><td>من السكون إلى الحركة، أو من الحركة إلى السكون، أو تغيير مقدار السرعة أو اتجاهها.</td></tr>
+<tr><td>«أو شكل الجسم»</td><td>تضغط إسفنجة فيتغير شكلها.</td></tr>
+<tr><td>«كمية متجهة»</td><td>دفع الصندوق إلى الأمام يختلف عن دفعه إلى الخلف، فالاتجاه مهم.</td></tr>
+</table></div>
+<h3>قوى التماس</h3>
+<p>هي القوى التي يكون بينها وبين الجسم <b>تماس مباشر</b>، أي يجب أن يلمس المؤثرُ الجسم:</p>
+<div class="scroll"><table>
+<tr><th>القوة</th><th>مثال</th></tr>
+<tr><td>1. قوة الدفع</td><td>دفع عربة التسوق</td></tr>
+<tr><td>2. قوة السحب</td><td>سحب درج المكتب</td></tr>
+<tr><td>3. قوة الشد</td><td>شد حبل</td></tr>
+<tr><td>4. قوة الكبس</td><td>كبس (ضغط) إسفنجة</td></tr>
+<tr><td>5. قوة التدوير</td><td>تدوير مقبض الباب</td></tr>
+<tr><td>6. قوة اللي</td><td>لي (عصر) قطعة قماش مبللة</td></tr>
+</table></div>
+<h3>القوى غير المباشرة (القوى الأساس في الطبيعة)</h3>
+<p>هي قوى تؤثر <b>عن بُعد</b> دون أن يلمس المؤثرُ الجسم:</p>
+<ol>
+<li><b>قوة الجاذبية</b></li>
+<li><b>القوة الكهربائية والقوة المغناطيسية</b></li>
+<li><b>القوة النووية</b>، وهي نوعان: قوية وضعيفة.</li>
+</ol>
+<p><b>مثال:</b> ما الذي يُبقي الأرض تدور في مدارها حول الشمس رغم البعد الكبير بينهما؟ إنها <b>قوة الجاذبية</b> التي تؤثر بها الشمس في الأرض. لا يوجد حبل بينهما، فالجاذبية تعمل عن بُعد.</p>
+<h3>الوزن</h3>
+<div class="dbox"><b>وزن الجسم:</b> هو قوة جذب الأرض (أو أي كوكب) للجسم القريب منها، وهو كمية متجهة اتجاهها نحو مركز الأرض، ويقاس بـ N.</div>
+<p>الوزن <b>قوة</b> تقاس بالنيوتن، أما الكتلة فتقاس بالكيلوغرام. يُحسب الوزن من \(W = m\,g\) كما ستراه في مسائل الفصل (مثلاً جسم كتلته 2 kg وزنه \(2 \times 10 = 20\,\text{N}\)).</p>
+<h3>القوتان النوويتان</h3>
+<div class="scroll"><table>
+<tr><th>القوة</th><th>وظيفتها</th></tr>
+<tr><td>النووية القوية</td><td>تربط مكونات النواة (النيوكليونات) بعضها ببعض</td></tr>
+<tr><td>النووية الضعيفة</td><td>مسؤولة عن انحلال جسيمات بيتا \(\beta\) داخل النواة</td></tr>
+</table></div>
+</div>
+<dl class="defs">
+<dt>القوة</dt><dd>المؤثر الذي يغيّر أو يحاول تغيير الحالة الحركية للجسم أو شكل الجسم، وهي كمية متجهة تقاس بوحدة النيوتن N.</dd>
+<dt>قوى التماس</dt><dd>قوى يكون بينها وبين الجسم تماس مباشر: الدفع، السحب، الشد، الكبس، التدوير، اللي.</dd>
+<dt>القوى الأساس في الطبيعة (غير المباشرة)</dt><dd>الجاذبية، والقوة الكهربائية والمغناطيسية، والقوة النووية (القوية والضعيفة).</dd>
+<dt>وزن الجسم</dt><dd>قوة جذب الأرض (أو أي كوكب) للجسم القريب منها، وهو كمية متجهة اتجاهها نحو مركز الأرض، ويقاس بـ N.</dd>
+<dt>القوة النووية القوية</dt><dd>القوة التي تربط مكونات النواة (النيوكليونات) بعضها ببعض.</dd>
+<dt>القوة النووية الضعيفة</dt><dd>القوة المسؤولة عن انحلال جسيمات بيتا داخل النواة.</dd>
+</dl>
+<div class="why">
+<div><p class="q">علّل: تبقى الأرض تدور في مدارها حول الشمس على الرغم من البعد الكبير بينهما.</p><div class="a">بسبب قوة الجاذبية التي تؤثر بها الشمس في الأرض، وهي قوة تعمل عن بُعد ولا تحتاج إلى تماس.</div></div>
+<div><p class="q">علّل: القوة كمية متجهة.</p><div class="a">لأن أثرها يعتمد على مقدارها واتجاهها معاً؛ فالدفع إلى الأمام يختلف عن الدفع إلى الخلف.</div></div>
+<div><p class="q">علّل: الوزن كمية متجهة.</p><div class="a">لأنه قوة لها مقدار واتجاه، واتجاهها نحو مركز الأرض.</div></div>
+<div><p class="q">علّل: تسمّى قوى الدفع والسحب والشد قوى تماس.</p><div class="a">لأنها تتطلب تماساً مباشراً بين المؤثر والجسم.</div></div>
+<div><p class="q">علّل: تُعدّ الجاذبية قوة غير مباشرة.</p><div class="a">لأنها تؤثر في الأجسام عن بُعد دون تماس بينها.</div></div>
+</div>
+<div class="oq">
+<div><p class="q">دفعت جداراً ولم يتحرك. هل أثّرت فيه بقوة؟ وضّح من التعريف.</p><div class="m">نعم، لأن القوة هي المؤثر الذي يغيّر أو «يحاول تغيير» الحالة الحركية للجسم. أنا حاولت تغيير حالة الجدار من السكون إلى الحركة، فأثّرت فيه بقوة حتى لو لم يتحرك.</div></div>
+<div><p class="q">ما الفرق بين قوى التماس والقوى الأساس في الطبيعة؟ أعطِ مثالاً لكل منهما.</p><div class="m">قوى التماس تحتاج إلى تلامس مباشر بين المؤثر والجسم، مثل الدفع والسحب. القوى الأساس (غير المباشرة) تؤثر عن بُعد دون تماس، مثل الجاذبية والقوة المغناطيسية.</div></div>
+<div><p class="q">ما الفرق بين القوة النووية القوية والقوة النووية الضعيفة؟</p><div class="m">القوية تربط مكونات النواة (النيوكليونات) بعضها ببعض، أما الضعيفة فهي المسؤولة عن انحلال جسيمات بيتا داخل النواة.</div></div>
+</div>
+<div class="calc">
+<div data-ans="50" data-unit="N"><p class="q">احسب وزن جسم كتلته 5 kg (\(g = 10\,\text{m/s}^2\)).</p><ol class="s"><li>\(W = m\,g\).</li><li>\(W = 5 \times 10 = 50\,\text{N}\).</li></ol></div>
+<div data-ans="30" data-unit="kg"><p class="q">جسم وزنه 300 N. احسب كتلته (\(g = 10\,\text{m/s}^2\)).</p><ol class="s"><li>\(W = m\,g\) فيكون \(m = W / g\).</li><li>\(m = 300 / 10 = 30\,\text{kg}\).</li></ol></div>
+</div>
+<div class="mcq">
+<div data-a="1"><p class="q">وحدة قياس القوة:</p><ol><li data-w="kg وحدة الكتلة لا القوة.">kg</li><li data-w="">N</li><li data-w="m/s² وحدة التعجيل.">m/s²</li><li data-w="m وحدة المسافة.">m</li></ol><p class="e">القوة تقاس بالنيوتن N.</p></div>
+<div data-a="2"><p class="q">أي مما يأتي من قوى التماس؟</p><ol><li data-w="الجاذبية قوة غير مباشرة تعمل عن بُعد.">الجاذبية</li><li data-w="المغناطيسية من القوى الأساس، وتعمل عن بُعد.">المغناطيسية</li><li data-w="">اللي</li><li data-w="النووية من القوى الأساس، وليست قوة تماس.">النووية</li></ol><p class="e">اللي يحتاج إلى تماس مباشر. البقية قوى أساس تعمل عن بُعد.</p></div>
+<div data-a="3"><p class="q">القوة المسؤولة عن انحلال جسيمات بيتا داخل النواة:</p><ol><li data-w="الجاذبية تجذب الأجسام بعضها إلى بعض، ولا علاقة لها بانحلال بيتا.">الجاذبية</li><li data-w="الكهربائية ليست المسؤولة عن انحلال بيتا في المادة.">الكهربائية</li><li data-w="النووية القوية تربط مكونات النواة، ولا تسبب انحلال بيتا.">النووية القوية</li><li data-w="">النووية الضعيفة</li></ol><p class="e">هذا تعريف القوة النووية الضعيفة.</p></div>
+<div data-a="0"><p class="q">القوة التي تربط مكونات النواة (النيوكليونات):</p><ol><li data-w="">النووية القوية</li><li data-w="الضعيفة مسؤولة عن انحلال بيتا، لا عن ربط مكونات النواة.">النووية الضعيفة</li><li data-w="المغناطيسية ليست القوة التي تربط النيوكليونات.">المغناطيسية</li><li data-w="قوة الشد قوة تماس في الحبال، ولا علاقة لها بالنواة.">قوة الشد</li></ol><p class="e">النووية القوية تربط مكونات النواة بعضها ببعض.</p></div>
+<div data-a="1"><p class="q">اتجاه وزن الجسم:</p><ol><li data-w="الوزن قوة جذب الأرض، فاتجاهه نحو الأسفل (نحو مركز الأرض).">نحو الأعلى</li><li data-w="">نحو مركز الأرض</li><li data-w="الوزن ليس أفقياً؛ اتجاهه نحو مركز الأرض.">أفقي</li><li data-w="الوزن كمية متجهة، فله اتجاه.">ليس له اتجاه</li></ol><p class="e">الوزن كمية متجهة اتجاهها نحو مركز الأرض.</p></div>
+<div data-a="2"><p class="q">ما الذي يُبقي الأرض تدور في مدارها حول الشمس؟</p><ol><li data-w="الدفع قوة تماس، ولا يوجد تماس بين الشمس والأرض.">قوة الدفع</li><li data-w="القوة النووية تعمل داخل النواة، لا بين الكواكب.">القوة النووية</li><li data-w="">قوة الجاذبية</li><li data-w="الاحتكاك يحدث بين سطحين متلامسين.">قوة الاحتكاك</li></ol><p class="e">الجاذبية التي تؤثر بها الشمس في الأرض.</p></div>
+</div>
+</template>
+
+<!-- ===================== الجزء 9 ===================== -->
+<template class="L" data-ch="الفصل الثالث: قوانين الحركة" data-t="القصور الذاتي والكتلة، وقانون نيوتن الأول" data-short="القانون الأول" data-src="ملزمة الفصل الثالث، الصفحتان 2 و3، وصورة ملخص قوانين نيوتن">
+<div class="ex">
+<h3>القصور الذاتي</h3>
+<div class="dbox"><b>القصور الذاتي للجسم:</b> هو خاصية الجسم في مقاومة التغيّر الحاصل في حالته الحركية، فلا تتغير سرعة الجسم إذا كان صافي القوة المؤثرة فيه يساوي صفراً.</div>
+<p>تخيّل الأجسام «كسولة» لا تحب التغيير: الساكن يريد أن يبقى ساكناً، والمتحرك يريد أن يستمر في حركته بالسرعة والاتجاه نفسيهما. هذه «المقاومة للتغيير» هي القصور الذاتي.</p>
+<p><b>ما هو «صافي القوة» أو «محصلة القوى» \(\Sigma F\)؟</b> هو مجموع كل القوى المؤثرة في الجسم مع مراعاة اتجاهاتها. الرمز \(\Sigma\) (سيغما) يعني «المجموع». مثلاً: شخصان يسحبان صندوقاً بقوتين متساويتين في اتجاهين متعاكسين، فالمحصلة \(= 0\) ولا يتغير شيء في حركة الصندوق.</p>
+<h3>على ماذا يعتمد القصور الذاتي؟</h3>
+<p>يعتمد على <b>كتلة الجسم</b>: كلما زادت الكتلة زاد القصور الذاتي وصار تغيير حالة الجسم أصعب. لهذا يصعب تحريك شاحنة مقارنة بدراجة.</p>
+<h3>قانون نيوتن الأول: قانون القصور الذاتي (الاستمرارية)</h3>
+<div class="dbox"><b>نص القانون:</b> في غياب (انعدام) محصلة القوى الخارجية المؤثرة في جسم، فإن الجسم الساكن يبقى ساكناً، والمتحرك بسرعة منتظمة وبخط مستقيم يبقى متحركاً بالسرعة والاتجاه نفسيهما.</div>
+<div class="f">\[\Sigma F = 0\]</div>
+<p>أي أن محصلة القوى الخارجية المؤثرة في الجسم تساوي صفراً. والقانون الأول يصف <b>حالة الاتزان</b>.</p>
+<div class="note">يُسمّى بقانون القصور الذاتي لأن الجسم يمتلك خاصية مقاومة أي تغيّر في حالته الحركية. وهنا نفهم أصل كلمة «قصوري» التي مرّت في إطار الإسناد القصوري (الجزء 1).</div>
+<h3>تطبيقات القصور الذاتي</h3>
+<div class="scroll"><table>
+<tr><th>الموقف</th><th>ماذا يحدث؟</th><th>السبب</th></tr>
+<tr><td>سيارة واقفة تتحرك فجأة إلى الأمام</td><td>يندفع الركاب إلى الخلف</td><td>أجسامهم كانت ساكنة وتحاول البقاء ساكنة</td></tr>
+<tr><td>سيارة مسرعة تتوقف فجأة</td><td>يندفع الركاب إلى الأمام</td><td>أجسامهم كانت متحركة وتحاول الاستمرار في الحركة</td></tr>
+<tr><td>سيارة في منعطف أفقي بانطلاق ثابت</td><td>يميل جسم الراكب نحو الخارج</td><td>جسمه يستمر في حركته المستقيمة باتجاه المماس</td></tr>
+<tr><td>زورق صغير يحاول تحريك باخرة كبيرة ساكنة</td><td>لا تتحرك الباخرة</td><td>كتلتها كبيرة فقصورها الذاتي كبير</td></tr>
+</table></div>
+</div>
+<dl class="defs">
+<dt>القصور الذاتي</dt><dd>خاصية الجسم في مقاومة التغيّر الحاصل في حالته الحركية، فلا تتغير سرعة الجسم إذا كان صافي القوة المؤثرة فيه يساوي صفراً. ويعتمد على كتلة الجسم.</dd>
+<dt>قانون نيوتن الأول (قانون القصور الذاتي أو الاستمرارية)</dt><dd>في غياب محصلة القوى الخارجية المؤثرة في جسم، فالجسم الساكن يبقى ساكناً، والمتحرك بسرعة منتظمة وبخط مستقيم يبقى متحركاً بالسرعة والاتجاه نفسيهما. \(\Sigma F = 0\).</dd>
+<dt>محصلة القوى \(\Sigma F\)</dt><dd>مجموع القوى المؤثرة في الجسم مع مراعاة اتجاهاتها.</dd>
+</dl>
+<div class="why">
+<div><p class="q">علّل: اندفاع الركاب إلى الخلف عند تحرك سيارة واقفة بصورة مفاجئة بتعجيل نحو الأمام.</p><div class="a">بسبب مقاومة أجسام الركاب للتغيّر الحاصل في الحالة الحركية التي كانوا عليها، فهم يحاولون البقاء ساكنين (القصور الذاتي).</div></div>
+<div><p class="q">علّل: اندفاع الركاب إلى الأمام عند توقف سيارة مسرعة بصورة مفاجئة.</p><div class="a">بسبب مقاومة أجسام الركاب للتغيّر الحاصل في مقدار سرعتهم، بسبب الاستمرارية في الحركة (القصور الذاتي).</div></div>
+<div><p class="q">ماذا يحدث لراكب سيارة عندما تسير في منعطف أفقي بانطلاق ثابت؟</p><div class="a">جسم الراكب يستمر في حركته المستقيمة باتجاه المماس، أي يقاوم التغيّر الحاصل في اتجاه حركته.</div></div>
+<div><p class="q">علّل: لا يمكن تحريك الباخرة الكبيرة من السكون بوساطة زورق صغير يؤثر فيها بقوة.</p><div class="a">لأن قوة الزورق الصغير لا تكفي لتغيير حالة السكون للباخرة، لأن كتلة الباخرة كبيرة، أي أن قصورها الذاتي كبير، فتكون مقاومتها للتغيّر كبيرة.</div></div>
+<div><p class="q">علّل: يُسمّى القانون الأول بقانون القصور الذاتي.</p><div class="a">لأن الجسم يمتلك خاصية مقاومة أي تغيّر في حالته الحركية.</div></div>
+</div>
+<div class="oq">
+<div><p class="q">على ماذا يعتمد القصور الذاتي؟ وأيهما قصوره أكبر: دراجة أم شاحنة؟ لماذا؟</p><div class="m">يعتمد القصور الذاتي على كتلة الجسم. الشاحنة قصورها الذاتي أكبر لأن كتلتها أكبر، فمقاومتها لتغيير حالتها الحركية أكبر.</div></div>
+<div><p class="q">اذكر نص القانون الأول لنيوتن وصيغته الرياضية.</p><div class="m">في غياب محصلة القوى الخارجية المؤثرة في جسم، فالجسم الساكن يبقى ساكناً، والمتحرك بسرعة منتظمة وبخط مستقيم يبقى متحركاً بالسرعة والاتجاه نفسيهما. الصيغة: ΣF = 0.</div></div>
+<div><p class="q">جسم يتحرك بسرعة ثابتة على خط مستقيم. ماذا تستنتج عن محصلة القوى المؤثرة فيه؟</p><div class="m">محصلة القوى المؤثرة فيه تساوي صفراً (ΣF = 0)، لأنه حسب القانون الأول لا تتغير سرعة الجسم ولا اتجاهه إلا إذا أثرت فيه محصلة قوى.</div></div>
+</div>
+<div class="calc">
+<div data-ans="0" data-unit="N"><p class="q">جسم تؤثر فيه قوة مقدارها 10 N نحو اليمين وقوة أخرى مقدارها 10 N نحو اليسار. احسب محصلة القوى.</p><ol class="s"><li>نعدّ اليمين موجباً واليسار سالباً.</li><li>\(\Sigma F = 10 + (-10) = 0\).</li><li>المحصلة صفر، فالجسم في حالة اتزان (القانون الأول).</li></ol></div>
+<div data-ans="10" data-unit="N"><p class="q">قوتان: 15 N نحو اليمين و5 N نحو اليسار. احسب المحصلة (اليمين موجب).</p><ol class="s"><li>\(\Sigma F = 15 + (-5)\).</li><li>\(\Sigma F = +10\,\text{N}\)، أي 10 N نحو اليمين.</li></ol></div>
+</div>
+<div class="mcq">
+<div data-a="2"><p class="q">يعتمد القصور الذاتي للجسم على:</p><ol><li data-w="القصور الذاتي يعتمد على الكتلة، لا على السرعة.">سرعته</li><li data-w="اللون لا علاقة له بمقاومة تغيّر الحركة.">لونه</li><li data-w="">كتلته</li><li data-w="الشكل لا يحدد القصور الذاتي؛ الكتلة هي التي تحدده.">شكله</li></ol><p class="e">القصور الذاتي يعتمد على كتلة الجسم.</p></div>
+<div data-a="0"><p class="q">اندفاع الراكب إلى الأمام عند التوقف المفاجئ سببه:</p><ol><li data-w="">القصور الذاتي</li><li data-w="الجاذبية تسحب نحو الأسفل، لا نحو الأمام.">الجاذبية</li><li data-w="القوة النووية تعمل داخل النواة.">القوة النووية</li><li data-w="الاحتكاك يعيق الحركة، وليس سبب اندفاع الراكب.">الاحتكاك</li></ol><p class="e">جسمه يقاوم التغيّر ويحاول الاستمرار في الحركة.</p></div>
+<div data-a="1"><p class="q">الصيغة الرياضية للقانون الأول:</p><ol><li data-w="ΣF = m·a صيغة القانون الثاني.">\(\Sigma F = m\,a\)</li><li data-w="">\(\Sigma F = 0\)</li><li data-w="F₁₂ = −F₂₁ صيغة القانون الثالث.">\(F_{12} = -F_{21}\)</li><li data-w="هذه صيغة قانون الجذب العام.">\(F = G\frac{m_1 m_2}{d^2}\)</li></ol><p class="e">القانون الأول: محصلة القوى تساوي صفراً.</p></div>
+<div data-a="3"><p class="q">جسم يتحرك بسرعة منتظمة وبخط مستقيم، ومحصلة القوى المؤثرة فيه صفر:</p><ol><li data-w="لا يتوقف إلا إذا أثّرت فيه قوة محصلة.">يتوقف تدريجياً</li><li data-w="لا تزداد سرعته لأن المحصلة صفر.">تزداد سرعته</li><li data-w="لا يتغير اتجاهه إلا بقوة محصلة.">يغيّر اتجاهه</li><li data-w="">يبقى متحركاً بالسرعة والاتجاه نفسيهما</li></ol><p class="e">هذا نص القانون الأول.</p></div>
+<div data-a="1"><p class="q">لا يستطيع زورق صغير تحريك باخرة كبيرة ساكنة لأن:</p><ol><li data-w="العكس: الباخرة ثقيلة، وكتلتها الكبيرة هي سبب صعوبة تحريكها.">الباخرة خفيفة</li><li data-w="">كتلتها كبيرة فقصورها الذاتي كبير</li><li data-w="السبب في الملزمة هو القصور الذاتي للباخرة، لا الماء.">الماء يمنعها</li><li data-w="الزورق يؤثر بقوة فعلاً، لكنها لا تكفي.">لا توجد قوة</li></ol><p class="e">الكتلة الكبيرة تعني قصوراً ذاتياً كبيراً ومقاومة كبيرة للتغيّر.</p></div>
+<div data-a="0"><p class="q">عند انطلاق سيارة واقفة فجأة إلى الأمام، يندفع الركاب:</p><ol><li data-w="">إلى الخلف</li><li data-w="الاندفاع إلى الأمام يحدث عند التوقف المفاجئ، لا عند الانطلاق.">إلى الأمام</li><li data-w="لا توجد قوة ترفعهم إلى الأعلى.">إلى الأعلى</li><li data-w="يتأثرون بسبب القصور الذاتي لأجسامهم.">لا يتأثرون</li></ol><p class="e">أجسامهم تحاول البقاء ساكنة بينما السيارة تتقدم.</p></div>
+</div>
+</template>
+
+<!-- ===================== الجزء 10 ===================== -->
+<template class="L" data-ch="الفصل الثالث: قوانين الحركة" data-t="قانون نيوتن الثاني والثالث" data-short="القانون الثاني والثالث" data-src="ملزمة الفصل الثالث، الصفحة 3، وصورة ملخص قوانين نيوتن">
+<div class="ex">
+<h3>ماذا لو لم تكن المحصلة صفراً؟</h3>
+<p>القانون الأول قال: إذا كانت \(\Sigma F = 0\) فلا تتغير حالة الجسم. والقانون الثاني يجيب: إذا كانت \(\Sigma F \neq 0\) فإن الجسم <b>يتعجّل</b>، أي تتغير سرعته.</p>
+<h3>قانون نيوتن الثاني (قانون التعجيل)</h3>
+<div class="dbox"><b>نص القانون:</b> إذا أثّرت قوة محصلة في جسم ما فإنها تكسبه تعجيلاً يتناسب طردياً مع مقدار تلك القوة ويكون باتجاهها، وعكسياً مع كتلة الجسم.</div>
+<div class="f">\[\Sigma F = m\cdot a \qquad\text{حيث}\qquad a \propto F,\quad a \propto \frac{1}{m}\]</div>
+<div class="scroll"><table>
+<tr><th>الرمز</th><th>معناه</th><th>الوحدة</th></tr>
+<tr><td>\(F\)</td><td>القوة (المحصلة)</td><td>N</td></tr>
+<tr><td>\(m\)</td><td>الكتلة</td><td>kg</td></tr>
+<tr><td>\(a\)</td><td>التعجيل</td><td>m/s²</td></tr>
+</table></div>
+<p><b>«طردياً مع القوة»:</b> إذا ضاعفت القوة تضاعف التعجيل. ادفع الصندوق أقوى فيتسارع أكثر.</p>
+<p><b>«عكسياً مع الكتلة»:</b> إذا ضاعفت الكتلة نقص التعجيل إلى النصف. عربة تسوق فارغة تتسارع بسهولة، ومملوءة تتسارع ببطء بالقوة نفسها.</p>
+<p><b>«ويكون باتجاهها»:</b> الجسم يتعجّل في اتجاه القوة المحصلة.</p>
+<div class="note">وحدة قياس القوة هي النيوتن: \(1\,\text{N} = 1\,\text{kg}\cdot\text{m/s}^2\)، أي القوة التي تكسب كتلة 1 kg تعجيلاً مقداره 1 m/s². والقوة والتعجيل كميتان اتجاهيتان.</div>
+<p><b>صيغ أخرى للقانون نفسه:</b> \(a = \dfrac{F}{m}\) و\(m = \dfrac{F}{a}\).</p>
+<p><b>مثال:</b> صندوق كتلته 10 kg تؤثر فيه قوة محصلة 20 N: \(a = 20 / 10 = 2\,\text{m/s}^2\).</p>
+<h3>قانون نيوتن الثالث (قانون الفعل ورد الفعل)</h3>
+<div class="dbox"><b>نص القانون:</b> لكل قوة فعل هناك قوة رد فعل تساويها بالمقدار وتعاكسها بالاتجاه، وتؤثران في جسمين مختلفين وتقعان على خط فعل مشترك.</div>
+<div class="f">\[F_{12} = -F_{21}\]</div>
+<p>أي أن قوة الفعل = سالب قوة رد الفعل. الإشارة السالبة تعني «عكس الاتجاه»، والمقداران متساويان. (\(F_{12}\) قوة الجسم الأول في الثاني، و\(F_{21}\) قوة الجسم الثاني في الأول.)</p>
+<figure>
+<svg viewBox="0 0 300 230" role="img" aria-label="صاروخ يدفع الغازات نحو الأسفل فتدفعه الغازات نحو الأعلى">
+<path d="M120 18 C 136 34, 142 50, 142 64 V 140 H 98 V 64 C 98 50, 104 34, 120 18 Z" class="box"/>
+<circle cx="120" cy="78" r="9" style="fill:var(--bg);stroke:var(--ink);stroke-width:2"/>
+<path d="M98 112 L80 146 L98 140 Z M142 112 L160 146 L142 140 Z" style="fill:var(--red);stroke:var(--ink);stroke-width:1.5"/>
+<path d="M104 142 Q120 196 136 142 Z" style="fill:var(--acc)"/>
+<line x1="185" y1="130" x2="185" y2="40" class="b" marker-end="url(#aB)"/>
+<text x="193" y="70">رد الفعل</text><text x="193" y="88">على الصاروخ</text>
+<line x1="185" y1="150" x2="185" y2="215" class="o" marker-end="url(#aO)"/>
+<text x="193" y="180">الفعل</text><text x="193" y="198">على الغازات</text>
+</svg>
+<figcaption>الصاروخ يدفع الغازات نحو الأسفل (فعل)، فتدفعه الغازات نحو الأعلى (رد فعل). القوتان متساويتان مقداراً ومتعاكستان اتجاهاً.</figcaption>
+</figure>
+<div class="warn">قوتا الفعل ورد الفعل لا تلغي إحداهما الأخرى أبداً، لأنهما تؤثران في جسمين مختلفين. القوى تُلغي بعضها فقط إذا أثّرت في الجسم نفسه.</div>
+<h3>القاعدة الذهبية للقوانين الثلاثة</h3>
+<div class="scroll"><table>
+<tr><th>القانون</th><th>يصف</th><th>الصيغة</th></tr>
+<tr><td>الأول</td><td>حالة الاتزان</td><td>\(\Sigma F = 0\)</td></tr>
+<tr><td>الثاني</td><td>حركة بتعجيل</td><td>\(\Sigma F = m\cdot a\)</td></tr>
+<tr><td>الثالث</td><td>التفاعل بين جسمين</td><td>\(F_{12} = -F_{21}\)</td></tr>
+</table></div>
+</div>
+<dl class="defs">
+<dt>قانون نيوتن الثاني (قانون التعجيل)</dt><dd>تعجيل الجسم يتناسب طردياً مع محصلة القوى المؤثرة فيه ويكون باتجاهها، وعكسياً مع كتلته. \(\Sigma F = m\cdot a\).</dd>
+<dt>النيوتن</dt><dd>وحدة قياس القوة: \(1\,\text{N} = 1\,\text{kg}\cdot\text{m/s}^2\).</dd>
+<dt>قانون نيوتن الثالث (قانون الفعل ورد الفعل)</dt><dd>لكل قوة فعل قوة رد فعل تساويها بالمقدار وتعاكسها بالاتجاه، وتؤثران في جسمين مختلفين وتقعان على خط فعل مشترك. \(F_{12} = -F_{21}\).</dd>
+</dl>
+<div class="why">
+<div><p class="q">علّل: قوتا الفعل ورد الفعل لا تلغي إحداهما الأخرى.</p><div class="a">لأنهما تؤثران في جسمين مختلفين، والقوى لا يلغي بعضها بعضاً إلا إذا أثّرت في الجسم نفسه.</div></div>
+<div><p class="q">علّل: ينطلق الصاروخ نحو الأعلى.</p><div class="a">لأنه يدفع الغازات نحو الأسفل (قوة فعل)، فتؤثر الغازات فيه بقوة رد فعل مساوية لها في المقدار ومعاكسة في الاتجاه، أي نحو الأعلى.</div></div>
+<div><p class="q">علّل: يصعب تعجيل عربة مملوءة مقارنة بعربة فارغة بالقوة نفسها.</p><div class="a">لأن التعجيل يتناسب عكسياً مع الكتلة، فكلما زادت الكتلة قلّ التعجيل الناتج عن القوة نفسها.</div></div>
+<div><p class="q">علّل: يكون تعجيل الجسم باتجاه القوة المحصلة المؤثرة فيه.</p><div class="a">لأن القوة والتعجيل كميتان اتجاهيتان، وحسب القانون الثاني فإن القوة المحصلة تكسب الجسم تعجيلاً باتجاهها.</div></div>
+</div>
+<div class="oq">
+<div><p class="q">ماذا يحدث لتعجيل جسم إذا تضاعفت القوة المحصلة المؤثرة فيه مع ثبات كتلته؟ ولماذا؟</p><div class="m">يتضاعف التعجيل، لأن التعجيل يتناسب طردياً مع القوة المحصلة (a ∝ F).</div></div>
+<div><p class="q">ما الفرق بين ما يصفه القانون الأول وما يصفه القانون الثاني؟</p><div class="m">القانون الأول يصف حالة الاتزان عندما تكون محصلة القوى صفراً (ΣF = 0)، فيبقى الجسم ساكناً أو متحركاً بسرعة ثابتة. القانون الثاني يصف الحركة بتعجيل عندما تكون المحصلة غير صفرية (ΣF = m·a).</div></div>
+<div><p class="q">اذكر خصائص قوتي الفعل ورد الفعل.</p><div class="m">متساويتان في المقدار، متعاكستان في الاتجاه، تؤثران في جسمين مختلفين، وتقعان على خط فعل مشترك، ولا تلغي إحداهما الأخرى.</div></div>
+</div>
+<div class="calc">
+<div data-ans="5" data-unit="m/s²"><p class="q">قوة محصلة مقدارها 30 N أثّرت في جسم كتلته 6 kg. احسب تعجيله.</p><ol class="s"><li>\(\Sigma F = m\,a\) فيكون \(a = F / m\).</li><li>\(a = 30 / 6 = 5\,\text{m/s}^2\).</li></ol></div>
+<div data-ans="12" data-unit="N"><p class="q">جسم كتلته 4 kg يتحرك بتعجيل \(3\,\text{m/s}^2\). احسب القوة المحصلة المؤثرة فيه.</p><ol class="s"><li>\(F = m\,a\).</li><li>\(F = 4 \times 3 = 12\,\text{N}\).</li></ol></div>
+<div data-ans="5" data-unit="kg"><p class="q">قوة محصلة مقدارها 50 N أكسبت جسماً تعجيلاً \(10\,\text{m/s}^2\). احسب كتلته.</p><ol class="s"><li>\(m = F / a\).</li><li>\(m = 50 / 10 = 5\,\text{kg}\).</li></ol></div>
+<div data-ans="-8" data-unit="N"><p class="q">أثّر الجسم 1 في الجسم 2 بقوة 8 N نحو اليمين. احسب قوة رد الفعل (اكتبها بإشارتها، واليمين موجب).</p><ol class="s"><li>\(F_{12} = -F_{21}\): رد الفعل يساوي الفعل مقداراً ويعاكسه اتجاهاً.</li><li>\(F_{21} = -8\,\text{N}\)، أي 8 N نحو اليسار، وتؤثر في الجسم 1.</li></ol></div>
+</div>
+<div class="mcq">
+<div data-a="0"><p class="q">الصيغة الرياضية لقانون نيوتن الثاني:</p><ol><li data-w="">\(\Sigma F = m\cdot a\)</li><li data-w="ΣF = 0 صيغة القانون الأول.">\(\Sigma F = 0\)</li><li data-w="F₁₂ = −F₂₁ صيغة القانون الثالث.">\(F_{12} = -F_{21}\)</li><li data-w="هذه معادلة حركة من الفصل الثاني.">\(v_f = v_i + a t\)</li></ol><p class="e">القانون الثاني: القوة المحصلة = الكتلة × التعجيل.</p></div>
+<div data-a="2"><p class="q">النيوتن الواحد يساوي:</p><ol><li data-w="ناقصة: وحدة التعجيل m/s² لا m/s.">1 kg·m/s</li><li data-w="الكتلة تُضرب في المتر، ولا تُقسم عليه.">1 kg/m·s²</li><li data-w="">1 kg·m/s²</li><li data-w="m/s² وحدة التعجيل وحده، دون الكتلة.">1 m/s²</li></ol><p class="e">\(1\,\text{N} = 1\,\text{kg}\cdot\text{m/s}^2\).</p></div>
+<div data-a="1"><p class="q">إذا تضاعفت كتلة جسم وبقيت القوة المحصلة ثابتة، فإن تعجيله:</p><ol><li data-w="التعجيل يتناسب عكسياً مع الكتلة، فلا يتضاعف.">يتضاعف</li><li data-w="">يقل إلى النصف</li><li data-w="يتغير، لأن التعجيل يعتمد على الكتلة.">لا يتغير</li><li data-w="لا يصبح صفراً؛ القوة ما زالت تؤثر.">يصبح صفراً</li></ol><p class="e">التعجيل يتناسب عكسياً مع الكتلة.</p></div>
+<div data-a="3"><p class="q">قوتا الفعل ورد الفعل تؤثران في:</p><ol><li data-w="لو أثّرتا في الجسم نفسه لألغت إحداهما الأخرى، وهذا لا يحدث.">الجسم نفسه</li><li data-w="كلتاهما تؤثر: الفعل في جسم، ورد الفعل في الجسم الآخر.">لا تؤثران في شيء</li><li data-w="قد لا تكون الأرض أحد الجسمين أصلاً.">الأرض فقط</li><li data-w="">جسمين مختلفين</li></ol><p class="e">لذلك لا تلغي إحداهما الأخرى.</p></div>
+<div data-a="2"><p class="q">القانون الذي يصف التفاعل بين جسمين:</p><ol><li data-w="القانون الأول يصف حالة الاتزان.">الأول</li><li data-w="القانون الثاني يصف الحركة بتعجيل.">الثاني</li><li data-w="">الثالث</li><li data-w="قانون الجذب العام يحسب قوة الجذب، والذي يصف التفاعل بين جسمين هو القانون الثالث.">قانون الجذب العام</li></ol><p class="e">القانون الثالث: \(F_{12} = -F_{21}\).</p></div>
+<div data-a="0"><p class="q">العلاقة \(F_{12} = -F_{21}\) تعني أن القوتين:</p><ol><li data-w="">متساويتان مقداراً ومتعاكستان اتجاهاً</li><li data-w="الإشارة السالبة تعني أن الاتجاهين متعاكسان.">متساويتان مقداراً واتجاهاً</li><li data-w="القوتان متساويتان في المقدار، وليست إحداهما ضعف الأخرى.">إحداهما ضعف الأخرى</li><li data-w="لا تلغي إحداهما الأخرى لأنهما تؤثران في جسمين مختلفين.">تلغي إحداهما الأخرى</li></ol><p class="e">قوة الفعل = سالب قوة رد الفعل: المقدار نفسه والاتجاه معاكس.</p></div>
+</div>
+</template>
+
+<!-- ===================== الجزء 11 ===================== -->
+<template class="L" data-ch="الفصل الثالث: قوانين الحركة" data-t="قانون الجذب العام" data-short="الجذب العام" data-src="ملزمة الفصل الثالث، الصفحة 3">
+<div class="ex">
+<h3>تذكّر</h3>
+<p>عرفنا في الجزء 8 أن الجاذبية قوة غير مباشرة تعمل عن بُعد، وأنها تُبقي الأرض في مدارها حول الشمس. قانون الجذب العام يخبرنا كيف نحسب مقدار هذه القوة.</p>
+<h3>نص القانون</h3>
+<div class="dbox"><b>قانون الجذب العام:</b> كل كتلتين في الكون تجذب إحداهما الأخرى بقوة تتناسب طردياً مع حاصل ضرب الكتلتين، وعكسياً مع مربع البعد بين مركزي الكتلتين.</div>
+<div class="f">\[F = G\,\frac{m_1\,m_2}{d^2}\]</div>
+<div class="scroll"><table>
+<tr><th>الرمز</th><th>معناه</th><th>الوحدة</th></tr>
+<tr><td>\(F\)</td><td>قوة الجذب</td><td>N</td></tr>
+<tr><td>\(G\)</td><td>ثابت الجذب العام \(= 6.67\times10^{-11}\)</td><td>\(\text{N}\cdot\text{m}^2/\text{kg}^2\)</td></tr>
+<tr><td>\(m_1\)</td><td>الكتلة الأولى</td><td>kg</td></tr>
+<tr><td>\(m_2\)</td><td>الكتلة الثانية</td><td>kg</td></tr>
+<tr><td>\(d\)</td><td>البعد بين مركزي الكتلتين</td><td>m</td></tr>
+</table></div>
+<h3>نفهم القانون كلمة كلمة</h3>
+<ul>
+<li><b>«كل كتلتين في الكون»:</b> أي جسمين، أنت وقلمك، أو الأرض والقمر.</li>
+<li><b>«طردياً مع حاصل ضرب الكتلتين»:</b> إذا تضاعفت إحدى الكتلتين تضاعفت القوة، وإذا تضاعفت الكتلتان كلتاهما صارت القوة 4 أمثالها (\(2 \times 2\)).</li>
+<li><b>«عكسياً مع مربع البعد»:</b> البعد في المقام ومربّع:</li>
+</ul>
+<div class="scroll"><table>
+<tr><th>البعد يصبح</th><th>×2</th><th>×3</th><th>÷2 (النصف)</th></tr>
+<tr><th>القوة تصبح</th><td>÷4 (الربع)</td><td>÷9</td><td>×4</td></tr>
+</table></div>
+<h3>لماذا لا نشعر بالتجاذب بيننا وبين الأشياء من حولنا؟</h3>
+<p>لأن \(G\) صغير جداً: \(6.67\times10^{-11}\) تعني \(0.0000000000667\). فالقوة تكون ضئيلة ما لم تكن إحدى الكتلتين ضخمة جداً كالأرض أو الشمس.</p>
+<h3>من أين جاءت وحدة \(G\)؟</h3>
+<p>نعزل \(G\) من القانون: \(G = \dfrac{F\,d^2}{m_1 m_2}\)، فتكون وحدتها \(\dfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}\).</p>
+<h3>مثال محلول</h3>
+<p>كتلتان كل منهما 100 kg، والبعد بين مركزيهما 1 m:</p>
+<div class="f">\[F = 6.67\times10^{-11}\times\frac{100\times100}{1^2} = 6.67\times10^{-11}\times10^{4} = 6.67\times10^{-7}\ \text{N}\]</div>
+<p><b>تذكير بالأسس:</b> \(100 \times 100 = 10^4\)، وعند ضرب الأسس نجمعها: \(10^{-11}\times10^{4} = 10^{-11+4} = 10^{-7}\).</p>
+</div>
+<dl class="defs">
+<dt>قانون الجذب العام</dt><dd>كل كتلتين في الكون تجذب إحداهما الأخرى بقوة تتناسب طردياً مع حاصل ضرب الكتلتين وعكسياً مع مربع البعد بين مركزيهما. \(F = G\frac{m_1 m_2}{d^2}\).</dd>
+<dt>ثابت الجذب العام \(G\)</dt><dd>\(6.67\times10^{-11}\ \text{N}\cdot\text{m}^2/\text{kg}^2\).</dd>
+</dl>
+<div class="why">
+<div><p class="q">علّل: لا نشعر بقوة التجاذب بين جسمين صغيرين كشخصين.</p><div class="a">لأن ثابت الجذب العام \(G\) صغير جداً، فتكون قوة الجذب صغيرة جداً ما لم تكن إحدى الكتلتين كبيرة جداً كالأرض.</div></div>
+<div><p class="q">علّل: تقل قوة الجذب بين جسمين إلى الربع عند مضاعفة البعد بينهما.</p><div class="a">لأن قوة الجذب تتناسب عكسياً مع مربع البعد، و\(2^2 = 4\)، فتقسم القوة على 4.</div></div>
+<div><p class="q">علّل: تؤثر الشمس في الأرض بقوة جذب كبيرة رغم البعد الكبير بينهما.</p><div class="a">لأن كتلتيهما كبيرتان جداً، وقوة الجذب تتناسب طردياً مع حاصل ضرب الكتلتين.</div></div>
+</div>
+<div class="oq">
+<div><p class="q">اكتب نص قانون الجذب العام وصيغته الرياضية مع معنى كل رمز.</p><div class="m">كل كتلتين في الكون تجذب إحداهما الأخرى بقوة تتناسب طردياً مع حاصل ضرب الكتلتين وعكسياً مع مربع البعد بين مركزيهما. F = G·m1·m2/d²، حيث F قوة الجذب (N)، و G ثابت الجذب العام 6.67×10⁻¹¹ N·m²/kg²، و m1 و m2 الكتلتان (kg)، و d البعد بين مركزي الكتلتين (m).</div></div>
+<div><p class="q">ماذا يحدث لقوة الجذب إذا تضاعفت إحدى الكتلتين فقط؟ ولماذا؟</p><div class="m">تتضاعف القوة، لأنها تتناسب طردياً مع حاصل ضرب الكتلتين.</div></div>
+<div><p class="q">ماذا يحدث لقوة الجذب إذا أصبح البعد بين الجسمين ثلاثة أمثاله؟</p><div class="m">تقل القوة إلى تُسع قيمتها (تُقسم على 9)، لأنها تتناسب عكسياً مع مربع البعد، و3² = 9.</div></div>
+</div>
+<div class="calc">
+<div data-ans="6.67" data-unit="× 10⁻⁷ N"><p class="q">كتلتان كل منهما 100 kg، والبعد بين مركزيهما 1 m. احسب قوة الجذب بينهما (أدخل العدد الذي يُضرب في \(10^{-7}\)).</p><ol class="s"><li>\(F = G\frac{m_1 m_2}{d^2} = 6.67\times10^{-11}\times\frac{100\times100}{1^2}\).</li><li>\(100\times100 = 10^4\)، فيكون \(F = 6.67\times10^{-11}\times10^4\).</li><li>نجمع الأسس: \(F = 6.67\times10^{-7}\,\text{N}\).</li></ol></div>
+<div data-ans="9" data-unit="N"><p class="q">قوة الجذب بين جسمين 36 N. إذا تضاعف البعد بينهما، احسب القوة الجديدة.</p><ol class="s"><li>القوة تتناسب عكسياً مع مربع البعد.</li><li>البعد ×2 يعني أن القوة ÷ \(2^2 = 4\).</li><li>\(F = 36 / 4 = 9\,\text{N}\).</li></ol></div>
+<div data-ans="40" data-unit="N"><p class="q">قوة الجذب بين جسمين 10 N. إذا تضاعفت الكتلتان كلتاهما مع ثبات البعد، احسب القوة الجديدة.</p><ol class="s"><li>القوة تتناسب طردياً مع حاصل ضرب الكتلتين.</li><li>\((2m_1)(2m_2) = 4\,m_1 m_2\)، فتصبح القوة 4 أمثالها.</li><li>\(F = 4 \times 10 = 40\,\text{N}\).</li></ol></div>
+<div data-ans="2" data-unit="N"><p class="q">قوة الجذب بين جسمين 18 N. إذا أصبح البعد بينهما 3 أمثاله، احسب القوة الجديدة.</p><ol class="s"><li>البعد ×3 يعني أن القوة ÷ \(3^2 = 9\).</li><li>\(F = 18 / 9 = 2\,\text{N}\).</li></ol></div>
+</div>
+<div class="mcq">
+<div data-a="1"><p class="q">قيمة ثابت الجذب العام \(G\):</p><ol><li data-w="9.8 m/s² قيمة تعجيل الجاذبية g، لا ثابت الجذب العام G.">\(9.8\ \text{m/s}^2\)</li><li data-w="">\(6.67\times10^{-11}\ \text{N}\cdot\text{m}^2/\text{kg}^2\)</li><li data-w="الأس سالب (10⁻¹¹)، أي أن G صغير جداً.">\(6.67\times10^{11}\ \text{N}\)</li><li data-w="هذه ليست قيمة G.">\(10\ \text{N/kg}\)</li></ol><p class="e">كما في الملزمة: \(6.67\times10^{-11}\ \text{N}\cdot\text{m}^2/\text{kg}^2\).</p></div>
+<div data-a="2"><p class="q">قوة الجذب بين كتلتين تتناسب عكسياً مع:</p><ol><li data-w="القوة تتناسب طردياً مع حاصل ضرب الكتلتين، لا عكسياً.">حاصل ضرب الكتلتين</li><li data-w="ناقصة: القوة تتناسب عكسياً مع مربع البعد، لا مع البعد نفسه.">البعد</li><li data-w="">مربع البعد بين مركزيهما</li><li data-w="G ثابت يُضرب في البسط.">الثابت G</li></ol><p class="e">نص القانون: عكسياً مع مربع البعد بين مركزي الكتلتين.</p></div>
+<div data-a="3"><p class="q">إذا قلّ البعد بين جسمين إلى النصف، تصبح قوة الجذب:</p><ol><li data-w="العكس: البعد في المقام، فإذا نقص زادت القوة.">نصف قيمتها</li><li data-w="نسيت التربيع: (½)² = ¼، فتصبح القوة 4 أمثالها.">ضعف قيمتها</li><li data-w="الربع يحدث عند مضاعفة البعد، لا عند تنصيفه.">ربع قيمتها</li><li data-w="">4 أمثال قيمتها</li></ol><p class="e">\(d \to d/2\) يجعل \(d^2 \to d^2/4\)، والقوة في المقام فتصبح 4 أمثالها.</p></div>
+<div data-a="0"><p class="q">الرمز \(d\) في قانون الجذب العام يمثّل:</p><ol><li data-w="">البعد بين مركزي الكتلتين</li><li data-w="d هنا ليست مسافة حركة، بل البعد بين مركزي الكتلتين.">المسافة التي قطعها الجسم</li><li data-w="d ليست قطر الأرض.">قطر الأرض</li><li data-w="d ليست إزاحة، بل البعد بين مركزي الكتلتين.">الإزاحة</li></ol><p class="e">d هو البعد بين مركزي الكتلتين.</p></div>
+<div data-a="1"><p class="q">وحدة ثابت الجذب العام:</p><ol><li data-w="N وحدة القوة F نفسها.">N</li><li data-w="">N·m²/kg²</li><li data-w="kg·m/s² هي النيوتن، أي وحدة القوة.">kg·m/s²</li><li data-w="m/s² وحدة التعجيل.">m/s²</li></ol><p class="e">من \(G = F d^2 / (m_1 m_2)\) نحصل على N·m²/kg².</p></div>
+</div>
+</template>
+
+<!-- ===================== الجزء 12 ===================== -->
+<template class="L" data-ch="الفصل الثالث: قوانين الحركة" data-t="القوة العمودية وقوة الشد ورسومها" data-short="العمودية والشد" data-src="ملزمة الفصل الثالث، الصفحة 5 (تطبيقات على قوانين نيوتن)">
+<div class="ex">
+<h3>تطبيقات على قوانين نيوتن</h3>
+<p>سندرس الجسم عندما يكون تعجيله \(\neq 0\)، أي أن الجسم غير متزن، فنطبّق عليه القانون الثاني. ولكي نكتب \(\Sigma F\) يجب أولاً أن نعرف <b>كل القوى</b> المؤثرة فيه. اثنتان من أهمها: القوة العمودية وقوة الشد.</p>
+<h3>القوة العمودية \(N\)</h3>
+<div class="dbox">عند وضع جسم على سطح فإن السطح يؤثر بقوة في الجسم (سواء كان الجسم ساكناً أو متحركاً)، وفي حالة انعدام هذه القوة فإن الجسم سيغوص داخل ذلك السطح أو ينزل إلى الأسفل بتعجيل. وتسمّى هذه القوة <b>القوة العمودية \(N\)</b>.</div>
+<p><b>مثال:</b> كتاب على طاولة. وزنه يسحبه إلى الأسفل، ومع ذلك لا يخترق الطاولة. لماذا؟ لأن الطاولة تدفعه نحو الأعلى بقوة هي القوة العمودية.</p>
+<p><b>تمتاز القوة العمودية بأنها:</b></p>
+<ol>
+<li>عمودية دائماً على السطح.</li>
+<li>قوة رد فعل السطح على الجسم، ومقدارها غير ثابت.</li>
+</ol>
+<h3>كيف نحسب \(N\) في الرسوم؟</h3>
+<p>الجسم لا يغوص في السطح ولا يقفز عنه، فالقوى <b>العمودية على السطح</b> متوازنة: مجموع القوى نحو السطح = مجموع القوى بعيداً عنه.</p>
+<p>عندما تكون القوة \(F\) مائلة بزاوية \(\theta\) عن الأفق، فجزء منها فقط يعمل عمودياً، وهذا الجزء يساوي \(F\sin\theta\). وعلى المستوي المائل، الجزء من الوزن العمودي على السطح هو \(W\cos\theta\). (قيم مفيدة: \(\sin 30^\circ = \cos 60^\circ = 0.5\).)</p>
+<div class="figs">
+<figure><svg viewBox="0 0 170 160" role="img" aria-label="جسم على سطح أفقي"><rect x="10" y="112" width="150" height="10" class="gnd"/><rect x="60" y="72" width="50" height="40" class="box"/><line x1="85" y1="72" x2="85" y2="22" class="b" marker-end="url(#aB)"/><text x="92" y="32">N</text><line x1="85" y1="92" x2="85" y2="155" class="r" marker-end="url(#aR)"/><text x="92" y="150">W</text></svg><figcaption>\(N = W\)</figcaption></figure>
+<figure><svg viewBox="0 0 170 160" role="img" aria-label="جسم يُكبس للأسفل بقوة"><rect x="10" y="112" width="150" height="10" class="gnd"/><rect x="60" y="72" width="50" height="40" class="box"/><line x1="72" y1="72" x2="72" y2="22" class="b" marker-end="url(#aB)"/><text x="54" y="32">N</text><line x1="100" y1="18" x2="100" y2="70" class="o" marker-end="url(#aO)"/><text x="107" y="30">F</text><line x1="85" y1="92" x2="85" y2="155" class="r" marker-end="url(#aR)"/><text x="92" y="150">W</text></svg><figcaption>كبس للأسفل: \(N = W + F\)</figcaption></figure>
+<figure><svg viewBox="0 0 170 160" role="img" aria-label="جسم يُسحب للأعلى بقوة"><rect x="10" y="112" width="150" height="10" class="gnd"/><rect x="60" y="72" width="50" height="40" class="box"/><line x1="72" y1="72" x2="72" y2="22" class="b" marker-end="url(#aB)"/><text x="54" y="32">N</text><line x1="100" y1="72" x2="100" y2="22" class="o" marker-end="url(#aO)"/><text x="107" y="30">F</text><line x1="85" y1="92" x2="85" y2="155" class="r" marker-end="url(#aR)"/><text x="92" y="150">W</text></svg><figcaption>سحب للأعلى: \(N = W - F\)</figcaption></figure>
+<figure><svg viewBox="0 0 170 160" role="img" aria-label="دفع بزاوية نحو الأسفل"><rect x="10" y="112" width="150" height="10" class="gnd"/><rect x="60" y="72" width="50" height="40" class="box"/><line x1="95" y1="72" x2="95" y2="22" class="b" marker-end="url(#aB)"/><text x="102" y="32">N</text><line x1="22" y1="34" x2="60" y2="72" class="o" marker-end="url(#aO)"/><text x="16" y="30">F</text><line x1="28" y1="72" x2="58" y2="72" class="dash"/><text x="36" y="66">θ</text><line x1="85" y1="92" x2="85" y2="155" class="r" marker-end="url(#aR)"/><text x="92" y="150">W</text></svg><figcaption>دفع بزاوية: \(N = W + F\sin\theta\)</figcaption></figure>
+<figure><svg viewBox="0 0 170 160" role="img" aria-label="سحب بزاوية نحو الأعلى"><rect x="10" y="112" width="150" height="10" class="gnd"/><rect x="60" y="72" width="50" height="40" class="box"/><line x1="72" y1="72" x2="72" y2="22" class="b" marker-end="url(#aB)"/><text x="54" y="32">N</text><line x1="110" y1="72" x2="152" y2="32" class="o" marker-end="url(#aO)"/><text x="152" y="26">F</text><line x1="110" y1="72" x2="148" y2="72" class="dash"/><text x="128" y="68">θ</text><line x1="85" y1="92" x2="85" y2="155" class="r" marker-end="url(#aR)"/><text x="92" y="150">W</text></svg><figcaption>سحب بزاوية: \(N = W - F\sin\theta\)</figcaption></figure>
+<figure><svg viewBox="0 0 170 160" role="img" aria-label="جسم على مستوٍ مائل"><path d="M10 135 L160 60 L160 135 Z" class="gnd"/><g transform="translate(85 97.5) rotate(-26.57)"><rect x="-22" y="-32" width="44" height="32" class="box"/><line x1="0" y1="-32" x2="0" y2="-78" class="b" marker-end="url(#aB)"/><text x="8" y="-62">N</text></g><line x1="78" y1="83" x2="78" y2="150" class="r" marker-end="url(#aR)"/><text x="84" y="146">W</text><text x="34" y="130">θ</text></svg><figcaption>مستوٍ مائل: \(N = W\cos\theta\)</figcaption></figure>
+</div>
+<h3>قوة الشد \(T\)</h3>
+<div class="dbox">عند سحب جسم بوساطة حبل أو سلك، فإن الحبل يؤثر بقوة في الجسم، وتسمّى هذه القوة <b>قوة الشد \(T\)</b>.</div>
+<ul>
+<li>في أغلب المسائل نفرض أن الحبل <b>مهمل الوزن وعديم الاحتكاك</b>، لذا تكون قوة الشد هي نفسها في جميع نقاط الحبل.</li>
+<li>في حال استعمال <b>البكرات</b> فإن مقدار الشد لا يتغير، وإنما يتغير <b>اتجاه</b> قوة الشد.</li>
+</ul>
+<div class="figs">
+<figure><svg viewBox="0 0 260 100" role="img" aria-label="جسمان مربوطان بحبل يسحبهما قوة"><rect x="10" y="70" width="240" height="8" class="gnd"/><rect x="20" y="34" width="60" height="36" class="box"/><text x="50" y="57" text-anchor="middle">m₂</text><rect x="140" y="34" width="60" height="36" class="box"/><text x="170" y="57" text-anchor="middle">m₁</text><line x1="80" y1="52" x2="140" y2="52" class="k"/><line x1="82" y1="44" x2="104" y2="44" class="o" marker-end="url(#aO)"/><text x="88" y="38">T</text><line x1="138" y1="44" x2="116" y2="44" class="o" marker-end="url(#aO)"/><text x="118" y="38">−T</text><line x1="200" y1="52" x2="250" y2="52" class="k" marker-end="url(#aK)"/><text x="222" y="44">F₁</text></svg><figcaption>الحبل يسحب كل جسم بالشد نفسه، وباتجاهين متعاكسين.</figcaption></figure>
+<figure><svg viewBox="0 0 140 160" role="img" aria-label="جسم معلق بحبل"><rect x="20" y="4" width="100" height="8" class="gnd"/><line x1="70" y1="12" x2="70" y2="62" class="k"/><rect x="50" y="62" width="40" height="40" class="box"/><line x1="82" y1="60" x2="82" y2="22" class="b" marker-end="url(#aB)"/><text x="90" y="40">T</text><line x1="70" y1="102" x2="70" y2="152" class="r" marker-end="url(#aR)"/><text x="78" y="146">W</text></svg><figcaption>جسم معلق: الشد للأعلى والوزن للأسفل.</figcaption></figure>
+</div>
+</div>
+<dl class="defs">
+<dt>القوة العمودية \(N\)</dt><dd>قوة يؤثر بها السطح في الجسم الموضوع عليه (ساكناً أو متحركاً)، ولولاها لغاص الجسم في السطح أو نزل إلى الأسفل بتعجيل. وتمتاز بأنها عمودية دائماً على السطح، وأنها قوة رد فعل السطح على الجسم ومقدارها غير ثابت.</dd>
+<dt>قوة الشد \(T\)</dt><dd>القوة التي يؤثر بها الحبل أو السلك في الجسم عند سحبه بوساطته.</dd>
+<dt>الحبل المثالي</dt><dd>حبل مهمل الوزن وعديم الاحتكاك، تكون قوة الشد فيه هي نفسها في جميع نقاطه.</dd>
+<dt>البكرة</dt><dd>لا تغيّر مقدار الشد، وإنما تغيّر اتجاه قوة الشد.</dd>
+</dl>
+<div class="why">
+<div><p class="q">علّل: لا يغوص الكتاب داخل سطح الطاولة.</p><div class="a">لأن السطح يؤثر فيه بقوة عمودية (قوة رد فعل السطح على الجسم) نحو الأعلى تمنعه من النزول، ولولاها لغاص الجسم في السطح أو نزل بتعجيل.</div></div>
+<div><p class="q">علّل: مقدار القوة العمودية غير ثابت.</p><div class="a">لأنه يتغير بحسب القوى الأخرى المؤثرة في الجسم: يزداد عند كبس الجسم للأسفل (\(W + F\))، ويقل عند سحبه للأعلى (\(W - F\))، ويصبح \(W\cos\theta\) على المستوي المائل.</div></div>
+<div><p class="q">علّل: تكون قوة الشد هي نفسها في جميع نقاط الحبل في أغلب المسائل.</p><div class="a">لأننا نفرض أن الحبل مهمل الوزن وعديم الاحتكاك.</div></div>
+<div><p class="q">علّل: تقل القوة العمودية عند سحب الجسم بقوة مائلة نحو الأعلى (\(N = W - F\sin\theta\)).</p><div class="a">لأن الجزء العمودي من قوة السحب \(F\sin\theta\) يرفع الجسم جزئياً، فيقل ضغطه على السطح، فتقل القوة العمودية.</div></div>
+</div>
+<div class="oq">
+<div><p class="q">اذكر خاصيتين للقوة العمودية.</p><div class="m">1. عمودية دائماً على السطح. 2. هي قوة رد فعل السطح على الجسم، ومقدارها غير ثابت.</div></div>
+<div><p class="q">ما وظيفة البكرة بالنسبة لقوة الشد؟</p><div class="m">البكرة لا تغيّر مقدار قوة الشد، وإنما تغيّر اتجاهها فقط.</div></div>
+<div><p class="q">لماذا تزداد القوة العمودية عندما نكبس الجسم نحو السطح؟</p><div class="m">لأن الجسم لا يغوص في السطح، فيجب أن توازن القوة العمودية جميع القوى التي تدفعه نحو السطح، وهي الوزن مضافاً إليه قوة الكبس، فتصبح N = W + F.</div></div>
+</div>
+<div class="calc">
+<div data-ans="50" data-unit="N"><p class="q">جسم كتلته 5 kg موضوع على سطح أفقي (\(g = 10\)). احسب القوة العمودية.</p><ol class="s"><li>\(W = m g = 5 \times 10 = 50\,\text{N}\).</li><li>لا توجد قوى عمودية أخرى، فيكون \(N = W = 50\,\text{N}\).</li></ol></div>
+<div data-ans="70" data-unit="N"><p class="q">الجسم نفسه كُبس نحو الأسفل بقوة 20 N. احسب القوة العمودية.</p><ol class="s"><li>القوى نحو السطح: \(W + F = 50 + 20\).</li><li>\(N = 70\,\text{N}\).</li></ol></div>
+<div data-ans="30" data-unit="N"><p class="q">الجسم نفسه سُحب نحو الأعلى بقوة 20 N (ولم يرتفع). احسب القوة العمودية.</p><ol class="s"><li>\(N + F = W\) فيكون \(N = W - F\).</li><li>\(N = 50 - 20 = 30\,\text{N}\).</li></ol></div>
+<div data-ans="40" data-unit="N"><p class="q">الجسم نفسه سُحب بقوة 20 N بزاوية 30° فوق الأفق (\(\sin30^\circ = 0.5\)). احسب القوة العمودية.</p><ol class="s"><li>الجزء العمودي من القوة: \(F\sin\theta = 20 \times 0.5 = 10\,\text{N}\) نحو الأعلى.</li><li>\(N = W - F\sin\theta = 50 - 10\).</li><li>\(N = 40\,\text{N}\).</li></ol></div>
+<div data-ans="25" data-unit="N"><p class="q">الجسم نفسه موضوع على مستوٍ مائل زاويته 60° (\(\cos60^\circ = 0.5\)). احسب القوة العمودية.</p><ol class="s"><li>\(N = W\cos\theta\).</li><li>\(N = 50 \times 0.5 = 25\,\text{N}\).</li></ol></div>
+<div data-ans="20" data-unit="N"><p class="q">جسم كتلته 2 kg معلّق بحبل وساكن (\(g = 10\)). احسب قوة الشد.</p><ol class="s"><li>الجسم ساكن، فحسب القانون الأول \(\Sigma F = 0\): \(T - W = 0\).</li><li>\(T = W = m g = 2 \times 10 = 20\,\text{N}\).</li></ol></div>
+</div>
+<div class="mcq">
+<div data-a="1"><p class="q">القوة العمودية تكون دائماً:</p><ol><li data-w="القوة العمودية عمودية على السطح، لا موازية له.">أفقية</li><li data-w="">عمودية على السطح</li><li data-w="القوة العمودية تتجه بعيداً عن السطح (إلى الأعلى على السطح الأفقي)، لا إلى الأسفل.">نحو الأسفل</li><li data-w="مقدارها غير ثابت، فلا تساوي الوزن دائماً (مثلاً N = W + F عند الكبس).">مساوية للوزن</li></ol><p class="e">هذه خاصيتها الأولى. وليست مساوية للوزن دائماً لأن مقدارها غير ثابت.</p></div>
+<div data-a="2"><p class="q">رمز قوة الشد:</p><ol><li data-w="N رمز القوة العمودية.">N</li><li data-w="W رمز الوزن.">W</li><li data-w="">T</li><li data-w="F رمز القوة بشكل عام.">F</li></ol><p class="e">قوة الشد يرمز لها بـ T.</p></div>
+<div data-a="3"><p class="q">القوة العمودية لجسم على مستوٍ مائل بزاوية θ:</p><ol><li data-w="N = W على السطح الأفقي فقط.">\(N = W\)</li><li data-w="N = W + F عند الكبس نحو الأسفل على سطح أفقي.">\(N = W + F\)</li><li data-w="الرسم في الملزمة يعطي cosθ لا sinθ.">\(N = W\sin\theta\)</li><li data-w="">\(N = W\cos\theta\)</li></ol><p class="e">حسب الرسم التوضيحي: \(N = W\cos\theta\).</p></div>
+<div data-a="0"><p class="q">عند كبس جسم نحو الأسفل بقوة F فإن:</p><ol><li data-w="">\(N = W + F\)</li><li data-w="W − F عند السحب نحو الأعلى، لا عند الكبس.">\(N = W - F\)</li><li data-w="ناقصة: يجب إضافة قوة الكبس F إلى الوزن.">\(N = W\)</li><li data-w="القوة العمودية توازن الوزن أيضاً، لا قوة الكبس وحدها.">\(N = F\)</li></ol><p class="e">القوة العمودية توازن الوزن وقوة الكبس معاً.</p></div>
+<div data-a="1"><p class="q">البكرة في المسائل:</p><ol><li data-w="البكرة لا تغيّر مقدار الشد.">تغيّر مقدار الشد فقط</li><li data-w="">تغيّر اتجاه الشد فقط</li><li data-w="البكرة لا تضاعف الشد.">تضاعف الشد</li><li data-w="البكرة لا تلغي الشد؛ تغيّر اتجاهه فقط.">تلغي الشد</li></ol><p class="e">مقدار الشد لا يتغير، وإنما يتغير اتجاهه.</p></div>
+<div data-a="2"><p class="q">نفرض في أغلب المسائل أن الحبل:</p><ol><li data-w="العكس: نفرض الحبل مهمل الوزن.">ثقيل جداً</li><li data-w="هذا ليس من فرض الملزمة؛ نفرض الحبل مهمل الوزن وعديم الاحتكاك.">قابل للتمدد</li><li data-w="">مهمل الوزن وعديم الاحتكاك</li><li data-w="نفرض الحبل عديم الاحتكاك، لا خشناً.">خشن</li></ol><p class="e">لذلك يكون الشد هو نفسه في جميع نقاط الحبل.</p></div>
+</div>
+</template>
+
+<!-- ===================== الجزء 13 ===================== -->
+<template class="L" data-ch="الفصل الثالث: قوانين الحركة" data-t="الاحتكاك" data-short="الاحتكاك" data-src="صفحة «الاحتكاك» من ملزمة الفصل الثالث (تنتهي بكلمة «يتبع»)، والمسألة الثانية المحلولة">
+<div class="ex">
+<h3>قوة الاحتكاك</h3>
+<div class="dbox"><b>قوة الاحتكاك:</b> قوة معيقة للحركة تحدث عندما تؤثر محصلة قوى خارجية في جسم موضوع على سطح أفقي خشن، فتتداخل النتوءات الموجودة بين السطحين بسبب حصول تلامس بينهما.</div>
+<p>أي سطح «خشن» تبدو عليه تحت المجهر نتوءات صغيرة. عندما يتلامس سطحان تتداخل نتوءاتهما وتتشابك، فتعيق انزلاق أحدهما على الآخر:</p>
+<figure>
+<svg viewBox="0 -30 300 145" role="img" aria-label="تداخل النتوءات بين سطحين وقوة الاحتكاك معاكسة لاتجاه الحركة" direction="ltr">
+<path d="M60 20 H240 V60 L228 70 L216 60 L204 70 L192 60 L180 70 L168 60 L156 70 L144 60 L132 70 L120 60 L108 70 L96 60 L84 70 L72 60 L60 60 Z" class="box"/>
+<path d="M20 110 V76 L84 76 L96 64 L108 76 L120 64 L132 76 L144 64 L156 76 L168 64 L180 76 L192 64 L204 76 L216 64 L228 76 L280 76 V110 Z" class="gnd"/>
+<line x1="110" y1="-8" x2="190" y2="-8" class="b" marker-end="url(#aB)"/><text x="150" y="-15" text-anchor="middle">اتجاه الحركة</text>
+<line x1="190" y1="92" x2="110" y2="92" class="o" marker-end="url(#aO)"/><text x="150" y="107" text-anchor="middle">قوة الاحتكاك</text>
+</svg>
+<figcaption>النتوءات تتداخل، والاحتكاك مماس للسطحين ومعاكس لاتجاه الحركة.</figcaption>
+</figure>
+<h3>اتجاه قوة الاحتكاك</h3>
+<p>يكون اتجاه تأثير قوة الاحتكاك <b>مماساً للسطحين</b> (على امتداد سطح التلامس) <b>ومعاكساً لاتجاه الحركة دوماً</b>. إذا تحرك الجسم يميناً فالاحتكاك يساراً، والعكس.</p>
+<h3>فوائد الاحتكاك ومضاره</h3>
+<div class="scroll"><table>
+<tr><th>فوائده</th><th>مضاره</th></tr>
+<tr><td>يسمح لنا بالمشي أو الركض، وهو ضروري لحركة الدواليب والمركبات ذات الدواليب.</td><td>التآكل الذي يظهر بين العجلة والمحور في الدراجة أو السيارة.</td></tr>
+</table></div>
+<div class="note">أظهرت التجارب أن قوة الاحتكاك تظهر حتى لو كان الجسم ساكناً، إذا كان السطح خشناً.</div>
+<p><b>مثال:</b> تدفع صندوقاً ثقيلاً دفعاً خفيفاً فلا يتحرك. حسب القانون الأول هو ساكن، فمحصلة القوى عليه صفر. إذن هناك قوة تعاكس دفعك وتساويه: إنها قوة الاحتكاك، مع أن الجسم ساكن.</p>
+<h3>قانون قوة الاحتكاك</h3>
+<div class="f">\[f_s = \mu_s\,N\]</div>
+<div class="scroll"><table>
+<tr><th>الرمز</th><th>معناه</th><th>الوحدة</th></tr>
+<tr><td>\(f_s\)</td><td>قوة الاحتكاك السكوني (s من static أي سكوني)</td><td>N</td></tr>
+<tr><td>\(\mu_s\)</td><td>معامل الاحتكاك السكوني (يُقرأ «ميو»)</td><td>بلا وحدة</td></tr>
+<tr><td>\(N\)</td><td>القوة العمودية (الجزء 12)</td><td>N</td></tr>
+</table></div>
+<p>(1) إذا أثّرت في جسم قوة احتكاك ولم تستطع (القوة المؤثرة) تحريكه، أي أن قوة الاحتكاك تمنع الجسم من الحركة، فهذا هو الاحتكاك السكوني.</p>
+<p><b>لماذا \(\mu\) بلا وحدة؟</b> لأن \(\mu = f/N\) قسمة نيوتن على نيوتن، فتختصر الوحدتان.</p>
+<p><b>ما الذي نفهمه من القانون؟</b> الاحتكاك يتناسب مع القوة العمودية: كلما ضغط الجسم على السطح أكثر (N أكبر) زاد الاحتكاك.</p>
+<h3>الاحتكاك الانزلاقي (كما ورد في المسألة الثانية المحلولة)</h3>
+<p>عندما ينزلق الجسم فعلاً على السطح تسمّى القوة <b>قوة الاحتكاك الانزلاقي \(f_k\)</b> (k من kinetic أي حركي)، ونحسب معاملها من:</p>
+<div class="f">\[\mu_k = \frac{f_k}{N}\]</div>
+<div class="warn">صفحة الاحتكاك في الملزمة تنتهي بكلمة «يتبع»، أي أن بقيتها لم تُرفق. شرحنا هنا كل ما ورد فيها.</div>
+</div>
+<dl class="defs">
+<dt>قوة الاحتكاك</dt><dd>قوة معيقة للحركة تحدث عندما تؤثر محصلة قوى خارجية في جسم موضوع على سطح أفقي خشن، فتتداخل النتوءات الموجودة بين السطحين بسبب حصول تلامس بينهما.</dd>
+<dt>اتجاه قوة الاحتكاك</dt><dd>مماس للسطحين ومعاكس لاتجاه الحركة دوماً.</dd>
+<dt>الاحتكاك السكوني \(f_s = \mu_s N\)</dt><dd>قوة الاحتكاك التي تمنع الجسم من الحركة عندما لا تستطيع القوة المؤثرة تحريكه.</dd>
+<dt>معامل الاحتكاك الانزلاقي</dt><dd>\(\mu_k = f_k / N\)، ويُحسب عندما ينزلق الجسم على السطح.</dd>
+</dl>
+<div class="why">
+<div><p class="q">علّل: لولا الاحتكاك لما استطعنا المشي.</p><div class="a">لأن الاحتكاك بين القدم والأرض هو الذي يسمح لنا بالمشي أو الركض، فبدونه تنزلق القدم.</div></div>
+<div><p class="q">علّل: يظهر التآكل بين العجلة والمحور في الدراجة والسيارة.</p><div class="a">بسبب قوة الاحتكاك بين السطحين المتلامسين، وهذا من مضار الاحتكاك.</div></div>
+<div><p class="q">علّل: تحدث قوة الاحتكاك عند تلامس سطحين خشنين.</p><div class="a">لأن النتوءات الموجودة بين السطحين تتداخل بسبب التلامس، فتعيق الحركة.</div></div>
+<div><p class="q">علّل: قد تؤثر قوة احتكاك في جسم ساكن.</p><div class="a">لأن التجارب أظهرت أن قوة الاحتكاك تظهر حتى لو كان الجسم ساكناً إذا كان السطح خشناً، فتمنع الجسم من الحركة.</div></div>
+<div><p class="q">علّل: معامل الاحتكاك ليس له وحدة.</p><div class="a">لأنه ناتج قسمة قوة على قوة (\(\mu = f/N\))، فتختصر وحدة النيوتن.</div></div>
+</div>
+<div class="oq">
+<div><p class="q">حدّد اتجاه قوة الاحتكاك المؤثرة في صندوق ينزلق نحو اليمين على أرض خشنة. وضّح.</p><div class="m">نحو اليسار، مماساً لسطح الأرض، لأن قوة الاحتكاك تكون دائماً معاكسة لاتجاه الحركة ومماسة للسطحين.</div></div>
+<div><p class="q">اذكر فائدة واحدة ومضرة واحدة للاحتكاك.</p><div class="m">فائدته: يسمح لنا بالمشي والركض، وهو ضروري لحركة المركبات ذات الدواليب. مضرته: التآكل الذي يظهر بين العجلة والمحور في الدراجة أو السيارة.</div></div>
+<div><p class="q">ما الفرق بين \(f_s\) و\(f_k\) كما وردا في المادة؟</p><div class="m">f_s قوة الاحتكاك السكوني التي تمنع الجسم من الحركة عندما لا تستطيع القوة المؤثرة تحريكه، وتحسب من f_s = μ_s·N. أما f_k فهي قوة الاحتكاك الانزلاقي عندما ينزلق الجسم فعلاً، ومعاملها μ_k = f_k / N.</div></div>
+</div>
+<div class="calc">
+<div data-ans="20" data-unit="N"><p class="q">جسم القوة العمودية المؤثرة فيه 40 N، ومعامل الاحتكاك السكوني 0.5. احسب قوة الاحتكاك السكوني.</p><ol class="s"><li>\(f_s = \mu_s N\).</li><li>\(f_s = 0.5 \times 40 = 20\,\text{N}\).</li></ol></div>
+<div data-ans="30" data-unit="N"><p class="q">جسم كتلته 10 kg على سطح أفقي خشن، \(\mu_s = 0.3\)، و\(g = 10\). احسب قوة الاحتكاك السكوني.</p><ol class="s"><li>على سطح أفقي: \(N = W = m g = 10 \times 10 = 100\,\text{N}\).</li><li>\(f_s = \mu_s N = 0.3 \times 100 = 30\,\text{N}\).</li></ol></div>
+<div data-ans="0.2" data-unit=""><p class="q">جسم ينزلق على سطح أفقي، القوة العمودية 50 N وقوة الاحتكاك الانزلاقي 10 N. احسب معامل الاحتكاك الانزلاقي.</p><ol class="s"><li>\(\mu_k = f_k / N\).</li><li>\(\mu_k = 10 / 50 = 0.2\)، بلا وحدة.</li></ol></div>
+</div>
+<div class="mcq">
+<div data-a="2"><p class="q">اتجاه قوة الاحتكاك:</p><ol><li data-w="العكس: الاحتكاك معاكس لاتجاه الحركة.">باتجاه الحركة</li><li data-w="الاحتكاك مماس للسطحين؛ أما القوة العمودية على السطح فهي القوة العمودية N.">عمودي على السطح</li><li data-w="">مماس للسطحين ومعاكس لاتجاه الحركة</li><li data-w="الاحتكاك مماس للسطح ومعاكس للحركة، لا نحو الأعلى.">نحو الأعلى دائماً</li></ol><p class="e">نص الملزمة: مماس للسطحين ومعاكس لاتجاه الحركة دوماً.</p></div>
+<div data-a="0"><p class="q">من فوائد الاحتكاك:</p><ol><li data-w="">يسمح لنا بالمشي</li><li data-w="التآكل من مضار الاحتكاك، لا من فوائده.">تآكل العجلات</li><li data-w="هذا ليس من الفوائد المذكورة في الملزمة.">يبطئ كل الحركات</li><li data-w="الاحتكاك لا يغيّر وزن الجسم.">يزيد الوزن</li></ol><p class="e">الاحتكاك يسمح لنا بالمشي والركض.</p></div>
+<div data-a="1"><p class="q">من مضار الاحتكاك:</p><ol><li data-w="المشي من فوائد الاحتكاك.">المشي</li><li data-w="">التآكل بين العجلة والمحور</li><li data-w="حركة المركبات ذات الدواليب من فوائد الاحتكاك.">حركة المركبات</li><li data-w="الركض من فوائد الاحتكاك.">الركض</li></ol><p class="e">التآكل بين العجلة والمحور للدراجة أو السيارة.</p></div>
+<div data-a="3"><p class="q">قانون قوة الاحتكاك السكوني:</p><ol><li data-w="f = m·a صيغة القانون الثاني، لا قانون الاحتكاك.">\(f = m a\)</li><li data-w="نضرب μ في N، لا نقسم.">\(f_s = N / \mu_s\)</li><li data-w="نضرب μ في N، لا نجمع.">\(f_s = \mu_s + N\)</li><li data-w="">\(f_s = \mu_s N\)</li></ol><p class="e">\(f_s = \mu_s N\).</p></div>
+<div data-a="1"><p class="q">سبب حدوث الاحتكاك:</p><ol><li data-w="الجاذبية ليست سبب الاحتكاك بين السطحين.">الجاذبية بين السطحين</li><li data-w="">تداخل النتوءات بين السطحين</li><li data-w="الكتلة وحدها لا تفسر الاحتكاك؛ السبب تداخل النتوءات.">كتلة الجسم فقط</li><li data-w="مقاومة الهواء ليست الاحتكاك بين سطحين متلامسين.">مقاومة الهواء</li></ol><p class="e">النتوءات بين السطحين تتداخل بسبب التلامس.</p></div>
+<div data-a="2"><p class="q">وحدة معامل الاحتكاك:</p><ol><li data-w="μ = f / N، أي نيوتن ÷ نيوتن، فتختصر الوحدة.">N</li><li data-w="kg وحدة الكتلة.">kg</li><li data-w="">بلا وحدة</li><li data-w="m/s² وحدة التعجيل.">m/s²</li></ol><p class="e">لأنه قوة ÷ قوة.</p></div>
+</div>
+</template>
+
+<!-- ===================== الجزء 14 ===================== -->
+<template class="L" data-ch="الفصل الثالث: قوانين الحركة" data-t="المسائل المحلولة (1): البكرة، وتعجيل المجموعة" data-short="مسائل: البكرة" data-src="ملخص حل المثال الأول (ص 65)، وحل المسألة الأولى">
+<div class="ex">
+<h3>القاعدة الذهبية</h3>
+<div class="f">(القوة التي باتجاه الحركة) − (القوة التي عكس الحركة) = الكتلة × التعجيل</div>
+<p>هذه القاعدة هي القانون الثاني \(\Sigma F = m a\) نفسه، بعد أن نعدّ <b>اتجاه الحركة موجباً</b>. فالقوى التي تساعد الحركة نجمعها، والتي تعاكسها نطرحها.</p>
+<div class="tip"><ol><li>ارسم القوى المؤثرة في كل جسم (الوزن، الشد، العمودية، الاحتكاك…).</li><li>حدّد اتجاه الحركة.</li><li>اكتب معادلة القاعدة الذهبية لكل جسم.</li><li>حلّ المعادلات معاً.</li></ol></div>
+
+<h3>المثال الأول (ص 65): جسمان على بكرة</h3>
+<div class="dbox">جسمان كتلة أحدهما (2 kg) وكتلة الآخر (3 kg) معلّقان شاقولياً بطرفي حبل خفيف يمر فوق بكرة مهملة الوزن والاحتكاك. احسب: (1) مقدار تعجيل الجسمين \(a\). (2) الشد في الحبل \(T\). (افرض \(g = 10\,\text{m/s}^2\).)</div>
+<figure>
+<svg viewBox="0 0 260 225" role="img" aria-label="بكرة معلق عليها جسمان 2 و3 كيلوغرام">
+<line x1="70" y1="8" x2="190" y2="8" class="k" stroke-width="4"/><line x1="130" y1="8" x2="130" y2="28" class="k"/>
+<circle cx="130" cy="50" r="24" class="box"/><circle cx="130" cy="50" r="3" style="fill:var(--ink)"/>
+<line x1="106" y1="50" x2="106" y2="132" class="k"/><line x1="154" y1="50" x2="154" y2="100" class="k"/>
+<rect x="86" y="132" width="40" height="34" class="box"/><text x="106" y="154" text-anchor="middle">2 kg</text>
+<rect x="132" y="100" width="44" height="44" class="box"/><text x="154" y="127" text-anchor="middle">3 kg</text>
+<line x1="96" y1="130" x2="96" y2="92" class="b" marker-end="url(#aB)"/><text x="80" y="108">T</text>
+<line x1="166" y1="98" x2="166" y2="66" class="b" marker-end="url(#aB)"/><text x="172" y="80">T</text>
+<line x1="106" y1="166" x2="106" y2="212" class="r" marker-end="url(#aR)"/><text x="112" y="206">W₁=20N</text>
+<line x1="154" y1="144" x2="154" y2="190" class="r" marker-end="url(#aR)"/><text x="160" y="184">W₂=30N</text>
+<line x1="56" y1="172" x2="56" y2="132" class="t" marker-end="url(#aT)"/><text x="40" y="156">a</text>
+<line x1="210" y1="100" x2="210" y2="146" class="t" marker-end="url(#aT)"/><text x="218" y="126">a</text>
+</svg>
+<figcaption>الجسم الأثقل (3 kg) ينزل، والأخف (2 kg) يصعد، بالتعجيل نفسه.</figcaption>
+</figure>
+<p><b>الخطوة صفر:</b> الأوزان: \(W_1 = m_1 g = 2\times10 = 20\,\text{N}\)، و\(W_2 = m_2 g = 3\times10 = 30\,\text{N}\). اتجاه الحركة: الأثقل ينزل والأخف يصعد. والجسمان لهما التعجيل نفسه لأنهما مربوطان بحبل واحد.</p>
+<p><b>الخطوة 1: معادلة كل جسم بدلالة الشد \(T\)</b></p>
+<div class="scroll"><table>
+<tr><th>الجسم الأثقل (3 kg) ينزل</th><th>الجسم الأخف (2 kg) يصعد</th></tr>
+<tr><td>مع الحركة: \(W_2\)، وعكسها: \(T\)<br>\(W_2 - T = m_2 a\)<br>\(30 - T = 3a\)<br>\(T = 30 - 3a\) … (1)</td><td>مع الحركة: \(T\)، وعكسها: \(W_1\)<br>\(T - W_1 = m_1 a\)<br>\(T - 20 = 2a\)<br>\(T = 20 + 2a\) … (2)</td></tr>
+</table></div>
+<p>في (1) نقلنا \((-T)\) و\((3a)\) لنجعل \(T\) وحدها. وفي (2) نقلنا \((-20)\) إلى الطرف الثاني فصارت موجبة.</p>
+<p><b>الخطوة 2: إيجاد التعجيل بمساواة (1) و(2)</b>، لأن الشد متساوٍ في الحبل:</p>
+<div class="f">\[30 - 3a = 20 + 2a \;\Rightarrow\; 10 = 5a \;\Rightarrow\; a = 2\ \text{m/s}^2\]</div>
+<p>نقلنا المجاهيل (a) إلى طرف والأرقام إلى طرف آخر.</p>
+<p><b>الخطوة 3: إيجاد الشد</b> بتعويض \(a = 2\) في (2):</p>
+<div class="f">\[T = 20 + 2(2) = 20 + 4 = 24\ \text{N}\]</div>
+<p><b>تحقّق:</b> في (1): \(30 - 3(2) = 24\). ✓ ولاحظ أن \(T = 24\) أكبر من 20 (فيصعد الجسم الأخف) وأقل من 30 (فينزل الأثقل). منطقي!</p>
+
+<h3>المسألة الأولى: تعجيل المجموعة</h3>
+<div class="dbox">جسمان \(m_1 = 4\,\text{kg}\) و\(m_2 = 2\,\text{kg}\) مربوطان بحبل على سطح أملس، وتسحبهما قوة \(F = 12\,\text{N}\). احسب تعجيل المجموعة.</div>
+<figure>
+<svg viewBox="0 0 300 90" role="img" aria-label="جسمان مربوطان على سطح أملس تسحبهما قوة 12 نيوتن" direction="ltr">
+<rect x="10" y="64" width="250" height="8" class="gnd"/>
+<rect x="30" y="24" width="70" height="40" class="box"/><text x="65" y="49" text-anchor="middle">m₁ = 4 kg</text>
+<line x1="100" y1="44" x2="170" y2="44" class="k"/>
+<rect x="170" y="30" width="50" height="34" class="box"/><text x="195" y="52" text-anchor="middle">2 kg</text>
+<line x1="220" y1="44" x2="285" y2="44" class="k" marker-end="url(#aK)"/><text x="250" y="36">F = 12 N</text>
+<text x="135" y="86" text-anchor="middle">سطح أملس</text>
+</svg>
+</figure>
+<div class="note">بما أن السطح أملس (لا يوجد احتكاك)، نعتبر الجسمين كجسم واحد كتلته الكلية \((m_1 + m_2)\). قوتا الشد في الحبل داخليتان بين جزأي المجموعة، فلا ندخلهما في معادلة المجموعة كلها، والقوة الخارجية الوحيدة هي \(F\).</div>
+<div class="f">\[F = (m_1 + m_2)\,a \;\Rightarrow\; 12 = (4 + 2)\,a = 6a \;\Rightarrow\; a = \frac{12}{6} = 2\ \text{m/s}^2\]</div>
+</div>
+<dl class="defs">
+<dt>القاعدة الذهبية</dt><dd>(القوة التي باتجاه الحركة) − (القوة التي عكس الحركة) = الكتلة × التعجيل.</dd>
+<dt>سطح أملس</dt><dd>سطح لا يوجد فيه احتكاك.</dd>
+<dt>بكرة مهملة الوزن والاحتكاك</dt><dd>تغيّر اتجاه الشد فقط، فيبقى الشد متساوياً في طرفي الحبل.</dd>
+</dl>
+<div class="why">
+<div><p class="q">علّل: الجسمان في مثال البكرة لهما التعجيل نفسه.</p><div class="a">لأنهما مربوطان بحبل واحد، فيتحركان معاً، وكلما نزل أحدهما مسافة صعد الآخر المسافة نفسها.</div></div>
+<div><p class="q">علّل: نساوي بين معادلتي الشد (1) و(2).</p><div class="a">لأن الشد متساوٍ في جميع نقاط الحبل (الحبل مهمل الوزن، والبكرة مهملة الاحتكاك تغيّر اتجاه الشد فقط).</div></div>
+<div><p class="q">علّل: يتحرك الجسم الأثقل نحو الأسفل.</p><div class="a">لأن وزنه أكبر من وزن الجسم الآخر، فتكون محصلة القوى باتجاهه.</div></div>
+<div><p class="q">علّل: في المسألة الأولى نعتبر الجسمين جسماً واحداً.</p><div class="a">لأن السطح أملس (لا يوجد احتكاك)، والقوة الخارجية الوحيدة هي F، فنعامل المجموعة ككتلة واحدة \((m_1 + m_2)\).</div></div>
+</div>
+<div class="oq">
+<div><p class="q">اكتب القاعدة الذهبية لحل مسائل قوانين نيوتن، واشرح لماذا تصح.</p><div class="m">(القوة التي باتجاه الحركة) − (القوة التي عكس الحركة) = الكتلة × التعجيل. تصح لأنها القانون الثاني ΣF = m·a بعد أن نعدّ اتجاه الحركة موجباً، فالقوى المعاكسة للحركة تكون سالبة.</div></div>
+<div><p class="q">لماذا كان الشد في مثال البكرة أكبر من 20 N وأقل من 30 N؟</p><div class="m">لأن الجسم الأخف (وزنه 20 N) يتسارع نحو الأعلى، فيجب أن يكون الشد أكبر من وزنه. والجسم الأثقل (وزنه 30 N) يتسارع نحو الأسفل، فيجب أن يكون وزنه أكبر من الشد. لذلك 20 &lt; T &lt; 30، والقيمة 24 N.</div></div>
+<div><p class="q">ما الخطوات العامة لحل مسائل قوانين نيوتن؟</p><div class="m">1. رسم القوى المؤثرة في كل جسم. 2. تحديد اتجاه الحركة. 3. كتابة معادلة القاعدة الذهبية لكل جسم. 4. حل المعادلات معاً (مثلاً بمساواة معادلتي الشد).</div></div>
+</div>
+<div class="calc">
+<div data-ans="2.5" data-unit="m/s²"><p class="q">بكرة مهملة الوزن والاحتكاك عُلّق بطرفي حبلها جسمان: \(m_1 = 3\,\text{kg}\) و\(m_2 = 5\,\text{kg}\) (\(g = 10\)). احسب التعجيل.</p><ol class="s"><li>الأوزان: \(W_1 = 30\,\text{N}\)، \(W_2 = 50\,\text{N}\). الأثقل (5 kg) ينزل.</li><li>للأثقل: \(50 - T = 5a\) فيكون \(T = 50 - 5a\). وللأخف: \(T - 30 = 3a\) فيكون \(T = 30 + 3a\).</li><li>نساوي: \(50 - 5a = 30 + 3a\) فيكون \(20 = 8a\).</li><li>\(a = 2.5\,\text{m/s}^2\).</li></ol></div>
+<div data-ans="37.5" data-unit="N"><p class="q">في السؤال السابق، احسب الشد في الحبل.</p><ol class="s"><li>نعوّض في \(T = 30 + 3a\).</li><li>\(T = 30 + 3(2.5) = 30 + 7.5 = 37.5\,\text{N}\).</li><li>تحقّق: \(50 - 5(2.5) = 37.5\). ✓</li></ol></div>
+<div data-ans="8" data-unit="N"><p class="q">في المسألة الأولى (\(m_1 = 4\)، \(m_2 = 2\)، \(F = 12\,\text{N}\)، \(a = 2\)): احسب الشد في الحبل بين الجسمين. (تدريب إضافي)</p><ol class="s"><li>نطبق القاعدة الذهبية على \(m_1\) وحده: القوة الوحيدة الأفقية عليه هي الشد T باتجاه الحركة.</li><li>\(T = m_1 a = 4 \times 2 = 8\,\text{N}\).</li><li>تحقّق على \(m_2\): \(F - T = m_2 a\)، أي \(12 - 8 = 2 \times 2 = 4\). ✓</li></ol></div>
+<div data-ans="2" data-unit="m/s²"><p class="q">جسمان كتلتاهما 3 kg و7 kg مربوطان بحبل على سطح أملس، تسحبهما قوة 20 N. احسب تعجيل المجموعة.</p><ol class="s"><li>السطح أملس: نعاملهما كجسم واحد كتلته \(3 + 7 = 10\,\text{kg}\).</li><li>\(F = (m_1 + m_2) a\): \(20 = 10a\).</li><li>\(a = 2\,\text{m/s}^2\).</li></ol></div>
+</div>
+<div class="mcq">
+<div data-a="1"><p class="q">في مثال البكرة (2 kg و3 kg)، تعجيل الجسمين:</p><ol><li data-w="راجع الحل: 30 − 3a = 20 + 2a، إذن 10 = 5a، إذن a = 2.">\(1\,\text{m/s}^2\)</li><li data-w="">\(2\,\text{m/s}^2\)</li><li data-w="5 هو مجموع الكتلتين، ويجب قسمة 10 عليه.">\(5\,\text{m/s}^2\)</li><li data-w="10 هو فرق الوزنين (30 − 20)، ويجب قسمته على 5.">\(10\,\text{m/s}^2\)</li></ol><p class="e">\(30 - 3a = 20 + 2a\) فيكون \(a = 2\,\text{m/s}^2\).</p></div>
+<div data-a="2"><p class="q">الشد في الحبل في مثال البكرة:</p><ol><li data-w="20 N وزن الجسم الأخف؛ الشد أكبر منه لأن الجسم يصعد بتعجيل.">20 N</li><li data-w="30 N وزن الجسم الأثقل؛ الشد أقل منه لأن الجسم ينزل بتعجيل.">30 N</li><li data-w="">24 N</li><li data-w="50 N مجموع الوزنين، وليس الشد.">50 N</li></ol><p class="e">\(T = 20 + 2(2) = 24\,\text{N}\).</p></div>
+<div data-a="0"><p class="q">في مثال البكرة، الجسم الذي يتحرك نحو الأعلى:</p><ol><li data-w="">الأخف (2 kg)</li><li data-w="الأثقل ينزل لأن وزنه أكبر.">الأثقل (3 kg)</li><li data-w="لا يصعدان معاً؛ أحدهما يصعد والآخر ينزل.">كلاهما</li><li data-w="يتحركان لأن الوزنين غير متساويين.">لا يتحرك أحدهما</li></ol><p class="e">وزن الأثقل أكبر فينزل، فيصعد الأخف.</p></div>
+<div data-a="3"><p class="q">معادلة الجسم الأثقل النازل في مثال البكرة:</p><ol><li data-w="معكوسة: الجسم ينزل، فالوزن مع الحركة والشد عكسها.">\(T - W_2 = m_2 a\)</li><li data-w="الشد يعاكس حركة الجسم النازل، فيُطرح ولا يُجمع.">\(T + W_2 = m_2 a\)</li><li data-w="T = W₂ تعني الاتزان، لكن الجسم يتعجّل.">\(T = W_2\)</li><li data-w="">\(W_2 - T = m_2 a\)</li></ol><p class="e">باتجاه الحركة (للأسفل) الوزن، وعكسها الشد.</p></div>
+<div data-a="1"><p class="q">في المسألة الأولى نعتبر الجسمين جسماً واحداً لأن:</p><ol><li data-w="الكتلتان غير متساويتين (4 kg و2 kg).">كتلتيهما متساويتان</li><li data-w="">السطح أملس</li><li data-w="مقدار القوة ليس السبب.">القوة كبيرة</li><li data-w="طول الحبل ليس السبب.">الحبل طويل</li></ol><p class="e">الملاحظة الذهبية: السطح أملس (لا يوجد احتكاك).</p></div>
+</div>
+</template>
+
+<!-- ===================== الجزء 15 ===================== -->
+<template class="L" data-ch="الفصل الثالث: قوانين الحركة" data-t="المسائل المحلولة (2): معامل الاحتكاك، والمصعد" data-short="مسائل: الاحتكاك والمصعد" data-src="حل المسألة الثانية وحل المسألة الثالثة">
+<div class="ex">
+<h3>المسألة الثانية: حساب معامل الاحتكاك الانزلاقي \(\mu_k\)</h3>
+<div class="dbox">جسم \(m_1 = 4\,\text{kg}\) على سطح أفقي خشن، مربوط بحبل يمر فوق بكرة بجسم معلّق \(m_2 = 10\,\text{kg}\). تحركت المجموعة بتعجيل \(a = 6\,\text{m/s}^2\). احسب معامل الاحتكاك الانزلاقي (\(g = 10\,\text{m/s}^2\)).</div>
+<figure>
+<svg viewBox="0 0 300 225" role="img" aria-label="جسم على طاولة خشنة مربوط بجسم معلق عبر بكرة" direction="ltr">
+<rect x="10" y="80" width="232" height="8" class="gnd"/>
+<rect x="90" y="40" width="60" height="40" class="box"/><text x="120" y="65" text-anchor="middle">4 kg</text>
+<circle cx="250" cy="66" r="12" class="box"/><line x1="242" y1="80" x2="250" y2="66" class="k"/>
+<line x1="150" y1="54" x2="250" y2="54" class="k"/><line x1="262" y1="66" x2="262" y2="140" class="k"/>
+<rect x="240" y="140" width="44" height="40" class="box"/><text x="262" y="165" text-anchor="middle">10 kg</text>
+<line x1="160" y1="46" x2="200" y2="46" class="b" marker-end="url(#aB)"/><text x="176" y="40">T</text>
+<line x1="90" y1="62" x2="48" y2="62" class="o" marker-end="url(#aO)"/><text x="40" y="54">fₖ</text>
+<line x1="120" y1="40" x2="120" y2="6" class="b" marker-end="url(#aB)"/><text x="128" y="16">N</text>
+<line x1="120" y1="80" x2="120" y2="118" class="r" marker-end="url(#aR)"/><text x="126" y="114">m₁g</text>
+<line x1="276" y1="138" x2="276" y2="104" class="b" marker-end="url(#aB)"/><text x="282" y="116">T</text>
+<line x1="262" y1="180" x2="262" y2="220" class="r" marker-end="url(#aR)"/><text x="230" y="214">m₂g</text>
+</svg>
+<figcaption>m₂ ينزل وm₁ يتحرك نحو اليمين، والاحتكاك على m₁ نحو اليسار.</figcaption>
+</figure>
+<p><b>لماذا نبدأ بالجسم المعلّق؟</b> لأن معادلته فيها مجهول واحد فقط (\(T\))، بينما معادلة \(m_1\) فيها مجهولان (\(T\) و\(f_k\)).</p>
+<p><b>1. نجد الشد من الجسم المعلّق \(m_2\) (نازل للأسفل):</b> مع الحركة \(m_2 g\)، وعكسها \(T\):</p>
+<div class="f">\[m_2 g - T = m_2 a \;\Rightarrow\; (10\times10) - T = 10\times6 \;\Rightarrow\; 100 - T = 60 \;\Rightarrow\; T = 40\ \text{N}\]</div>
+<p><b>2. نجد قوة الاحتكاك من الجسم الأفقي \(m_1\) (متحرك لليمين):</b> مع الحركة \(T\)، وعكسها \(f_k\):</p>
+<div class="f">\[T - f_k = m_1 a \;\Rightarrow\; 40 - f_k = 4\times6 = 24 \;\Rightarrow\; f_k = 16\ \text{N}\]</div>
+<p><b>3. نحسب معامل الاحتكاك الانزلاقي:</b> الجسم على سطح أفقي، فالقوة العمودية تساوي وزنه:</p>
+<div class="f">\[N = m_1 g = 4\times10 = 40\ \text{N},\qquad \mu_k = \frac{f_k}{N} = \frac{16}{40} = 0.4\]</div>
+
+<h3>المسألة الثالثة: الشد في سلك المصعد</h3>
+<div class="dbox">جسم كتلته \(m = 1\,\text{kg}\) في مصعد معلّق بسلك، يتحرك بتعجيل \(a = 2\,\text{m/s}^2\) (\(g = 10\)). احسب الشد \(T\): (a) عندما يتحرك المصعد نحو الأعلى (صاعد). (b) عندما يتحرك نحو الأسفل (نازل).</div>
+<figure>
+<svg viewBox="0 0 300 190" role="img" aria-label="مصعدان: صاعد ونازل، في كل منهما جسم كتلته واحد كيلوغرام" direction="ltr">
+<line x1="75" y1="0" x2="75" y2="28" class="k"/><rect x="30" y="28" width="90" height="120" rx="4" class="k"/>
+<rect x="55" y="98" width="40" height="30" class="box"/><text x="75" y="118" text-anchor="middle">1 kg</text>
+<line x1="75" y1="96" x2="75" y2="58" class="b" marker-end="url(#aB)"/><text x="82" y="72">T</text>
+<line x1="75" y1="128" x2="75" y2="176" class="r" marker-end="url(#aR)"/><text x="82" y="172">mg</text>
+<line x1="134" y1="120" x2="134" y2="60" class="t" marker-end="url(#aT)"/><text x="139" y="94">a</text>
+<line x1="215" y1="0" x2="215" y2="28" class="k"/><rect x="170" y="28" width="90" height="120" rx="4" class="k"/>
+<rect x="195" y="98" width="40" height="30" class="box"/><text x="215" y="118" text-anchor="middle">1 kg</text>
+<line x1="215" y1="96" x2="215" y2="58" class="b" marker-end="url(#aB)"/><text x="222" y="72">T</text>
+<line x1="215" y1="128" x2="215" y2="176" class="r" marker-end="url(#aR)"/><text x="222" y="172">mg</text>
+<line x1="274" y1="60" x2="274" y2="120" class="t" marker-end="url(#aT)"/><text x="279" y="94">a</text>
+</svg>
+<figcaption>(a) صاعد: التعجيل نحو الأعلى. (b) نازل: التعجيل نحو الأسفل.</figcaption>
+</figure>
+<div class="scroll"><table>
+<tr><th>(a) صاعد نحو الأعلى</th><th>(b) نازل نحو الأسفل</th></tr>
+<tr><td>مع الحركة \(T\)، وعكسها \(mg\)<br>\(T - mg = m a\)<br>\(T - (1\times10) = 1\times2\)<br>\(T - 10 = 2\)<br>\(T = 12\,\text{N}\)</td><td>مع الحركة \(mg\)، وعكسها \(T\)<br>\(mg - T = m a\)<br>\((1\times10) - T = 1\times2\)<br>\(10 - T = 2\)<br>\(T = 8\,\text{N}\)</td></tr>
+</table></div>
+<div class="note">عند الصعود يزداد الشد عن الوزن الأصلي (10 N)، وعند النزول يقل الشد عن الوزن الأصلي.</div>
+<p><b>لماذا؟</b> عندما يتعجّل الجسم نحو الأعلى يجب أن تكون المحصلة نحو الأعلى (القانون الثاني)، فيجب أن يغلب الشدُّ الوزنَ: \(T > mg\). وعندما يتعجّل نحو الأسفل يجب أن يغلب الوزنُ الشدَّ: \(T &lt; mg\). ولو تحرك المصعد بسرعة ثابتة لكان \(a = 0\) و\(T = mg\) (القانون الأول).</p>
+</div>
+<dl class="defs">
+<dt>معامل الاحتكاك الانزلاقي</dt><dd>\(\mu_k = f_k / N\)، وهو بلا وحدة.</dd>
+<dt>القوة العمودية على سطح أفقي (بلا قوى عمودية أخرى)</dt><dd>\(N = m g\).</dd>
+<dt>الشد في المصعد</dt><dd>صاعد بتعجيل: \(T = mg + ma\) (أكبر من الوزن). نازل بتعجيل: \(T = mg - ma\) (أقل من الوزن).</dd>
+</dl>
+<div class="why">
+<div><p class="q">علّل: بدأنا حل المسألة الثانية بالجسم المعلّق \(m_2\).</p><div class="a">لأن معادلته تحتوي على مجهول واحد فقط هو \(T\)، بينما معادلة \(m_1\) تحتوي على مجهولين (\(T\) و\(f_k\)).</div></div>
+<div><p class="q">علّل: \(N = m_1 g\) للجسم على السطح الأفقي في المسألة الثانية.</p><div class="a">لأنه لا يتحرك عمودياً على السطح، ولا توجد قوى عمودية أخرى غير الوزن والقوة العمودية، فيتساويان.</div></div>
+<div><p class="q">علّل: قوة الاحتكاك على \(m_1\) نحو اليسار.</p><div class="a">لأن \(m_1\) يتحرك نحو اليمين، وقوة الاحتكاك معاكسة لاتجاه الحركة دوماً.</div></div>
+<div><p class="q">علّل: يزداد الشد في سلك المصعد عن الوزن عند الصعود بتعجيل.</p><div class="a">لأن الجسم يتعجّل نحو الأعلى، فيجب أن تكون المحصلة نحو الأعلى (القانون الثاني)، أي أن الشد أكبر من الوزن: \(T = mg + ma\).</div></div>
+<div><p class="q">علّل: يقل الشد في سلك المصعد عن الوزن عند النزول بتعجيل.</p><div class="a">لأن الجسم يتعجّل نحو الأسفل، فيجب أن تكون المحصلة نحو الأسفل، أي أن الوزن أكبر من الشد: \(T = mg - ma\).</div></div>
+</div>
+<div class="oq">
+<div><p class="q">اشرح لماذا كان الشد 12 N عند الصعود و8 N عند النزول، مع أن الكتلة نفسها.</p><div class="m">عند الصعود بتعجيل يجب أن تكون محصلة القوى نحو الأعلى، فالشد يجب أن يزيد على الوزن (10 N) بمقدار ma = 2 N، فيصبح 12 N. وعند النزول بتعجيل تكون المحصلة نحو الأسفل، فالشد يقل عن الوزن بمقدار 2 N، فيصبح 8 N.</div></div>
+<div><p class="q">لو تحرك المصعد بسرعة ثابتة، كم يكون الشد؟ ولماذا؟</p><div class="m">يكون T = mg = 10 N، لأن السرعة الثابتة تعني أن التعجيل صفر، فمحصلة القوى صفر (القانون الأول)، فيتساوى الشد والوزن.</div></div>
+<div><p class="q">في المسألة الثانية، لماذا لم نحسب \(f_k\) من معادلة \(m_1\) مباشرة في البداية؟</p><div class="m">لأن معادلة m1 (T − fk = m1·a) فيها مجهولان: T و fk. لذلك حسبنا T أولاً من معادلة m2 التي فيها مجهول واحد، ثم عوّضناها في معادلة m1.</div></div>
+</div>
+<div class="calc">
+<div data-ans="30" data-unit="N"><p class="q">جسم كتلته 5 kg على سطح أفقي خشن، مربوط عبر بكرة بجسم معلّق كتلته 5 kg، والتعجيل \(4\,\text{m/s}^2\) (\(g = 10\)). احسب الشد.</p><ol class="s"><li>نبدأ بالجسم المعلّق (مجهول واحد): \(m_2 g - T = m_2 a\).</li><li>\(50 - T = 5 \times 4 = 20\).</li><li>\(T = 30\,\text{N}\).</li></ol></div>
+<div data-ans="10" data-unit="N"><p class="q">في السؤال السابق، احسب قوة الاحتكاك الانزلاقي.</p><ol class="s"><li>للجسم الأفقي: \(T - f_k = m_1 a\).</li><li>\(30 - f_k = 5 \times 4 = 20\).</li><li>\(f_k = 10\,\text{N}\).</li></ol></div>
+<div data-ans="0.2" data-unit=""><p class="q">في السؤال السابق، احسب معامل الاحتكاك الانزلاقي.</p><ol class="s"><li>\(N = m_1 g = 5 \times 10 = 50\,\text{N}\).</li><li>\(\mu_k = f_k / N = 10 / 50 = 0.2\).</li></ol></div>
+<div data-ans="26" data-unit="N"><p class="q">مصعد فيه جسم كتلته 2 kg يصعد بتعجيل \(3\,\text{m/s}^2\) (\(g = 10\)). احسب الشد.</p><ol class="s"><li>صاعد: \(T - mg = ma\).</li><li>\(T - 20 = 2 \times 3 = 6\).</li><li>\(T = 26\,\text{N}\)، أكبر من الوزن 20 N.</li></ol></div>
+<div data-ans="14" data-unit="N"><p class="q">المصعد نفسه ينزل بتعجيل \(3\,\text{m/s}^2\). احسب الشد.</p><ol class="s"><li>نازل: \(mg - T = ma\).</li><li>\(20 - T = 6\).</li><li>\(T = 14\,\text{N}\)، أقل من الوزن.</li></ol></div>
+</div>
+<div class="mcq">
+<div data-a="2"><p class="q">في المسألة الثانية، الشد في الحبل:</p><ol><li data-w="100 N وزن الجسم المعلّق m₂g، لا الشد.">100 N</li><li data-w="60 N هي m₂a، أي القوة المحصلة على الجسم المعلّق.">60 N</li><li data-w="">40 N</li><li data-w="16 N قوة الاحتكاك، لا الشد.">16 N</li></ol><p class="e">\(100 - T = 60\) فيكون \(T = 40\,\text{N}\).</p></div>
+<div data-a="1"><p class="q">قوة الاحتكاك الانزلاقي في المسألة الثانية:</p><ol><li data-w="24 N هي m₁a (المحصلة على الجسم الأفقي)، لا الاحتكاك.">24 N</li><li data-w="">16 N</li><li data-w="40 N هي الشد (أو القوة العمودية)، لا الاحتكاك.">40 N</li><li data-w="0.4 هو معامل الاحتكاك، وهو بلا وحدة.">0.4 N</li></ol><p class="e">\(40 - f_k = 24\) فيكون \(f_k = 16\,\text{N}\).</p></div>
+<div data-a="0"><p class="q">معامل الاحتكاك الانزلاقي في المسألة الثانية:</p><ol><li data-w="">0.4</li><li data-w="أخطأت في القسمة: 16 ÷ 40 = 0.4.">4</li><li data-w="0.16 ليست ناتج 16 ÷ 40.">0.16</li><li data-w="2.5 ناتج 40 ÷ 16، أي قسمة مقلوبة. الصحيح fₖ ÷ N.">2.5</li></ol><p class="e">\(\mu_k = 16 / 40 = 0.4\).</p></div>
+<div data-a="3"><p class="q">مصعد يصعد بتعجيل \(2\,\text{m/s}^2\) وفيه جسم كتلته 1 kg. الشد:</p><ol><li data-w="8 N هو الشد عند النزول، لا الصعود.">8 N</li><li data-w="10 N هو الوزن، والشد يساويه فقط عندما يكون التعجيل صفراً.">10 N</li><li data-w="2 N هي ma فقط.">2 N</li><li data-w="">12 N</li></ol><p class="e">\(T - 10 = 2\) فيكون \(T = 12\,\text{N}\).</p></div>
+<div data-a="1"><p class="q">عند نزول المصعد بتعجيل يكون الشد في السلك:</p><ol><li data-w="الشد يكون أكبر من الوزن عند الصعود بتعجيل.">أكبر من الوزن</li><li data-w="">أقل من الوزن</li><li data-w="الشد يساوي الوزن فقط عندما يكون التعجيل صفراً.">مساوياً للوزن</li><li data-w="الشد هنا لا يكون صفراً؛ T = mg − ma = 8 N في المثال.">صفراً دائماً</li></ol><p class="e">عند النزول يقل الشد عن الوزن الأصلي.</p></div>
+<div data-a="2"><p class="q">قانون معامل الاحتكاك الانزلاقي:</p><ol><li data-w="هذا مقلوب القانون.">\(\mu_k = N / f_k\)</li><li data-w="نقسم fₖ على N، لا نضربهما.">\(\mu_k = f_k \times N\)</li><li data-w="">\(\mu_k = f_k / N\)</li><li data-w="m·a هي القوة المحصلة، لا معامل الاحتكاك.">\(\mu_k = m a\)</li></ol><p class="e">\(\mu_k = f_k / N\).</p></div>
+</div>
+</template>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>
+{
+const $ = s => document.querySelector(s);
+const T = [...document.querySelectorAll('template.L')];
+const N = T.length;
+const KEY = 'phys5-tutor-v1';
+const app = $('#app');
+let S = {cur: 0, max: 0, mcq: {}, calc: {}, open: {}};
+let ai = null;
+let rxCount = 0;
+const LET = ['أ', 'ب', 'ج', 'د'];
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+function load(d) {
+  let o = d && d.S;
+  if (!o) { try { o = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) {} }
+  if (o && typeof o === 'object') S = Object.assign(S, o);
+  if (!(S.cur >= 0 && S.cur <= N)) S.cur = 0;
+  if (!(S.max >= 0 && S.max <= N)) S.max = 0;
+}
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+
+const items = (L, sel) => [...T[L].content.querySelectorAll(sel)];
+const mcqs = L => items(L, '.mcq > div');
+function score(L) {
+  const a = S.mcq[L] || {};
+  let n = 0, ok = 0;
+  mcqs(L).forEach((q, i) => { if (a[i] != null) { n++; if (+a[i] === +q.dataset.a) ok++; } });
+  return {n, ok, total: mcqs(L).length};
+}
+
+function math(el) {
+  if (window.renderMathInElement) {
+    try {
+      renderMathInElement(el, {delimiters: [{left: '\\[', right: '\\]', display: true}, {left: '\\(', right: '\\)', display: false}], throwOnError: false});
+    } catch (e) {}
+  }
+}
+
+function header() {
+  const cur = Math.min(S.cur, N - 1);
+  const dn = i => { const s = score(i); return s.n === s.total; };
+  $('#prog').innerHTML = T.map((t, i) => `<i class="${i === S.cur ? 'c' : (dn(i) ? 'd' : '')}"></i>`).join('');
+  $('#pinfo').innerHTML = S.cur >= N
+    ? `<span>أنهيت <b>${N}</b> جزءاً من ${N}</span><span>الأجزاء المتبقية: <b>0</b></span>`
+    : `<span>الجزء <b>${cur + 1}</b> من ${N}</span><span>الأجزاء المتبقية بعد هذا الجزء: <b>${N - cur - 1}</b></span><span>${esc(T[cur].dataset.ch)}</span>`;
+  $('#parts').innerHTML = T.map((t, i) => {
+    const st = i === S.cur ? 'c' : (dn(i) ? 'd' : '');
+    return `<button class="chip ${st}" data-go="${i}"><span>${i + 1}</span>${esc(t.dataset.short)}</button>`;
+  }).join('') + `<button class="chip ${S.cur >= N ? 'c' : ''}" data-go="${N}"><span>✓</span>الخلاصة</button>`;
+  const c = $('#parts .chip.c');
+  const bar = $('#parts');
+  if (c) bar.scrollLeft += (c.getBoundingClientRect().left + c.offsetWidth / 2) - (bar.getBoundingClientRect().left + bar.clientWidth / 2);
+}
+
+function footer() {
+  const prev = $('#prev'), next = $('#next'), gate = $('#gate');
+  prev.disabled = S.cur === 0;
+  if (S.cur >= N) { next.hidden = true; gate.textContent = 'أحسنت! أنهيت المادة كلها.'; return; }
+  next.hidden = false;
+  const sc = score(S.cur);
+  next.disabled = false;
+  next.textContent = S.cur === N - 1 ? 'الخلاصة ←' : 'التالي ←';
+  gate.textContent = `الجزء ${S.cur + 1} من ${N} · المتبقي ${N - S.cur - 1}` + (sc.n ? ` · الاختيار من متعدد ${sc.ok}/${sc.total}` : '');
+}
+
+function lesson(L) {
+  const t = T[L], c = t.content, q = s => c.querySelector(s);
+  const secs = [['s-ex', 'الشرح'], ['s-def', 'التعاريف'], ['s-why', 'التعاليل'], ['s-oq', 'أسئلة الفهم']];
+  if (q('.calc')) secs.push(['s-calc', 'المسائل']);
+  secs.push(['s-mcq', 'اختيار من متعدد'], ['s-ask', 'اسأل المعلّم']);
+  let h = `<div class="lh"><span class="ch">${esc(t.dataset.ch)}</span><h2>الجزء ${L + 1}: ${esc(t.dataset.t)}</h2><p class="src">المصدر: ${esc(t.dataset.src)}</p></div>`;
+  h += `<div class="secnav">${secs.map(([id, n]) => `<button data-sec="${id}" class="${id === 's-ask' ? 'ai-only' : ''}">${n}</button>`).join('')}</div>`;
+  h += `<section id="s-ex" class="card"><h3 class="st">الشرح</h3>${q('.ex').innerHTML}
+    <div class="ai-only"><div class="row"><button class="btn2" data-act="reexp">لم أفهم: أعد الشرح بطريقة أبسط وبأمثلة مختلفة</button></div><div class="out" id="rx"></div></div>
+    <p class="noai">إعادة الشرح المبسّط وتصحيح الإجابات المكتوبة يعملان عند فتح الصفحة داخل Claude.</p></section>`;
+  h += `<section id="s-def" class="card"><h3 class="st">التعاريف المهمة (للحفظ)</h3>${q('.defs').outerHTML}</section>`;
+  const why = [...q('.why').children];
+  h += `<section id="s-why" class="card"><div class="score"><h3 class="st">التعاليل</h3><button class="btn2" data-act="openall">أظهر كل الإجابات</button></div>
+    <p class="hint">فكّر في السبب أولاً، ثم افتح الإجابة لتقارن.</p>
+    ${why.map(w => `<details class="w"><summary>${w.querySelector('.q').innerHTML}</summary><div>${w.querySelector('.a').innerHTML}</div></details>`).join('')}</section>`;
+  const oq = [...q('.oq').children];
+  h += `<section id="s-oq" class="card"><h3 class="st">أسئلة الفهم</h3><p>اكتب إجابتك بكلماتك، ثم اطلب التصحيح أو قارن بالإجابة النموذجية.</p>
+    ${oq.map((o, i) => {
+      const id = `o${L}_${i}`;
+      return `<div class="o"><p class="qq"><b>${i + 1}.</b> ${o.querySelector('.q').innerHTML}</p>
+      <textarea id="${id}" rows="3" placeholder="اكتب إجابتك هنا…">${esc(S.open[id] || '')}</textarea>
+      <div class="row"><button class="btn ai-only" data-act="grade" data-i="${i}">صحّح إجابتي</button><button class="btn2" data-act="model" data-i="${i}">الإجابة النموذجية</button></div>
+      <div class="out" id="og${i}"></div><div class="model" id="om${i}" hidden>${o.querySelector('.m').innerHTML}</div></div>`;
+    }).join('')}</section>`;
+  if (q('.calc')) {
+    const cs = [...q('.calc').children];
+    h += `<section id="s-calc" class="card"><h3 class="st">مسائل تطبيقية</h3><p>احسب الناتج واكتبه بالأرقام مع إشارته (مثل −6 أو 2.5). يمكنك كشف الحل خطوة خطوة.</p>
+    ${cs.map((x, i) => {
+      const id = `c${L}_${i}`, st = S.calc[id] || {};
+      const lis = [...x.querySelectorAll('.s li')];
+      return `<div class="c" data-i="${i}"><p class="qq"><b>${i + 1}.</b> ${x.querySelector('.q').innerHTML}</p>
+      <div class="row"><input id="${id}" inputmode="decimal" autocomplete="off" aria-label="الناتج" value="${esc(st.v || '')}"><span class="unit">${esc(x.dataset.unit)}</span><button class="btn" data-act="check" data-i="${i}">تحقّق</button></div>
+      <p class="fb ${st.r || ''}" id="cf${i}">${st.m ? esc(st.m) : ''}</p>
+      <ol class="s" id="cs${i}">${lis.map((li, k) => `<li ${k < (st.k || 0) ? '' : 'hidden'}>${li.innerHTML}</li>`).join('')}</ol>
+      <div class="row"><button class="btn2" data-act="step" data-i="${i}">أظهر الخطوة التالية</button><button class="btn2" data-act="sol" data-i="${i}">الحل كاملاً</button></div></div>`;
+    }).join('')}</section>`;
+  }
+  const ms = mcqs(L), sc = score(L);
+  h += `<section id="s-mcq" class="card"><div class="score"><h3 class="st">اختيار من متعدد</h3><span>النتيجة: <b id="mscore">${sc.ok} / ${sc.total}</b></span></div>
+    ${ms.map((m, i) => `<div class="m" id="mq${i}">${mcqItem(L, i)}</div>`).join('')}
+    <div id="mfoot">${mcqFoot(L)}</div>
+    </section>`;
+  h += `<section id="s-ask" class="card ai-only"><h3 class="st">اسأل المعلّم عن هذا الجزء</h3><p>اكتب أي سؤال عن هذا الجزء، وسيجيبك المعلّم اعتماداً على المادة فقط.</p>
+    <textarea id="ask${L}" rows="2" placeholder="مثلاً: لماذا نطرح الابتدائية من النهائية؟">${esc(S.open['ask' + L] || '')}</textarea>
+    <div class="row"><button class="btn" data-act="ask">اسأل</button></div><div class="out" id="askout"></div></section>`;
+  return h;
+}
+
+function mcqItem(L, i) {
+      const m = mcqs(L)[i], a = (S.mcq[L] || {})[i], right = +m.dataset.a, opts = [...m.querySelectorAll('ol li')];
+      return `<p class="qq"><b>${i + 1}.</b> ${m.querySelector('.q').innerHTML}</p><ul class="opts">
+      ${opts.map((o, k) => {
+        let cl = '';
+        if (a != null) { if (k === right) cl = 'ok'; else if (k === +a) cl = 'bad'; }
+        return `<li><button class="opt ${cl}" data-q="${i}" data-o="${k}" ${a != null ? 'disabled' : ''}><span class="l">${LET[k]})</span><span>${o.innerHTML}</span></button></li>`;
+      }).join('')}</ul>
+      ${a == null ? '' : +a === right
+        ? `<div class="exp ok"><p class="h">إجابة صحيحة.</p><p>${m.querySelector('.e').innerHTML}</p></div>`
+        : `<div class="exp bad"><p class="h">إجابتك (${LET[+a]}) غير صحيحة.</p><p><b>لماذا هي خاطئة:</b> ${esc(opts[+a].dataset.w || '')}</p><p><b>الصحيح (${LET[right]}):</b> ${m.querySelector('.e').innerHTML}</p><button class="btn2 ai-only" data-act="why" data-q="${i}">اشرح لي خطئي أكثر</button><div class="out" id="wy${i}"></div></div>`}`;
+}
+
+function mcqFoot(L) {
+  const sc = score(L);
+  return `${sc.n ? `<div class="row"><span class="hint">${sc.n < sc.total ? '' : sc.ok / sc.total >= 0.7 ? 'أداء جيد. راجع شرح الأسئلة التي أخطأت فيها.' : 'ننصحك بمراجعة الشرح، ثم إعادة الاختبار.'}</span><button class="btn2" data-act="reset">أعد الاختبار</button></div>` : ''}`;
+}
+
+function finish() {
+  const rows = T.map((t, i) => { const s = score(i); return `<tr><td>${i + 1}</td><td>${esc(t.dataset.t)}</td><td>${s.ok} / ${s.total}</td></tr>`; }).join('');
+  const tot = T.reduce((a, t, i) => { const s = score(i); return [a[0] + s.ok, a[1] + s.total]; }, [0, 0]);
+  return `<div class="lh"><span class="ch">الخلاصة</span><h2>نتائجك في الفصلين الثاني والثالث</h2></div>
+  <section class="card"><p class="big">مجموع إجاباتك الصحيحة في الاختيار من متعدد: <b style="color:var(--tint)">${tot[0]} من ${tot[1]}</b></p>
+  <p>راجع الأجزاء التي كانت نتيجتك فيها منخفضة بالضغط على رقمها في الشريط العلوي. الأجزاء التي لم تجب عن أسئلتها تظهر بنتيجة 0.</p>
+  <div class="scroll"><table class="fin"><tr><th>#</th><th>الجزء</th><th>النتيجة</th></tr>${rows}</table></div>
+  <div class="row"><button class="btn2" data-act="restart">ابدأ من جديد (يمسح النتائج)</button></div></section>`;
+}
+
+function render(top) {
+  app.innerHTML = S.cur >= N ? finish() : lesson(S.cur);
+  math(app);
+  header();
+  footer();
+  if (top) window.scrollTo({top: 0});
+}
+
+function num(s) {
+  s = String(s).trim().replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[٫,]/g, '.').replace(/[−–]/g, '-').replace(/\s/g, '');
+  return s === '' ? NaN : Number(s);
+}
+
+function material(L) {
+  const d = document.createElement('div');
+  const c = T[L].content;
+  d.append(c.querySelector('.ex').cloneNode(true), c.querySelector('.defs').cloneNode(true));
+  d.querySelectorAll('svg').forEach(s => s.remove());
+  return d.textContent.replace(/\s+/g, ' ').trim();
+}
+function base(L) {
+  return 'أنت معلم فيزياء صبور لطالب في الصف الخامس العلمي يدرس الموضوع لأول مرة ولا يملك معرفة سابقة به. ' +
+    'المادة المعتمدة حصراً هي نص الملزمة أدناه. لا تضف أي موضوع أو قانون أو معلومة علمية خارج هذا النص، ولا تحذف شيئاً مطلوباً منه. ' +
+    'اكتب بالعربية الفصحى السهلة، بنص عادي دون أي رموز تنسيق Markdown (لا نجوم ولا علامات # ولا جداول)، واكتب المعادلات بصيغة نصية بسيطة مثل vf = vi + a·t.\n\n' +
+    'عنوان الجزء: ' + T[L].dataset.t + '\nنص المادة المعتمدة (المعادلات مكتوبة بصيغة LaTeX):\n<<<\n' + material(L) + '\n>>>\n\n';
+}
+
+async function askAI(prompt, out, btn) {
+  if (!ai) { out.textContent = 'ميزة المعلّم غير متاحة في هذا العرض.'; return; }
+  btn.disabled = true;
+  out.textContent = 'يكتب المعلّم…';
+  try {
+    const r = await ai(prompt, {onText: ({text}) => { out.textContent = text; }, cache: false});
+    out.textContent = r.text;
+  } catch (e) {
+    if (e && e.code === 'not_granted') { document.body.classList.remove('ai'); ai = null; }
+    out.textContent = e && e.code === 'rate_limited' ? 'وصلت إلى حد الاستخدام مؤقتاً. حاول بعد قليل.' : 'تعذّر الاتصال بالمعلّم الآن. حاول مرة أخرى.';
+  } finally { btn.disabled = false; }
+}
+
+function check(L, i) {
+  const x = items(L, '.calc > div')[i];
+  const id = `c${L}_${i}`, inp = document.getElementById(id), fb = document.getElementById('cf' + i);
+  const v = num(inp.value), ans = +x.dataset.ans, tol = Math.max(Math.abs(ans) * 0.02, 0.01);
+  const st = S.calc[id] = Object.assign(S.calc[id] || {}, {v: inp.value});
+  if (isNaN(v)) { st.r = 'bad'; st.m = 'اكتب رقماً فقط (مثل 18 أو −6 أو 0.4).'; }
+  else if (Math.abs(v - ans) <= tol) { st.r = 'ok'; st.m = 'إجابة صحيحة ✓'; }
+  else if (Math.abs(Math.abs(v) - Math.abs(ans)) <= tol) { st.r = 'half'; st.m = 'المقدار صحيح لكن الإشارة خاطئة؛ تذكّر أن الإشارة تمثل الاتجاه. راجع الحل أدناه لترى من أين تأتي الإشارة:'; }
+  else { st.r = 'bad'; st.m = 'غير صحيحة. إليك الحل خطوة بخطوة لتعرف موضع الخطأ:'; }
+  fb.className = 'fb ' + st.r; fb.textContent = st.m;
+  if (st.r !== 'ok' && !isNaN(v)) reveal(L, i, true);
+  save();
+}
+
+function reveal(L, i, all) {
+  const id = `c${L}_${i}`, ol = document.getElementById('cs' + i), lis = [...ol.children];
+  const st = S.calc[id] = S.calc[id] || {};
+  st.k = all ? lis.length : Math.min((st.k || 0) + 1, lis.length);
+  lis.forEach((li, k) => { li.hidden = k >= st.k; });
+  save();
+}
+
+app.addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (!b || b.disabled) return;
+  const L = S.cur, i = +b.dataset.i;
+  if (b.dataset.sec) { document.getElementById(b.dataset.sec)?.scrollIntoView({block: 'start'}); return; }
+  if (b.classList.contains('opt')) {
+    const a = S.mcq[L] = S.mcq[L] || {};
+    if (a[b.dataset.q] != null) return;
+    const qi = +b.dataset.q;
+    a[qi] = +b.dataset.o;
+    save();
+    const box = document.getElementById('mq' + qi);
+    box.innerHTML = mcqItem(L, qi);
+    math(box);
+    const sc = score(L);
+    $('#mscore').textContent = `${sc.ok} / ${sc.total}`;
+    $('#mfoot').innerHTML = mcqFoot(L);
+    header();
+    footer();
+    return;
+  }
+  switch (b.dataset.act) {
+    case 'check': check(L, i); break;
+    case 'step': reveal(L, i, false); break;
+    case 'sol': reveal(L, i, true); break;
+    case 'model': { const m = document.getElementById('om' + i); m.hidden = !m.hidden; b.textContent = m.hidden ? 'الإجابة النموذجية' : 'إخفاء الإجابة النموذجية'; break; }
+    case 'openall': { const ds = app.querySelectorAll('details.w'); const open = [...ds].some(d => !d.open); ds.forEach(d => { d.open = open; }); b.textContent = open ? 'أخفِ كل الإجابات' : 'أظهر كل الإجابات'; break; }
+    case 'reset': { delete S.mcq[L]; save(); render(false); document.getElementById('s-mcq')?.scrollIntoView({block: 'start'}); break; }
+    case 'restart': { S = {cur: 0, max: 0, mcq: {}, calc: {}, open: {}}; save(); render(true); break; }
+    case 'reexp': {
+      rxCount++;
+      askAI(base(L) + 'المهمة: الطالب قرأ شرح هذا الجزء ولم يفهمه جيداً. أعد شرحه كاملاً بطريقة أبسط مما سبق، خطوة بخطوة دون القفز على أي معلومة، واستعمل أمثلة من الحياة اليومية مختلفة عن الأمثلة الموجودة في النص' + (rxCount > 1 ? ' وعن الأمثلة التي استعملتها في محاولات سابقة (هذه المحاولة رقم ' + rxCount + ')' : '') + '. اشرح معنى كل رمز وقانون ومتى يُستعمل. رتّب الشرح في فقرات قصيرة مرقمة، واختم بسؤال واحد قصير يتأكد به الطالب من فهمه.', document.getElementById('rx'), b);
+      break;
+    }
+    case 'why': {
+      const qi = +b.dataset.q, m = mcqs(L)[qi], opts = [...m.querySelectorAll('ol li')];
+      const a = +(S.mcq[L] || {})[qi], right = +m.dataset.a;
+      askAI(base(L) + 'سؤال اختيار من متعدد: ' + m.querySelector('.q').textContent + '\nالخيارات:\n' + opts.map((o, k) => LET[k] + ') ' + o.textContent).join('\n') + '\nاختار الطالب: ' + LET[a] + ') ' + opts[a].textContent + '\nالإجابة الصحيحة: ' + LET[right] + ') ' + opts[right].textContent + '\n\nالمهمة: اشرح للطالب بلطف وبالتدريج لماذا اختياره خاطئ، وما الفكرة الخاطئة التي ربما قادته إليه، ثم لماذا الإجابة الصحيحة صحيحة، اعتماداً على المادة فقط. اختم بنصيحة قصيرة تساعده على ألا يكرر الخطأ.', document.getElementById('wy' + qi), b);
+      break;
+    }
+    case 'grade': {
+      const o = items(L, '.oq > div')[i];
+      const txt = document.getElementById(`o${L}_${i}`).value.trim();
+      const out = document.getElementById('og' + i);
+      if (!txt) { out.textContent = 'اكتب إجابتك أولاً.'; return; }
+      askAI(base(L) + 'السؤال: ' + o.querySelector('.q').textContent + '\nالإجابة النموذجية (للمعلّم فقط): ' + o.querySelector('.m').textContent + '\nإجابة الطالب: ' + txt + '\n\nالمهمة: قيّم إجابة الطالب. ابدأ ردك بكلمة واحدة على سطر مستقل: «صحيحة» أو «ناقصة» أو «خاطئة». ثم اشرح في ثلاث إلى خمس جمل ما أصاب فيه، وما أخطأ فيه أو نقصه، مع السبب العلمي اعتماداً على المادة فقط. إذا كانت ناقصة أو خاطئة فاكتب الإجابة الصحيحة بصياغة سهلة الحفظ.', out, b);
+      break;
+    }
+    case 'ask': {
+      const txt = document.getElementById('ask' + L).value.trim();
+      const out = document.getElementById('askout');
+      if (!txt) { out.textContent = 'اكتب سؤالك أولاً.'; return; }
+      askAI(base(L) + 'سؤال الطالب: ' + txt + '\n\nالمهمة: أجب عن سؤال الطالب بوضوح وبالتدريج، اعتماداً على المادة فقط. إذا كان السؤال خارج هذه المادة فقل ذلك بلطف ووجّهه إلى ما يتعلق به في المادة.', out, b);
+      break;
+    }
+  }
+});
+
+app.addEventListener('input', e => {
+  const el = e.target;
+  if (el.tagName === 'TEXTAREA') { S.open[el.id.replace(/^o/, 'o')] = el.value; save(); }
+  else if (el.tagName === 'INPUT' && /^c\d+_\d+$/.test(el.id)) { (S.calc[el.id] = S.calc[el.id] || {}).v = el.value; save(); }
+});
+app.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && e.target.tagName === 'INPUT') { const m = e.target.id.match(/^c(\d+)_(\d+)$/); if (m) check(+m[1], +m[2]); }
+});
+
+$('#parts').addEventListener('click', e => {
+  const b = e.target.closest('[data-go]');
+  if (!b || b.disabled) return;
+  S.cur = +b.dataset.go; save(); render(true);
+});
+$('#prev').addEventListener('click', () => { if (S.cur > 0) { S.cur--; save(); render(true); } });
+$('#next').addEventListener('click', () => {
+  if (S.cur >= N) return;
+  S.max = Math.max(S.max, S.cur + 1);
+  S.cur++;
+  save(); render(true);
+});
+
+const hot = window.claude && window.claude.hot;
+if (hot && hot.snapshot) hot.snapshot(() => ({S}));
+function start(d) { load(d); render(true); }
+if (hot && hot.ready) hot.ready(start); else start((hot && hot.data) || {});
+
+if (window.claude && window.claude.use) {
+  window.claude.use('sample').then(s => { ai = s || null; document.body.classList.toggle('ai', !!s); }).catch(() => {});
+}
+}
+</script>
+</body>
+</html>
